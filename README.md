@@ -30,7 +30,7 @@
 ---
 
 <p align="center">
-  <img src="BannerMUNITOS.png" width="100%" alt="MUNITOS Banner">
+  <img src="Screenshots/Screenshot-1.png" width="100%" alt="MUNITOS Banner">
 </p>
 
 ---
@@ -113,11 +113,15 @@ MUNITOS includes utilities intended for experimentation, diagnostics, developmen
 ## 📸 Preview
 
 <p align="center">
-  <img src="Screenshot-1.png" width="90%" alt="MUNITOS Screenshot">
+  <img src="Screenshots/Screenshot-1.png" width="90%" alt="MUNITOS Screenshot">
 </p>
 
 <p align="center">
-  <img src="Screenshot-2.png" width="90%" alt="MUNITOS Screenshot">
+  <img src="Screenshots/Screenshot-2.png" width="90%" alt="MUNITOS Screenshot">
+</p>
+
+<p align="center">
+  <img src="Screenshots/Screenshot-3.png" width="90%" alt="MUNITOS Screenshot">
 </p>
 
 ---
