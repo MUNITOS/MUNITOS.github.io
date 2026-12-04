@@ -1,0 +1,42 @@
+{
+  "id": "https://munitos.github.io/WebOS/index-hi.html",
+  "name": "MUNITOS WebOS",
+  "short_name": "MUNITOS",
+  "description": "MUNITOS WebOS देखें: ब्राउज़र में चलने वाला डेस्कटॉप वातावरण, जिसमें अंतर्निहित ऐप्स, प्रबंधित टर्मिनल, रिकवरी टूल और जुड़ा हुआ कार्यक्षेत्र शामिल हैं।",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "https://munitos.github.io/WebOS/index-hi.html",
+  "scope": "https://munitos.github.io/WebOS/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "परिचय",
+      "url": "https://munitos.github.io/WebOS/index-hi.html#experience"
+    },
+    {
+      "name": "परिचय",
+      "url": "https://munitos.github.io/WebOS/index-hi.html#about"
+    }
+  ]
+}

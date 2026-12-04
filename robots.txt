@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /WebOS/
+Disallow: /WebOS/404.html
+
+Sitemap: https://munitos.github.io/WebOS/sitemap.xml

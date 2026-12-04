@@ -1,0 +1,42 @@
+{
+  "id": "https://munitos.github.io/WebOS/index-zh.html",
+  "name": "MUNITOS WebOS",
+  "short_name": "MUNITOS",
+  "description": "了解 MUNITOS WebOS：在浏览器中运行的桌面环境，提供内置应用、受管理的终端、恢复工具和互联工作空间。",
+  "lang": "zh",
+  "dir": "ltr",
+  "start_url": "https://munitos.github.io/WebOS/index-zh.html",
+  "scope": "https://munitos.github.io/WebOS/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "体验",
+      "url": "https://munitos.github.io/WebOS/index-zh.html#experience"
+    },
+    {
+      "name": "关于",
+      "url": "https://munitos.github.io/WebOS/index-zh.html#about"
+    }
+  ]
+}

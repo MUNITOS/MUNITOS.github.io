@@ -1,0 +1,42 @@
+{
+  "id": "https://munitos.github.io/WebOS/index-ur.html",
+  "name": "MUNITOS WebOS",
+  "short_name": "MUNITOS",
+  "description": "MUNITOS WebOS دریافت کریں: براؤزر میں چلنے والا ڈیسک ٹاپ ماحول، جس میں اندرونی ایپس، منظم ٹرمینل، ریکوری ٹولز اور مربوط ورک اسپیس شامل ہیں۔",
+  "lang": "ur",
+  "dir": "rtl",
+  "start_url": "https://munitos.github.io/WebOS/index-ur.html",
+  "scope": "https://munitos.github.io/WebOS/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "تعارف",
+      "url": "https://munitos.github.io/WebOS/index-ur.html#experience"
+    },
+    {
+      "name": "تعارف",
+      "url": "https://munitos.github.io/WebOS/index-ur.html#about"
+    }
+  ]
+}

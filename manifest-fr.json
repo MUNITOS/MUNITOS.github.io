@@ -1,0 +1,42 @@
+{
+  "id": "https://munitos.github.io/WebOS/index-fr.html",
+  "name": "MUNITOS WebOS",
+  "short_name": "MUNITOS",
+  "description": "Découvrez MUNITOS WebOS : un environnement de bureau dans le navigateur avec applications intégrées, terminal géré, outils de récupération et espace de travail connecté.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "https://munitos.github.io/WebOS/index-fr.html",
+  "scope": "https://munitos.github.io/WebOS/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Présentation",
+      "url": "https://munitos.github.io/WebOS/index-fr.html#experience"
+    },
+    {
+      "name": "À propos",
+      "url": "https://munitos.github.io/WebOS/index-fr.html#about"
+    }
+  ]
+}

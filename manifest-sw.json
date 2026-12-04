@@ -1,0 +1,42 @@
+{
+  "id": "https://munitos.github.io/WebOS/index-sw.html",
+  "name": "MUNITOS WebOS",
+  "short_name": "MUNITOS",
+  "description": "Chunguza MUNITOS WebOS: mazingira ya eneo-kazi kwenye kivinjari yenye programu zilizojengewa ndani, terminal inayosimamiwa, zana za urejeshaji na nafasi ya kazi iliyounganishwa.",
+  "lang": "sw",
+  "dir": "ltr",
+  "start_url": "https://munitos.github.io/WebOS/index-sw.html",
+  "scope": "https://munitos.github.io/WebOS/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Utangulizi",
+      "url": "https://munitos.github.io/WebOS/index-sw.html#experience"
+    },
+    {
+      "name": "Kuhusu",
+      "url": "https://munitos.github.io/WebOS/index-sw.html#about"
+    }
+  ]
+}

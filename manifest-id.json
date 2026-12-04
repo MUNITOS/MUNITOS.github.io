@@ -1,0 +1,42 @@
+{
+  "id": "https://munitos.github.io/WebOS/index-id.html",
+  "name": "MUNITOS WebOS",
+  "short_name": "MUNITOS",
+  "description": "Jelajahi MUNITOS WebOS: lingkungan desktop berbasis browser dengan aplikasi bawaan, terminal terkelola, alat pemulihan, dan ruang kerja yang terhubung.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "https://munitos.github.io/WebOS/index-id.html",
+  "scope": "https://munitos.github.io/WebOS/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://munitos.github.io/WebOS/munitos-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Pengalaman",
+      "url": "https://munitos.github.io/WebOS/index-id.html#experience"
+    },
+    {
+      "name": "Tentang",
+      "url": "https://munitos.github.io/WebOS/index-id.html#about"
+    }
+  ]
+}
