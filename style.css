@@ -1834,3 +1834,164 @@ body::before {
 #munitos-accessible-seo-context > p {
   display: block !important;
 }
+
+
+/* MUNITOS responsive LTR/RTL alignment safeguards. */
+@media (max-width: 1100px) {
+  .site-header .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .site-header .brand {
+    min-width: 0;
+    max-width: calc(100% - 64px);
+    flex: 0 1 auto;
+  }
+
+  .site-header .mobile-nav {
+    position: relative;
+    flex: 0 0 auto;
+    margin: 0 !important;
+  }
+
+  .site-header .mobile-panel {
+    inset-inline-start: auto !important;
+    inset-inline-end: 0 !important;
+    width: min(390px, calc(100vw - 2 * var(--gutter, 20px))) !important;
+    max-width: calc(100vw - 2 * var(--gutter, 20px)) !important;
+    box-sizing: border-box !important;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-header .header-inner {
+    gap: 10px;
+  }
+
+  .site-header .brand {
+    max-width: calc(100% - 58px);
+  }
+
+  .site-header .mobile-nav summary {
+    flex: 0 0 48px;
+    width: 48px !important;
+    min-width: 48px;
+    min-height: 46px;
+  }
+
+  .site-header .mobile-panel {
+    max-height: min(78dvh, 650px) !important;
+    padding-inline: clamp(14px, 4vw, 20px) !important;
+  }
+
+  .mobile-panel a {
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: start;
+  }
+
+  .mobile-menu-tools {
+    grid-template-columns: minmax(0, 1fr) auto;
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .mobile-menu-tools .language-control,
+  .mobile-menu-tools .language-select,
+  .mobile-menu-tools .theme-toggle {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .mobile-menu-tools .language-select {
+    width: 100%;
+  }
+
+  .mobile-menu-tools .theme-toggle {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    padding-inline: 10px !important;
+  }
+
+  .hero-actions {
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .hero-actions > .button-primary,
+  .hero-actions > .button-secondary {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 48px;
+    flex: 0 1 auto;
+    padding-inline: clamp(12px, 3.8vw, 18px);
+    gap: clamp(8px, 2.8vw, 14px);
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+    line-height: 1.4;
+  }
+
+  .hero-actions > .button-primary span,
+  .hero-actions > .button-secondary span {
+    flex: 0 0 auto;
+  }
+
+  .launch-panel,
+  .launch-copy,
+  .launch-button,
+  .footer-main,
+  .footer-links,
+  .footer-bottom {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .launch-copy,
+  .launch-copy h2,
+  .launch-copy p {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-actions {
+    width: min(100%, 290px);
+    margin-inline: auto;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions > .button-primary,
+  .hero-actions > .button-secondary {
+    width: 100%;
+    flex: 0 1 auto;
+    justify-content: center;
+  }
+}
+
+/* Keep long translated labels from forcing grid or flex children past their tracks. */
+:root[dir="rtl"] .header-inner,
+:root[dir="rtl"] .hero-actions,
+:root[dir="rtl"] .mobile-menu-tools,
+:root[dir="rtl"] .footer-main,
+:root[dir="rtl"] .footer-bottom {
+  min-width: 0;
+}
+
+:root[dir="rtl"] .mobile-panel {
+  text-align: start;
+}
