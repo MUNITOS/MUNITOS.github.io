@@ -1,0 +1,16 @@
+{
+  "name": "File Explorer",
+  "id": "fileexplorer",
+  "version": "2.9.1",
+  "description": "Browse, organize, copy, move and inspect files and folders in the MUNITOS virtual filesystem. Open text files in the built-in Notepad.",
+  "screenshots": [
+    "screenshot-1.png",
+    "screenshot-2.png",
+    "screenshot-3.png"
+  ],
+  "css": "fileexplorer.css",
+  "icon": "icon.svg",
+  "js": "fileexplorer.js",
+  "defaultInstalled": true,
+  "loading": "on-open"
+}

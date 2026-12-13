@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "html": {
+    "requireSingleHtmlHeadBody": true,
+    "checkDuplicateIds": true,
+    "checkLocalReferences": true,
+    "checkCriticalScriptOrder": true,
+    "allowEmptyCanonicalHref": true
+  },
+  "javascript": {
+    "syntaxCheckWithNode": true,
+    "moduleSyntaxForbiddenForClassicRuntime": true
+  },
+  "css": {
+    "checkBalancedBlocks": true,
+    "checkMalformedDeclarations": true
+  },
+  "json": {
+    "parseAllProjectJson": true
+  },
+  "architecture": {
+    "coreMustNotImportUi": true,
+    "publicCommandListRequired": true,
+    "coreLifecycleRequired": true
+  },
+  "mutatingFixes": false
+}

@@ -1,0 +1,846 @@
+.window-content>.settings-page {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: var(--settings-surface);
+  color: var(--settings-text);
+  font-family: "Segoe UI", "Segoe UI Variable", Tahoma, Arial, sans-serif;
+}
+
+.settings-page {
+  --settings-text: var(--e6edf3);
+  --settings-muted: var(--9aa5b8);
+  --settings-border: var(--333333);
+  --settings-surface: #000000;
+  --settings-surface-soft: #111111;
+  --settings-active: var(--2b2450);
+  --settings-accent: var(--8175ff);
+  --settings-accent-strong: var(--7668ff);
+  --settings-input: var(--000000);
+  --settings-glass-border: rgba(255,255,255,.075);
+  --settings-glass-bg: rgba(255,255,255,.035);
+  --settings-glass-shadow: 0 8px 22px rgba(0,0,0,.16), inset 0 1px 0 rgba(255,255,255,.025);
+  --settings-divider: rgba(255,255,255,.075);
+  width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  color: var(--settings-text);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+:root[data-theme="light"] .settings-page {
+  --settings-text: var(--121212);
+  --settings-muted: var(--666666);
+  --settings-border: var(--cccccc);
+  --settings-surface: #ffffff;
+  --settings-surface-soft: #f5f5f5;
+  --settings-active: var(--ddd7ff);
+  --settings-accent: var(--5146d8);
+  --settings-accent-strong: var(--4f46e5);
+  --settings-input: var(--ffffff);
+  --settings-glass-border: rgba(0,0,0,.075);
+  --settings-glass-bg: rgba(255,255,255,.38);
+  --settings-glass-shadow: 0 8px 22px rgba(0,0,0,.055), inset 0 1px 0 rgba(255,255,255,.55);
+  --settings-divider: rgba(0,0,0,.075);
+}
+
+.settings-page *,
+.settings-page *::before,
+.settings-page *::after {
+  box-sizing: border-box;
+}
+
+.settings-page button,
+.settings-page select {
+  font: inherit;
+}
+
+.settings-page button:not(.settings-wallpaper-choice) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: var(--munitos-interaction-transition);
+}
+
+.settings-page button:not(.settings-wallpaper-choice):hover {
+  border-color: var(--settings-border);
+  background: var(--settings-surface-soft);
+}
+
+.settings-page button:focus-visible,
+.settings-page select:focus-visible {
+  outline: 2px solid var(--settings-accent);
+  outline-offset: 2px;
+}
+
+.settings-main {
+  min-width: 0;
+  padding: 18px clamp(16px, 2.8vw, 30px) 26px;
+}
+
+.settings-panel {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.settings-section {
+  min-width: 0;
+  margin: 0 0 12px;
+  padding: 14px;
+  border: 1px solid var(--settings-glass-border);
+  border-radius: 12px;
+  background: var(--settings-glass-bg);
+  box-shadow: var(--settings-glass-shadow);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.settings-section:first-child {
+  padding-top: 14px;
+}
+
+.settings-section > h3,
+.settings-control-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 42px;
+  padding: 6px 0;
+  border-top: 1px solid var(--settings-divider);
+}
+
+.settings-section > .settings-control-row:first-of-type {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.settings-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.settings-copy strong {
+  font-size: 11px;
+  font-weight: 620;
+}
+
+.settings-copy span {
+  color: var(--settings-muted);
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.settings-segmented {
+  display: inline-flex;
+  flex: 0 0 auto;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--settings-border);
+  border-radius: 4px;
+  background: var(--settings-surface-soft);
+  box-shadow: 0 3px 10px rgba(0,0,0,.10);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.settings-segmented button {
+  min-width: 58px;
+}
+
+.settings-segmented button[aria-pressed="true"] {
+  border-color: var(--settings-accent) !important;
+  background: var(--settings-active) !important;
+  color: var(--settings-text);
+}
+
+.settings-select-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 10px 0 15px;
+}
+
+.settings-select-field {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.settings-select-field > span {
+  font-size: 10px;
+  font-weight: 620;
+}
+
+.settings-select-field select {
+  width: 100%;
+  min-width: 0;
+  height: 34px;
+  padding: 5px 9px;
+  border: 1px solid var(--settings-border);
+  border-radius: 4px;
+  background: var(--settings-input);
+  color: var(--settings-text);
+  font-size: 11px;
+}
+
+.settings-wallpaper-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 8px;
+}
+
+.settings-wallpaper-heading-row > strong {
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.settings-wallpaper-heading-row > span {
+  color: var(--settings-muted);
+  font-size: 10px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.settings-gallery-shell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+}
+
+.settings-wallpaper-gallery {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--settings-border) transparent;
+  touch-action: pan-x;
+  cursor: grab;
+}
+
+.settings-wallpaper-gallery.is-grabbing {
+  cursor: grabbing;
+  scroll-snap-type: none;
+  user-select: none;
+}
+
+.settings-wallpaper-track {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  width: max-content;
+  min-width: 100%;
+  padding: 2px 2px 7px;
+}
+
+.settings-wallpaper-choice {
+  position: relative;
+  display: flex;
+  flex: 0 0 150px;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  padding: 3px;
+  overflow: hidden;
+  border: 1px solid var(--settings-border);
+  border-radius: 4px;
+  background: rgba(255,255,255,.018);
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+  scroll-snap-align: start;
+  box-shadow: 0 3px 11px rgba(0,0,0,.10);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  transition: var(--munitos-interaction-transition);
+}
+
+.settings-wallpaper-choice:hover {
+  border-color: var(--settings-glass-border);
+  background: var(--settings-surface-soft);
+  box-shadow: 0 6px 16px rgba(0,0,0,.17), 0 0 12px rgba(255,255,255,.025);
+}
+
+.settings-wallpaper-choice.is-selected {
+  border-color: var(--settings-accent-strong);
+  background: var(--settings-active);
+  box-shadow: 0 5px 15px rgba(0,0,0,.16), 0 0 12px rgba(118,104,255,.08);
+}
+
+.settings-wallpaper-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--settings-surface-soft);
+}
+
+.settings-wallpaper-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.settings-wallpaper-meta {
+  display: block;
+  min-width: 0;
+  padding: 5px 4px 3px;
+}
+
+.settings-wallpaper-meta strong {
+  display: block;
+  overflow: hidden;
+  color: inherit;
+  font-size: 10px;
+  font-weight: 550;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.settings-wallpaper-check {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 17px;
+  height: 17px;
+  border: 1px solid var(--ffffff);
+  border-radius: 50%;
+  background: var(--000000);
+  color: transparent;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.settings-wallpaper-choice.is-selected .settings-wallpaper-check {
+  border-color: var(--settings-accent-strong);
+  background: var(--settings-accent-strong);
+  color: var(--ffffff);
+}
+
+.settings-page[data-wallpaper-aspect="9x16"] .settings-wallpaper-choice {
+  flex-basis: 94px;
+  align-items: center;
+}
+
+.settings-page[data-wallpaper-aspect="9x16"] .settings-wallpaper-image {
+  width: 66px;
+  aspect-ratio: 9 / 16;
+}
+
+.settings-page[data-wallpaper-aspect="9x16"] .settings-wallpaper-meta {
+  width: 100%;
+}
+
+.settings-gallery-arrow {
+  flex: 0 0 28px;
+  width: 28px;
+  min-width: 28px;
+  padding: 0 !important;
+  border: 1px solid var(--settings-border) !important;
+  border-radius: 4px !important;
+  color: var(--settings-muted) !important;
+  font-size: 19px !important;
+}
+
+.settings-wallpaper-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 3px;
+}
+
+.settings-wallpaper-actions > [data-clear-wallpapers] {
+  padding-inline: 0 !important;
+  color: var(--settings-muted) !important;
+}
+
+.settings-wallpaper-actions > [data-clear-wallpapers]:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.settings-hue-row output,
+.settings-live-duration output {
+  color: var(--settings-accent);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.settings-range {
+  display: block;
+  width: 100%;
+  height: 22px;
+  margin: 5px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  box-shadow: none;
+  appearance: none;
+  -webkit-appearance: none;
+  vertical-align: middle;
+  cursor: pointer;
+  accent-color: var(--settings-accent-strong);
+}
+
+.settings-range:focus,
+.settings-range:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.settings-range::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 4px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--settings-border);
+}
+
+.settings-range::-moz-range-track {
+  width: 100%;
+  height: 4px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--settings-border);
+}
+
+.settings-range::-webkit-slider-thumb {
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border: 2px solid var(--settings-text);
+  border-radius: 50%;
+  background: var(--settings-accent-strong);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .35);
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.settings-range::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--settings-text);
+  border-radius: 50%;
+  background: var(--settings-accent-strong);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .35);
+}
+
+.settings-range:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 3px var(--settings-active), 0 1px 3px rgba(0, 0, 0, .35);
+}
+
+.settings-range:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 3px var(--settings-active), 0 1px 3px rgba(0, 0, 0, .35);
+}
+
+.settings-hue-range {
+  accent-color: transparent;
+}
+
+.settings-hue-range::-webkit-slider-runnable-track {
+  background: linear-gradient(90deg, #ff3148 0%, #ffb52e 16%, #c7e83c 31%, #25d58b 47%, #20c7dd 63%, #426cff 78%, #b14bff 91%, #ff3148 100%);
+}
+
+.settings-hue-range::-moz-range-track {
+  background: linear-gradient(90deg, #ff3148 0%, #ffb52e 16%, #c7e83c 31%, #25d58b 47%, #20c7dd 63%, #426cff 78%, #b14bff 91%, #ff3148 100%);
+}
+
+.settings-range:disabled {
+  opacity: .48;
+  cursor: not-allowed;
+}
+
+.settings-range-ends {
+  display: flex;
+  justify-content: space-between;
+  color: var(--settings-muted);
+  font-size: 9px;
+}
+
+.settings-live-duration {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height .2s ease, opacity .2s ease, margin .2s ease;
+}
+
+.settings-live-duration.is-active {
+  max-height: 115px;
+  margin-top: 7px;
+  opacity: 1;
+}
+
+.settings-live-duration .settings-control-row {
+  border-top: 0;
+}
+
+.settings-action-button {
+  flex: 0 0 auto;
+  border-color: var(--settings-border) !important;
+  color: var(--settings-text) !important;
+  text-align: center !important;
+}
+
+.settings-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+
+.settings-switch input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.settings-switch-track {
+  position: relative;
+  display: inline-block;
+  width: 34px;
+  height: 18px;
+  border: 1px solid var(--settings-border);
+  border-radius: 20px;
+  background: var(--settings-surface-soft);
+  transition: var(--munitos-interaction-transition);
+}
+
+.settings-switch-track::after {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--settings-muted);
+  content: "";
+  transition: transform .15s ease, background-color var(--munitos-interaction-duration) var(--munitos-interaction-easing);
+}
+
+.settings-switch input:checked + .settings-switch-track {
+  border-color: var(--settings-accent-strong);
+  background: var(--settings-accent-strong);
+}
+
+.settings-switch input:checked + .settings-switch-track::after {
+  transform: translateX(16px);
+  background: var(--ffffff);
+}
+
+.settings-switch input:focus-visible + .settings-switch-track {
+  outline: 2px solid var(--settings-accent);
+  outline-offset: 3px;
+}
+
+.settings-switch input:disabled + .settings-switch-track {
+  opacity: .45;
+}
+
+.settings-switch-text {
+  min-width: 20px;
+  color: var(--settings-muted);
+  font-size: 10px;
+  text-align: center;
+}
+
+
+:root[data-theme="light"] .settings-wallpaper-choice {
+  background: rgba(255,255,255,.24);
+  border-color: rgba(0,0,0,.07);
+  box-shadow: 0 3px 11px rgba(0,0,0,.045);
+}
+
+:root[data-theme="light"] .settings-wallpaper-choice:hover {
+  background: rgba(255,255,255,.52);
+  box-shadow: 0 6px 16px rgba(0,0,0,.075);
+}
+
+:root[data-theme="light"] .settings-wallpaper-choice.is-selected {
+  background: rgba(79,70,229,.09);
+  border-color: var(--settings-accent-strong);
+  box-shadow: 0 5px 15px rgba(0,0,0,.08), 0 0 12px rgba(79,70,229,.06);
+}
+
+:root[data-theme="light"] .settings-wallpaper-check {
+  border-color: var(--ffffff);
+  background: var(--000000);
+}
+
+:root[data-theme="light"] .settings-wallpaper-choice.is-selected .settings-wallpaper-check {
+  background: var(--settings-accent-strong);
+  color: var(--ffffff);
+}
+
+.desktop::before {
+  background-size: var(--wallpaper-background-size, cover);
+  background-position: var(--wallpaper-background-position, center);
+  filter: var(--wallpaper-filter, brightness(1)) hue-rotate(var(--wallpaper-hue, 0deg)) var(--wallpaper-extra-filter, brightness(1));
+}
+
+@keyframes munitos-wallpaper-hue-cycle {
+  from { filter: var(--wallpaper-filter, brightness(1)) hue-rotate(var(--wallpaper-hue, 0deg)) var(--wallpaper-extra-filter, brightness(1)); }
+  to { filter: var(--wallpaper-filter, brightness(1)) hue-rotate(calc(var(--wallpaper-hue, 0deg) + 360deg)) var(--wallpaper-extra-filter, brightness(1)); }
+}
+
+:root[data-live-wallpaper="on"] .desktop::before {
+  animation: munitos-wallpaper-hue-cycle var(--wallpaper-live-duration, 10s) ease-in-out infinite alternate;
+}
+
+:root[data-start-menu-blur="off"] .start-menu {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+:root[data-taskbar-blur="off"] .taskbar {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+:root[data-theme="light"][data-start-menu-blur="on"] .start-menu {
+  background: rgba(247, 247, 247, .72);
+}
+
+:root[data-theme="light"][data-start-menu-blur="off"] .start-menu {
+  background: rgba(247, 247, 247, .97);
+}
+
+:root[data-theme="light"][data-taskbar-blur="off"] .taskbar {
+  background: rgba(255, 255, 255, .96);
+}
+
+:root[data-theme="light"][data-taskbar-blur="on"] .taskbar {
+  backdrop-filter: blur(17px) saturate(145%);
+  -webkit-backdrop-filter: blur(17px) saturate(145%);
+  background: rgba(255, 255, 255, .63);
+}
+
+@media (max-width: 480px) {
+  .settings-control-row {
+    gap: 8px;
+  }
+
+  .settings-copy span {
+    max-width: 225px;
+  }
+
+  .settings-ratio-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .settings-segmented {
+    width: 100%;
+  }
+
+  .settings-segmented button {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .settings-select-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+  }
+
+  .settings-gallery-arrow {
+    display: none !important;
+  }
+
+  .settings-wallpaper-choice {
+    flex-basis: 138px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .settings-page * {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+
+  :root[data-live-wallpaper="on"] .desktop::before {
+    animation: none !important;
+    filter: var(--wallpaper-filter, brightness(1)) hue-rotate(var(--wallpaper-hue, 0deg)) var(--wallpaper-extra-filter, brightness(1));
+  }
+}
+
+.settings-wallpaper-actions > [data-upload-custom-wallpaper],
+.settings-wallpaper-actions > [data-remove-custom-wallpaper] {
+  min-height:28px; padding:4px 9px; border:1px solid var(--settings-border); border-radius:3px;
+  color:var(--settings-text); background:var(--settings-input); font:inherit; font-size:10px; cursor:pointer;
+}
+.settings-wallpaper-actions > [data-upload-custom-wallpaper]:hover,
+.settings-wallpaper-actions > [data-remove-custom-wallpaper]:hover { border-color:var(--settings-accent); background:var(--settings-active); }
+.settings-wallpaper-actions > [hidden] { display:none!important; }
+.settings-custom-wallpaper-status { margin:5px 0 0; color:var(--settings-muted); font-size:10px; line-height:1.45; }
+.settings-custom-wallpaper-status[data-message="1"] { color:var(--settings-accent); }
+
+
+.window-content > .settings-page {
+  padding: 24px;
+  background: var(--settings-surface);
+}
+.settings-page .store-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+.settings-page .store-header h1 {
+  margin: 5px 0 6px;
+  font-size: clamp(24px,4vw,34px);
+  letter-spacing: -.04em;
+}
+.settings-page .store-feature-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 130px;
+  margin: 4px 0 24px;
+  border: 0;
+  border-radius: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(90,130,220,.22), transparent 68%);
+}
+.settings-page .store-feature-art strong {
+  font-size: clamp(30px,5vw,56px);
+  letter-spacing: -.08em;
+}
+.settings-page .settings-main {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+.settings-page .settings-panel {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+.settings-page .settings-section {
+  min-width: 0;
+  margin: 0 0 25px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.settings-page .settings-section > h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 650;
+}
+.settings-page .settings-control-row,
+.settings-page .settings-section > .settings-control-row:first-of-type {
+  border-top: 0;
+}
+.settings-page .settings-segmented {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.settings-page .settings-wallpaper-choice,
+.settings-page .settings-wallpaper-choice:hover,
+.settings-page .settings-wallpaper-choice.is-selected {
+  border-color: transparent;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.settings-page .settings-wallpaper-choice {
+  padding: 3px 0;
+}
+.settings-page .settings-wallpaper-image {
+  border-radius: 0;
+  background: transparent;
+}
+.settings-page .settings-gallery-arrow {
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent;
+}
+.settings-page .settings-wallpaper-actions > [data-upload-custom-wallpaper],
+.settings-page .settings-wallpaper-actions > [data-remove-custom-wallpaper] {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.settings-page .settings-wallpaper-actions > [data-upload-custom-wallpaper]:hover,
+.settings-page .settings-wallpaper-actions > [data-remove-custom-wallpaper]:hover {
+  border-color: transparent;
+  background: var(--settings-surface-soft);
+}
+.settings-page button:not(.settings-wallpaper-choice):hover {
+  border-color: transparent;
+}
+@media (max-width: 680px) {
+  .window-content > .settings-page {
+    padding: 16px;
+  }
+  .settings-page .store-header {
+    display: block;
+  }
+  .settings-page .store-feature-art {
+    min-height: 90px;
+  }
+}
+
+.settings-page .settings-section .settings-control-row {
+  border-top: 0;
+}
+:root[data-theme="light"] .settings-page .settings-section {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+:root[data-theme="light"] .settings-page .settings-wallpaper-choice,
+:root[data-theme="light"] .settings-page .settings-wallpaper-choice:hover,
+:root[data-theme="light"] .settings-page .settings-wallpaper-choice.is-selected {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+}

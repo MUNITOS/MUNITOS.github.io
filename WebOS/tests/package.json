@@ -1,0 +1,13 @@
+{
+  "name": "munitos-tests",
+  "private": true,
+  "version": "2.9.1",
+  "type": "module",
+  "description": "Offline quality, actual-source runtime and DOM integration verification for MUNITOS.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node ./02-automation/run.mjs"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "MUNITOS",
+  "version": "2.9.1",
+  "entrypoints": [
+    "index.html",
+    "terminal.html"
+  ],
+  "criticalScriptOrder": [
+    "assets/js/system/bios/bios.js",
+    "assets/js/system/worker.js",
+    "assets/js/system/fs.js",
+    "assets/js/system/Antivirus.js",
+    "assets/js/system/kernel.js",
+    "assets/js/system/core.js",
+    "assets/js/system/ui.js",
+    "assets/js/system/commands.js"
+  ],
+  "desktopScriptTail": [
+    "assets/js/script.js"
+  ],
+  "protectedFiles": [],
+  "runtimeIntegration": {
+    "driver": "headless-dom",
+    "actualSourceExecution": true,
+    "entrypoints": [
+      "index.html",
+      "terminal.html"
+    ],
+    "interactionEvents": [
+      "click",
+      "input",
+      "keydown",
+      "pointerdown",
+      "pointermove",
+      "pointerup",
+      "pointercancel",
+      "dblclick",
+      "resize",
+      "DOMContentLoaded"
+    ],
+    "visualBrowserRequired": false,
+    "scopeLimit": "No pixel-rendering, browser-chrome, browser-enforced CSP claim.",
+    "desktopShell": {
+      "source": "assets/js/script.js",
+      "coverage": [
+        "start-tile-rendering",
+        "tile-order-and-pairing",
+        "menu-keyboard-and-outside-dismissal",
+        "aria-expanded-state",
+        "lazy-module-retry-and-cache",
+        "window-focus-and-taskbar",
+        "minimize-restore-maximize",
+        "show-desktop-snapshot",
+        "pointer-drag-and-resize",
+        "small-viewport-clamping",
+        "resize-fallback",
+        "late-mount-cleanup"
+      ]
+    }
+  }
+}

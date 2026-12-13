@@ -1,0 +1,890 @@
+MUNITOS 2.9.1 — COMPLETE help -f OUTPUT
+Command: help -f
+Exit code: 0
+Output bytes (HTML-rendered terminal output): 37739
+SHA-256 (raw terminal output): af8d8d0d38b4c7e3e4a2c546eb1ebb665cefe3b25c50f745cb600c384da3668b
+
+Total entries: 303 (commands and subcommands)
+? [-i COMMAND [SUBCOMMAND...]] | help -f [COMMAND [SUBCOMMAND...]] | help about
+  List every parent command, inspect one command, or display the complete c...
+  Alias: ? -> help
+
+.. [DIRECTORY]
+  Change the managed working directory.
+  Alias: .. -> cd
+
+... [DIRECTORY]
+  Change the managed working directory.
+  Alias: ... -> cd
+
+.... [DIRECTORY]
+  Change the managed working directory.
+  Alias: .... -> cd
+
+alias [NAME[=VALUE] ...]
+  Manage shell aliases.
+
+apropos KEYWORD
+  Search the local command description database.
+
+apt <update|install|reinstall|remove|list|inspect|policy> [target]
+  Package console.
+  Alias: apt -> pkg
+
+arch
+  Display the reported CPU architecture.
+
+auth [user]
+  Authenticate a managed user and create the one active login session.
+  Alias: auth -> login
+
+basename NAME [SUFFIX]
+  Strip directory and optional suffix from a pathname.
+
+battery
+  Display reported battery telemetry.
+
+bg [%job]
+  Resume a stopped managed job in the background.
+
+bind -p | bind KEY ACTION
+  Manage the managed Terminal keymap.
+
+browserinfo
+  Display runtime environment identifiers.
+
+builtin COMMAND [ARG...]
+  Run a registered MUNITOS built-in directly.
+
+caller
+  Display the managed command invocation stack.
+
+cancel [NAME]
+  Stop all managed jobs, operations and active flows.
+  Alias: cancel -> killall
+
+cancel-all [NAME]
+  Stop all managed jobs, operations and active flows.
+  Alias: cancel-all -> killall
+
+cat FILE...
+  Concatenate managed files.
+
+cd [DIRECTORY]
+  Change the managed working directory.
+
+chage [options] user
+  Manage account password aging information.
+
+chattr [+|-]ATTRIBUTES FILE
+  Modify managed inode attributes.
+
+chfn [OPTION] [USER]
+  Change managed user information.
+
+chgrp GROUP FILE...
+  Change managed group ownership.
+
+chmod MODE FILE...
+  Change managed file permissions.
+
+chown OWNER[:GROUP] FILE...
+  Change managed file ownership.
+
+chpass
+  Report the fixed account password policy.
+  Alias: chpass -> passwd
+
+chpasswd
+  Report the fixed account password policy.
+
+chroot
+  Restricted by MUNITOS security policy.
+
+cksum FILE...
+  Calculate CRC checksum and byte count.
+
+clear
+  Clear the MUNITOS transcript.
+
+cls
+  Clear the MUNITOS transcript.
+  Alias: cls -> clear
+
+cmp FILE1 FILE2
+  Compare two managed files byte by byte.
+
+comm FILE1 FILE2
+  Compare two sorted managed files.
+
+command [-v] NAME...
+  Inspect command resolution.
+
+compgen -c|-a|-f|-d [PREFIX]
+  Generate command, alias and VFS completion candidates.
+
+complete -p | complete -W "WORD ..." COMMAND | complete -r COMMAND
+  Register managed Terminal completion rules.
+  complete -p
+    Print registered completion rules.
+  complete -W "WORD ..." COMMAND
+    Register a fixed-word completion rule.
+  complete -r COMMAND
+    Remove a completion rule.
+
+compopt -o|+o filenames|nospace COMMAND
+  Set supported managed completion options.
+  compopt -o filenames COMMAND
+    Enable a supported completion option.
+  compopt +o filenames COMMAND
+    Disable a supported completion option.
+
+continue [N]
+  Continue a managed shell flow.
+
+cookies [KEY [VALUE] | --delete KEY]
+  View or edit available session cookies.
+
+copy [-r] SOURCE... DEST
+  Copy managed files and directories.
+  Alias: copy -> cp
+
+cp [-r] SOURCE... DEST
+  Copy managed files and directories.
+
+cpio -o | cpio -i
+  Create or extract basic managed cpio archives.
+  cpio -o
+    Create a managed cpio archive.
+  cpio -i
+    Extract a managed cpio archive.
+
+cut -d DELIM -f LIST FILE...
+  Extract selected fields from managed text.
+
+cwd
+  Display the managed working directory.
+  Alias: cwd -> pwd
+
+date [+FORMAT]
+  Display the managed system date and time.
+
+dd if=FILE of=FILE [bs=N] [count=N]
+  Copy and transform managed data.
+
+declare [NAME[=VALUE] ...]
+  Declare or display managed shell variables.
+
+df [-h]
+  Display usage and capacity of the MUNITOS Virtual Filesystem.
+
+diff FILE1 FILE2
+  Compare two managed text files.
+
+diff3 FILE1 FILE2 FILE3
+  Compare three managed text files.
+
+dir [OPTION]... [FILE]...
+  List managed directory contents.
+
+dirlist [OPTION]... [FILE]...
+  List managed filesystem contents.
+  Alias: dirlist -> ls
+
+dirname NAME
+  Strip the final component from a pathname.
+
+dirs
+  Display the managed directory stack.
+
+disown [%job]
+  Detach a managed job from the current shell.
+
+du [-h] [PATH]
+  Estimate managed filesystem usage.
+
+echo [-neE] [ARG ...]
+  Write arguments to standard output.
+
+egrep [OPTIONS] PATTERN [FILE...]
+  Search managed files with regular expressions.
+  Alias: egrep -> grep
+
+enable [-a]
+  Display package-provided builtin-style commands.
+
+env [NAME=VALUE ...] [COMMAND]
+  Display the managed exported environment.
+
+eval COMMAND...
+  Parse and execute input through the managed shell parser.
+
+exec COMMAND [ARG...]
+  Execute a command inside the managed shell context.
+
+exit
+  Return to the default User account without ending the login session.
+
+export NAME[=VALUE] ...
+  Export managed shell variables.
+
+false
+  Return a failure status.
+
+fc -l | fc -s [HISTORY_NUMBER]
+  List and re-execute managed command history.
+  fc -l
+    List managed command history.
+  fc -s [HISTORY_NUMBER]
+    Re-execute a selected history entry.
+
+fg [%job]
+  Move a managed job to the foreground.
+
+fgrep [OPTIONS] PATTERN [FILE...]
+  Search managed files with regular expressions.
+  Alias: fgrep -> grep
+
+file FILE...
+  Determine managed file types.
+
+find [PATH] [FILTER]
+  Search the managed filesystem hierarchy.
+
+flock FILE COMMAND [ARG...]
+  Create a managed cooperative lock.
+
+fmt FILE...
+  Format managed text.
+
+fold [-w WIDTH] FILE...
+  Wrap text at a specified width.
+
+free [-h]
+  Display measured runtime heap and device memory telemetry.
+
+getconf VARIABLE
+  Display POSIX configuration values defined by MUNITOS.
+
+getent DATABASE [KEY]
+  Query the local managed NSS-style databases.
+
+getopt OPTSTRING PARAMETERS
+  Parse simple command-line options.
+
+getopts OPTSTRING NAME
+  Parse managed shell positional options.
+
+gpuinfo
+  Display reported GPU adapter information.
+
+grep [OPTIONS] PATTERN [FILE...]
+  Search managed files with regular expressions.
+
+groups [USER]
+  Display managed group memberships.
+
+gunzip FILE.gz...
+  Decompress managed gzip files.
+
+gzip FILE...
+  Compress managed files with gzip.
+
+h [N]
+  Display command history.
+  Alias: h -> history
+
+hash [-r] [NAME...]
+  Inspect the managed command hash table.
+
+head [-n NUMBER] FILE...
+  Display the beginning of managed files.
+
+help [-i COMMAND [SUBCOMMAND...]] | help -f [COMMAND [SUBCOMMAND...]] | help about
+  List every parent command, inspect one command, or display the complete c...
+  help -i COMMAND [SUBCOMMAND...]
+    Show detailed information about one command or subcommand.
+  help -f [COMMAND [SUBCOMMAND...]]
+    Show the complete command catalogue, or one command tree.
+  help about
+    Show MUNITOS terminal and filesystem information.
+
+history [N]
+  Display command history.
+
+hostname [NAME]
+  Display or change the managed hostname.
+
+id [USER]
+  Display managed user and group identity.
+
+install SOURCE DEST
+  Install a managed file or directory.
+
+j [-l|-p]
+  List managed shell jobs.
+  Alias: j -> jobs
+
+jobs [-l|-p]
+  List managed shell jobs.
+
+join FILE1 FILE2
+  Join two sorted managed files on a field.
+
+kill [-SIGNAL] PID...
+  Terminate managed processes.
+
+killall [NAME]
+  Stop all managed jobs, operations and active flows.
+
+killproc [-SIGNAL] PID...
+  Terminate managed processes.
+  Alias: killproc -> kill
+
+l [OPTION]... [FILE]...
+  List managed filesystem contents.
+  Alias: l -> ls
+
+la [OPTION]... [FILE]...
+  List managed filesystem contents.
+  Alias: la -> ls
+
+less FILE
+  Display a managed file.
+
+link FILE LINK_NAME
+  Create a managed hard link.
+
+lk [OPTION]... [FILE]...
+  List managed filesystem contents.
+  Alias: lk -> ls
+
+lkernel <subcommand>
+  Inspect, tune, and manage the MUNITOS runtime.
+  Alias: lkernel -> munitos
+
+ll [OPTION]... [FILE]...
+  List managed filesystem contents.
+  Alias: ll -> ls
+
+ln [-s] TARGET LINK_NAME
+  Create managed hard or symbolic links.
+
+local NAME[=VALUE]
+  Declare a managed local variable.
+
+locale [-a]
+  Display managed locale settings.
+
+localstorage [KEY [VALUE] | --delete KEY]
+  View or edit managed client storage.
+
+login [user]
+  Authenticate a managed user and create the one active login session.
+
+logname
+  Print the login name of the current session.
+
+logoff
+  Terminate the current managed login session.
+  Alias: logoff -> logout
+
+logout
+  Terminate the current managed login session.
+
+lr [OPTION]... [FILE]...
+  List managed filesystem contents.
+  Alias: lr -> ls
+
+ls [OPTION]... [FILE]...
+  List managed filesystem contents.
+
+lsattr [FILE...]
+  Display managed inode attributes.
+
+lsblk
+  Display managed storage volumes.
+
+lscpu
+  Display measured processor and platform information.
+
+lsmem
+  Display measured runtime memory and managed memory budget.
+
+lsns
+  Restricted by MUNITOS security policy.
+
+lsusb
+  Display registered managed USB devices.
+
+lt [OPTION]... [FILE]...
+  List managed filesystem contents.
+  Alias: lt -> ls
+
+lu [OPTION]... [FILE]...
+  List managed filesystem contents.
+  Alias: lu -> ls
+
+lx [OPTION]... [FILE]...
+  List managed filesystem contents.
+  Alias: lx -> ls
+
+makedir [-p] DIRECTORY...
+  Create managed directories.
+  Alias: makedir -> mkdir
+
+mapfile [-t] ARRAY [VALUE ...]
+  Read values into a managed shell array.
+
+md5sum FILE...
+  Calculate MD5 hashes for managed files.
+
+mkdir [-p] DIRECTORY...
+  Create managed directories.
+
+mkfifo NAME...
+  Create managed FIFO nodes.
+
+mknod NAME p
+  Create a managed FIFO node.
+
+mktemp [-d] [TEMPLATE]
+  Create a temporary managed file or directory.
+
+more FILE
+  Display a managed file.
+
+mount [SOURCE TARGET]
+  Manage managed filesystem mounts.
+
+mountpoint PATH
+  Test whether a managed path is a mount point.
+
+move SOURCE DEST
+  Move or rename managed files.
+  Alias: move -> mv
+
+munitos <subcommand>
+  Inspect, tune, and manage the MUNITOS runtime.
+  munitos help
+    Show MUNITOS runtime command syntax.
+  munitos status
+    Display runtime health and subsystem status.
+  munitos profile
+    Display runtime responsiveness and profiler measurements.
+  munitos boot
+    Run the managed runtime boot routine.
+  munitos probe
+    Probe runtime capabilities and subsystem availability.
+  munitos scan
+    Scan browser capabilities and runtime metrics.
+  munitos capabilities
+    List the active capability matrix.
+  munitos experimental
+    List experimental runtime feature states.
+  munitos gpu
+    Display WebGL and WebGPU capability information.
+  munitos memory
+    Display memory and heap telemetry.
+  munitos scheduler
+    Display scheduling APIs and worker allocation.
+  munitos network
+    Display network optimizer information.
+  munitos resources
+    Display adaptive resource allocation.
+  munitos isolation
+    Display runtime isolation capabilities.
+  munitos cache [status|clear|sweep]
+    Inspect or maintain the UI TTL/LRU cache.
+    munitos cache status
+      Show cache entries, bytes, hits and misses.
+    munitos cache clear
+      Clear the UI runtime cache.
+    munitos cache sweep
+      Remove expired cache entries.
+  munitos worker [start|stop|status|benchmark|run]
+    Manage the Dedicated Worker pool.
+    munitos worker start
+      Start or recover the managed Worker pool.
+    munitos worker stop
+      Stop the managed Worker pool.
+    munitos worker status
+      Show Worker pool health and counters.
+    munitos worker benchmark
+      Measure aggregate Worker throughput.
+    munitos worker run TASK [JSON]
+      Run a registered Worker task with an optional payload.
+  munitos optimize
+    Run the runtime optimization pass.
+  munitos tune
+    Run adaptive runtime tuning.
+  munitos benchmark
+    Measure baseline and optimized-loop performance.
+  munitos clean
+    Clean runtime caches and managed transient resources.
+  munitos selftest
+    Run runtime and integration self-tests.
+  munitos version
+    Display the MUNITOS runtime version.
+
+mv SOURCE DEST
+  Move or rename managed files.
+
+neofetch
+  Display a one-time snapshot of the MUNITOS managed runtime.
+
+networkinfo
+  Display network connectivity and link estimates.
+
+nice [-n ADJUSTMENT] COMMAND [ARG...]
+  Start a managed process with a nice value.
+
+nl FILE...
+  Number lines in managed text.
+
+nohup COMMAND [ARG...]
+  Run a managed command detached from hangups.
+
+nproc
+  Display the reported logical processor count.
+
+od [-An] [-tx1] FILE
+  Dump managed file data.
+
+passwd
+  Report the fixed account password policy.
+
+password
+  Report the fixed account password policy.
+  Alias: password -> passwd
+
+paste FILE1 FILE2
+  Merge lines from managed files.
+
+pathchk NAME...
+  Validate managed pathnames.
+
+pidof PROGRAM
+  Display managed PIDs by command name.
+
+pkg <update|install|reinstall|remove|list|inspect|policy> [target]
+  Package console.
+  pkg update
+    Refresh package registry and package integrity metadata.
+  pkg install PACKAGE|URL
+    Install a package from a validated source.
+  pkg reinstall [PACKAGE]
+    Reinstall all packages or one selected package.
+  pkg remove PACKAGE
+    Deactivate and remove one installed package.
+  pkg list
+    List registered packages and their states.
+  pkg inspect PACKAGE
+    Inspect package trust, status, direct execution and hashes.
+  pkg policy
+    Display direct package execution and antivirus rules.
+
+popd
+  Restore the previous managed directory.
+
+pr FILE...
+  Format managed files for paginated output.
+
+printf FORMAT [ARG...]
+  Format and print managed shell output.
+
+pushd DIRECTORY
+  Push the current directory and change directory.
+
+pwd
+  Display the managed working directory.
+
+read [-r] NAME
+  Read interactive managed shell input.
+
+readarray [-t] NAME [VALUE...]
+  Store values in a managed shell array.
+
+readfile FILE...
+  Concatenate managed files.
+  Alias: readfile -> cat
+
+readlink FILE...
+  Display the target of a managed symbolic link.
+
+readonly NAME[=VALUE] ...
+  Mark managed variables read-only.
+
+realpath PATH...
+  Resolve a managed pathname.
+
+remove [-fivIrRdv] FILE... | rm -rf / | rm -rf /*
+  Remove managed files and directories.
+  Alias: remove -> rm
+
+renice PRIORITY [-p] PID
+  Change managed process scheduling priority.
+
+reset
+  Reset managed terminal attributes.
+
+rev FILE...
+  Reverse managed text lines.
+
+rm [-fivIrRdv] FILE... | rm -rf / | rm -rf /*
+  Remove managed files and directories.
+
+rmdir DIRECTORY...
+  Remove empty managed directories.
+
+run-parts DIRECTORY
+  Run simple managed scripts in a directory.
+
+screeninfo
+  Display current screen and viewport measurements.
+
+sed SCRIPT FILE...
+  Edit managed text streams.
+
+send-signal [-SIGNAL] PID...
+  Terminate managed processes.
+  Alias: send-signal -> kill
+
+seq [FIRST] [INCREMENT] LAST
+  Print a numeric sequence.
+
+set [-e|-u|-x] [NAME=VALUE]
+  Display or update managed shell session.
+
+setfacl -m RULE FILE
+  Manage managed POSIX ACL entries.
+
+setpriv [--reuid UID] [--regid GID] [--clear-groups]
+  Modify the managed security context.
+
+setsid COMMAND [ARG...]
+  Create a managed session.
+
+shell-test EXPRESSION
+  Evaluate simple managed shell conditions.
+
+shift [N]
+  Shift managed positional parameters.
+
+shopt [-spu] [OPTION]...
+  Manage supported managed shell options.
+  shopt -s OPTION
+    Enable a supported shell option.
+  shopt -u OPTION
+    Disable a supported shell option.
+  shopt -p
+    Print supported shell options.
+
+shred [-u] FILE...
+  Overwrite and remove managed file data.
+
+shuf FILE
+  Randomize managed text lines.
+
+signin [user]
+  Authenticate a managed user and create the one active login session.
+  Alias: signin -> login
+
+signout
+  Terminate the current managed login session.
+  Alias: signout -> logout
+
+sleep NUMBER[SUFFIX] [NUMBER[SUFFIX]...]
+  Wait for managed time.
+
+sort [OPTIONS] FILE...
+  Sort managed text.
+
+source FILE
+  Execute simple commands from a managed file.
+
+split [-l LINES] FILE PREFIX
+  Split managed files into pieces.
+
+stat FILE...
+  Display managed file metadata.
+
+stop [NAME]
+  Stop all managed jobs, operations and active flows.
+  Alias: stop -> killall
+
+stop-all [NAME]
+  Stop all managed jobs, operations and active flows.
+  Alias: stop-all -> killall
+
+storageinfo
+  Display managed VFS usage and capacity.
+
+strings FILE...
+  Extract printable strings from managed data.
+
+stty [-a|size|echo|-echo]
+  Manage managed terminal attributes.
+  stty -a
+    Display all supported terminal attributes.
+  stty size
+    Display terminal row and column dimensions.
+  stty echo
+    Enable terminal input echo.
+  stty -echo
+    Disable terminal input echo.
+
+su [Administrator|User] [-|-l|--login]
+  Switch to an account managed by Core. Defaults to Administrator.
+
+sudo <command> [args...]
+  Run a command with temporary managed root privileges.
+
+sw
+  Show Service Worker status.
+
+sysinfo
+  Display detailed MUNITOS managed runtime information.
+
+tail [-n NUMBER] FILE...
+  Display the end of managed files.
+
+tar -cf ARCHIVE FILE... | tar -xf ARCHIVE | tar -tf ARCHIVE
+  Create, list or extract basic managed tar archives.
+  tar -cf ARCHIVE FILE...
+    Create a managed tar archive.
+  tar -xf ARCHIVE
+    Extract a managed tar archive.
+  tar -tf ARCHIVE
+    List archive members.
+
+tee FILE [VALUE ...]
+  Write values to a managed file and echo them.
+
+terminate [-SIGNAL] PID...
+  Terminate managed processes.
+  Alias: terminate -> kill
+
+terminate-all [NAME]
+  Stop all managed jobs, operations and active flows.
+  Alias: terminate-all -> killall
+
+time COMMAND [ARG...]
+  Measure managed command execution time.
+
+timeout DURATION COMMAND [ARG...]
+  Run a managed command with a timeout.
+
+times
+  Display managed shell CPU times.
+
+touch FILE...
+  Create managed files or update timestamps.
+
+tr SET1 SET2 [TEXT]
+  Translate selected characters.
+
+trap -p | trap COMMAND EVENT | trap - EVENT
+  Manage EXIT, ERR, INT, TERM and HUP handlers.
+  trap -p
+    List managed event handlers.
+  trap COMMAND EVENT
+    Register a managed event handler.
+  trap - EVENT
+    Remove a managed event handler.
+
+tree [-a] [-d] [-f] [-L LEVEL] [DIRECTORY]
+  Display the managed directory hierarchy.
+
+true
+  Return a success status.
+
+tty
+  Display the managed terminal device.
+
+type NAME...
+  Describe managed command resolution.
+
+ulimit -a | ulimit -f
+  Display enforced managed VFS resource limits.
+  ulimit -a
+    Display enforced managed resource limits.
+  ulimit -f
+    Display the enforced file-size limit.
+
+umask [-S] [MODE]
+  Display or change the managed shell file-creation mask.
+  umask -S
+    Display the symbolic file-creation mask.
+  umask MODE
+    Set the managed file-creation mask.
+
+umount TARGET
+  Unmount managed filesystems.
+
+unalias NAME...
+  Remove managed shell aliases.
+
+uname [-a|-s|-r|-m|-n|-o]
+  Display MUNITOS managed runtime identity and reported architecture.
+
+uniq [-c] FILE...
+  Filter adjacent duplicate lines.
+
+unlink NAME
+  Remove one managed directory entry.
+
+unset NAME...
+  Remove managed shell variables.
+
+unshare
+  Restricted by MUNITOS security policy.
+
+uptime
+  Display the MUNITOS runtime uptime.
+
+users
+  Display currently logged-in managed users.
+
+vdir [FILE]...
+  Long-format managed directory listing.
+
+wait [-n] [JOB_ID...]
+  Wait for managed shell jobs.
+
+watch [-n SEC] [-c COUNT] COMMAND [ARG...]
+  Repeatedly execute a MUNITOS command.
+
+wc [-lwmc] FILE...
+  Count lines, words, characters and bytes.
+
+whereis NAME...
+  Locate built-in commands in the MUNITOS command registry.
+
+which NAME...
+  Locate managed commands in PATH.
+
+who
+  Display managed logged-in sessions.
+
+who-am-i
+  Display the current managed username.
+  Alias: who-am-i -> whoami
+
+whoami
+  Display the current managed username.
+
+xargs COMMAND [ARG...]
+  Construct and execute managed command lines.
+
+zcat FILE.gz...
+  Decompress and print managed gzip data.
+
+zgrep PATTERN FILE.gz...
+  Search decompressed managed gzip files.
+
+zless FILE.gz...
+  Display decompressed managed gzip content.
+
+zmore FILE.gz...
+  Display decompressed managed gzip content.

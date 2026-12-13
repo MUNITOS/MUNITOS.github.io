@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "capabilities": [
+    {
+      "name": "dom",
+      "class": "required",
+      "probe": "document.createElement",
+      "fallback": null
+    },
+    {
+      "name": "fetch",
+      "class": "required",
+      "probe": "typeof fetch === 'function'",
+      "fallback": null
+    },
+    {
+      "name": "dedicated-worker",
+      "class": "required",
+      "probe": "typeof Worker === 'function'",
+      "fallback": "must be reported; core worker consumers determine whether reduced execution is safe"
+    },
+    {
+      "name": "indexeddb",
+      "class": "optional",
+      "probe": "typeof indexedDB !== 'undefined'",
+      "fallback": "MUNITOS managed filesystem persists through localStorage when IndexedDB is unavailable; persistence status must report the selected provider."
+    },
+    {
+      "name": "webgpu",
+      "class": "optional",
+      "probe": "Boolean(navigator.gpu)",
+      "fallback": "capability-aware degraded mode; do not fake API availability"
+    },
+    {
+      "name": "sharedarraybuffer",
+      "class": "optional",
+      "probe": "typeof SharedArrayBuffer === 'function'",
+      "fallback": "ArrayBuffer path where project supports it"
+    },
+    {
+      "name": "service-worker",
+      "class": "optional",
+      "probe": "'serviceWorker' in navigator",
+      "fallback": "no service-worker dependent feature should be treated as tested when unavailable"
+    },
+    {
+      "name": "file-system-access",
+      "class": "optional",
+      "probe": "typeof showOpenFilePicker === 'function'",
+      "fallback": "managed filesystem remains the primary MUNITOS filesystem"
+    },
+    {
+      "name": "crypto-subtle",
+      "class": "required",
+      "probe": "Boolean(globalThis.crypto && crypto.subtle)",
+      "fallback": null
+    },
+    {
+      "name": "message-channel",
+      "class": "required",
+      "probe": "typeof MessageChannel === 'function'",
+      "fallback": null
+    }
+  ]
+}

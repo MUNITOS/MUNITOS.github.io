@@ -1,0 +1,21 @@
+{
+  "name": "Notepad",
+  "id": "notepad",
+  "version": "1.0.0",
+  "description": "A built-in plain-text editor for creating, opening and saving files in the MUNITOS virtual filesystem.",
+  "screenshots": [],
+  "css": "notepad.css",
+  "icon": "icon.svg",
+  "js": "notepad.js",
+  "defaultInstalled": true,
+  "loading": "on-open",
+  "fileAssociations": [
+    "txt",
+    "md",
+    "log",
+    "json",
+    "ini",
+    "cfg"
+  ],
+  "fileHandlerApi": "MUNITOSNotepadAPI"
+}
