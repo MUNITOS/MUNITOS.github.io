@@ -5,6 +5,8 @@
     "munitos/munitos.json",
     "notepad/notepad.json",
     "settings/settings.json",
-    "terminal/terminal.json"
+    "terminal/terminal.json",
+    "avesta-python-runner/avesta-python-runner.json",
+    "stronghold-crusader-ir/stronghold-crusader-ir.json"
   ]
 }
