@@ -268,7 +268,7 @@
   }
 
   async function submitAcknowledgement(ui, state) {
-    ui.setBusy('Sending the minimal visitor record.');
+    ui?.setBusy('Sending the minimal visitor record.');
     let lastError = 'The server could not confirm the request.';
 
     for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt += 1) {
@@ -299,9 +299,9 @@
             acknowledgedAt: state.acknowledgedAt,
             confirmedAt: new Date().toISOString()
           });
-          ui.setSuccess();
-          await wait(1000);
-          ui.close();
+          ui?.setSuccess();
+          if (ui) await wait(1000);
+          ui?.close();
           return;
         }
 
@@ -321,11 +321,22 @@
       status: 'pending',
       acknowledgedAt: state.acknowledgedAt
     });
-    ui.setRetry(lastError);
+    // The user already acknowledged the notice; an analytics outage must not
+    // trap them on this screen. Entry is allowed and reporting retries
+    // silently (without this notice) on a later visit.
+    ui?.close();
   }
 
   const saved = readState();
   if (saved && saved.version === 2 && saved.notice === NOTICE_VERSION && saved.status === 'recorded') return;
+
+  if (saved && saved.version === 2 && saved.notice === NOTICE_VERSION && saved.status === 'pending' && saved.acknowledgedAt) {
+    // Already acknowledged on a previous visit: retry reporting in the
+    // background and never show the blocking notice again.
+    submitting = true;
+    void submitAcknowledgement(null, saved).finally(() => { submitting = false; });
+    return;
+  }
 
   const ui = createNotice();
 
@@ -349,10 +360,6 @@
   }
 
   ui.onContinue(continueToSite);
-
-  if (saved && saved.version === 2 && saved.notice === NOTICE_VERSION && saved.status === 'pending') {
-    continueToSite();
-  }
 
   window.addEventListener('online', () => {
     const current = readState();

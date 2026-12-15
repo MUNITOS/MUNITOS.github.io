@@ -6969,7 +6969,7 @@
                       {
                         "type": "file",
                         "contentType": "application/json",
-                        "content": "{\n  \"schema\": 1,\n  \"product\": \"MUNITOS WebOS\",\n  \"version\": \"2.9.1\",\n  \"packages\": [\n    {\n      \"id\": \"test\",\n      \"source\": \"assets/js/pkg/test/\"\n    },\n    {\n      \"id\": \"testdependent\",\n      \"source\": \"assets/js/pkg/testdependent/\"\n    },\n    {\n      \"id\": \"wpcrack\",\n      \"source\": \"assets/js/pkg/wpcrack/\"\n    }\n  ]\n}\n",
+                        "content": "{\n  \"schema\": 1,\n  \"product\": \"MUNITOS WebOS\",\n  \"version\": \"2.9.1\",\n  \"packages\": [\n    {\n      \"id\": \"test\",\n      \"source\": \"assets/js/pkg/test/\"\n    },\n    {\n      \"id\": \"testdependent\",\n      \"source\": \"assets/js/pkg/testdependent/\"\n    }\n  ]\n}\n",
                         "description": "Catalog derived from package directories present in this release.",
                         "permissions": 420,
                         "ownership": {
