@@ -1,10 +1,8 @@
 # MUNITOS wallpaper assets
 
-Only `Wallpaper1.jpg` is included in each orientation folder as a lightweight test set.
+The wallpaper image collection is maintained separately and is not uploaded into this archive because of its large total size. The catalogue retains the expected paths for all 26 wallpaper entries in both orientations, even when a particular image is not packaged here. Only `Wallpaper1.jpg` in each orientation is included as a lightweight sample.
 
-When deploying your full wallpaper collection, upload the remaining images manually into these exact paths:
+- Landscape images: `assets/img/wallpapers/16x9/Wallpaper1.jpg` through `Wallpaper26.jpg`
+- Portrait images: `assets/img/wallpapers/9x16/Wallpaper1.jpg` through `Wallpaper26.jpg`
 
-- `assets/img/wallpapers/16x9/` for landscape 16:9 images
-- `assets/img/wallpapers/9x16/` for portrait 9:16 images
-
-The filenames and all gallery entries remain defined in `assets/js/apps/settings/settings.js`. Keep each filename and its matching orientation path unchanged (for example, `Wallpaper2.png` in both folders). Missing images are intentionally not bundled and may show as unavailable until you upload them. The folders and Settings paths are intentionally preserved so future updates do not need to redownload the wallpaper library.
+The remaining image files are expected to exist in the separate wallpaper collection and can be copied to these paths during deployment. Settings keeps every registered entry visible. Entries whose image files are absent from this archive are marked `Not included in archive` and cannot be selected until the matching assets are deployed.

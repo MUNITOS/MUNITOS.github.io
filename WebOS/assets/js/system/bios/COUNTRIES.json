@@ -1,0 +1,7290 @@
+{
+  "schema": 1,
+  "format": "MUNITOS.BIOS.Countries",
+  "version": "2.9.1",
+  "dataSource": "ISO 3166 country identifiers; CLDR territory-language rankings and time-zone metadata; country-level centroid coordinates where available.",
+  "countries": {
+    "AD": {
+      "name": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "numeric": "020",
+      "locale": "ca-AD",
+      "language": "ca-AD",
+      "languages": [
+        "ca-AD",
+        "es-AD",
+        "fr-AD"
+      ],
+      "timeZone": "Europe/Andorra",
+      "timeZones": [
+        "Europe/Andorra"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "AD",
+      "geo": null
+    },
+    "AE": {
+      "name": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "numeric": "784",
+      "locale": "ar-AE",
+      "language": "ar-AE",
+      "languages": [
+        "ar-AE",
+        "en-AE",
+        "ml-AE",
+        "ps-AE",
+        "bal-AE",
+        "fa-AE"
+      ],
+      "timeZone": "Asia/Dubai",
+      "timeZones": [
+        "Asia/Dubai"
+      ],
+      "currency": "AED",
+      "currencies": [
+        "AED"
+      ],
+      "countryCode": "AE",
+      "geo": {
+        "latitude": 24,
+        "longitude": 54,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "iso2": "AF",
+      "iso3": "AFG",
+      "numeric": "004",
+      "locale": "fa-AF",
+      "language": "fa-AF",
+      "languages": [
+        "fa-AF",
+        "ps-AF",
+        "haz-AF",
+        "uz-Arab-AF",
+        "tk-AF",
+        "prd-AF"
+      ],
+      "timeZone": "Asia/Kabul",
+      "timeZones": [
+        "Asia/Kabul"
+      ],
+      "currency": "AFN",
+      "currencies": [
+        "AFN"
+      ],
+      "countryCode": "AF",
+      "geo": {
+        "latitude": 33,
+        "longitude": 65,
+        "accuracyMeters": 250604,
+        "precision": "country-centroid"
+      }
+    },
+    "AG": {
+      "name": "Antigua & Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "numeric": "028",
+      "locale": "en-AG",
+      "language": "en-AG",
+      "languages": [
+        "en-AG",
+        "pt-AG"
+      ],
+      "timeZone": "America/Antigua",
+      "timeZones": [
+        "America/Antigua"
+      ],
+      "currency": "XCD",
+      "currencies": [
+        "XCD"
+      ],
+      "countryCode": "AG",
+      "geo": {
+        "latitude": 17.05,
+        "longitude": -61.8,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "AI": {
+      "name": "Anguilla",
+      "iso2": "AI",
+      "iso3": "AIA",
+      "numeric": "660",
+      "locale": "en-AI",
+      "language": "en-AI",
+      "languages": [
+        "en-AI"
+      ],
+      "timeZone": "America/Anguilla",
+      "timeZones": [
+        "America/Anguilla"
+      ],
+      "currency": "XCD",
+      "currencies": [
+        "XCD"
+      ],
+      "countryCode": "AI",
+      "geo": {
+        "latitude": 18.25,
+        "longitude": -63.16666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "AL": {
+      "name": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "numeric": "008",
+      "locale": "sq-AL",
+      "language": "sq-AL",
+      "languages": [
+        "sq-AL",
+        "el-AL"
+      ],
+      "timeZone": "Europe/Tirane",
+      "timeZones": [
+        "Europe/Tirane"
+      ],
+      "currency": "ALL",
+      "currencies": [
+        "ALL"
+      ],
+      "countryCode": "AL",
+      "geo": {
+        "latitude": 41,
+        "longitude": 20,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "AM": {
+      "name": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "numeric": "051",
+      "locale": "hy-AM",
+      "language": "hy-AM",
+      "languages": [
+        "hy-AM",
+        "ku-AM"
+      ],
+      "timeZone": "Asia/Yerevan",
+      "timeZones": [
+        "Asia/Yerevan"
+      ],
+      "currency": "AMD",
+      "currencies": [
+        "AMD"
+      ],
+      "countryCode": "AM",
+      "geo": {
+        "latitude": 40,
+        "longitude": 45,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "AO": {
+      "name": "Angola",
+      "iso2": "AO",
+      "iso3": "AGO",
+      "numeric": "024",
+      "locale": "pt-AO",
+      "language": "pt-AO",
+      "languages": [
+        "pt-AO",
+        "umb-AO",
+        "kmb-AO"
+      ],
+      "timeZone": "Africa/Luanda",
+      "timeZones": [
+        "Africa/Luanda"
+      ],
+      "currency": "AOA",
+      "currencies": [
+        "AOA"
+      ],
+      "countryCode": "AO",
+      "geo": {
+        "latitude": -12.5,
+        "longitude": 18.5,
+        "accuracyMeters": 346472,
+        "precision": "country-centroid"
+      }
+    },
+    "AQ": {
+      "name": "Antarctica",
+      "iso2": "AQ",
+      "iso3": "ATA",
+      "numeric": "010",
+      "locale": "und-AQ",
+      "language": "und-AQ",
+      "languages": [
+        "und-AQ"
+      ],
+      "timeZone": "Antarctica/Casey",
+      "timeZones": [
+        "Antarctica/Casey",
+        "Antarctica/Davis",
+        "Antarctica/DumontDUrville",
+        "Antarctica/Mawson",
+        "Antarctica/McMurdo",
+        "Antarctica/Palmer",
+        "Antarctica/Rothera",
+        "Antarctica/Syowa",
+        "Antarctica/Vostok"
+      ],
+      "currency": null,
+      "currencies": [],
+      "countryCode": "AQ",
+      "geo": null
+    },
+    "AR": {
+      "name": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "numeric": "032",
+      "locale": "es-AR",
+      "language": "es-AR",
+      "languages": [
+        "es-AR",
+        "en-AR"
+      ],
+      "timeZone": "America/Argentina/Buenos_Aires",
+      "timeZones": [
+        "America/Argentina/Buenos_Aires",
+        "America/Argentina/Cordoba",
+        "America/Argentina/Catamarca",
+        "America/Argentina/La_Rioja",
+        "America/Argentina/Jujuy",
+        "America/Argentina/San_Luis",
+        "America/Argentina/Mendoza",
+        "America/Argentina/Rio_Gallegos",
+        "America/Argentina/Salta",
+        "America/Argentina/Tucuman",
+        "America/Argentina/San_Juan",
+        "America/Argentina/Ushuaia"
+      ],
+      "currency": "ARS",
+      "currencies": [
+        "ARS"
+      ],
+      "countryCode": "AR",
+      "geo": {
+        "latitude": -34,
+        "longitude": -64,
+        "accuracyMeters": 517417,
+        "precision": "country-centroid"
+      }
+    },
+    "AS": {
+      "name": "American Samoa",
+      "iso2": "AS",
+      "iso3": "ASM",
+      "numeric": "016",
+      "locale": "sm-AS",
+      "language": "sm-AS",
+      "languages": [
+        "sm-AS",
+        "en-AS"
+      ],
+      "timeZone": "Pacific/Pago_Pago",
+      "timeZones": [
+        "Pacific/Pago_Pago"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "AS",
+      "geo": {
+        "latitude": -14.33333333,
+        "longitude": -170,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "AT": {
+      "name": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "numeric": "040",
+      "locale": "de-AT",
+      "language": "de-AT",
+      "languages": [
+        "de-AT",
+        "bar-AT",
+        "en-AT",
+        "fr-AT",
+        "it-AT",
+        "hr-AT",
+        "sl-AT",
+        "hu-AT"
+      ],
+      "timeZone": "Europe/Vienna",
+      "timeZones": [
+        "Europe/Vienna"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "AT",
+      "geo": {
+        "latitude": 47.33333333,
+        "longitude": 13.33333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "AU": {
+      "name": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "numeric": "036",
+      "locale": "en-AU",
+      "language": "en-AU",
+      "languages": [
+        "en-AU",
+        "zh-Hant-AU",
+        "it-AU"
+      ],
+      "timeZone": "Australia/Sydney",
+      "timeZones": [
+        "Australia/Sydney",
+        "Australia/Adelaide",
+        "Australia/Broken_Hill",
+        "Australia/Brisbane",
+        "Australia/Darwin",
+        "Australia/Eucla",
+        "Australia/Hobart",
+        "Australia/Lindeman",
+        "Australia/Lord_Howe",
+        "Australia/Melbourne",
+        "Antarctica/Macquarie",
+        "Australia/Perth"
+      ],
+      "currency": "AUD",
+      "currencies": [
+        "AUD"
+      ],
+      "countryCode": "AU",
+      "geo": {
+        "latitude": -27,
+        "longitude": 133,
+        "accuracyMeters": 860613,
+        "precision": "country-centroid"
+      }
+    },
+    "AW": {
+      "name": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "numeric": "533",
+      "locale": "nl-AW",
+      "language": "nl-AW",
+      "languages": [
+        "nl-AW",
+        "pap-AW",
+        "en-AW"
+      ],
+      "timeZone": "America/Aruba",
+      "timeZones": [
+        "America/Aruba"
+      ],
+      "currency": "AWG",
+      "currencies": [
+        "AWG"
+      ],
+      "countryCode": "AW",
+      "geo": {
+        "latitude": 12.5,
+        "longitude": -69.96666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "AX": {
+      "name": "Åland Islands",
+      "iso2": "AX",
+      "iso3": "ALA",
+      "numeric": "248",
+      "locale": "sv-AX",
+      "language": "sv-AX",
+      "languages": [
+        "sv-AX"
+      ],
+      "timeZone": "Europe/Mariehamn",
+      "timeZones": [
+        "Europe/Mariehamn"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "AX",
+      "geo": null
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "iso2": "AZ",
+      "iso3": "AZE",
+      "numeric": "031",
+      "locale": "az-AZ",
+      "language": "az-AZ",
+      "languages": [
+        "az-AZ",
+        "az-Cyrl-AZ",
+        "tly-AZ"
+      ],
+      "timeZone": "Asia/Baku",
+      "timeZones": [
+        "Asia/Baku"
+      ],
+      "currency": "AZN",
+      "currencies": [
+        "AZN"
+      ],
+      "countryCode": "AZ",
+      "geo": {
+        "latitude": 40.5,
+        "longitude": 47.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BA": {
+      "name": "Bosnia & Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "numeric": "070",
+      "locale": "bs-BA",
+      "language": "bs-BA",
+      "languages": [
+        "bs-BA",
+        "bs-Cyrl-BA",
+        "en-BA",
+        "hr-BA",
+        "sr-BA",
+        "sr-Latn-BA"
+      ],
+      "timeZone": "Europe/Sarajevo",
+      "timeZones": [
+        "Europe/Sarajevo"
+      ],
+      "currency": "BAM",
+      "currencies": [
+        "BAM"
+      ],
+      "countryCode": "BA",
+      "geo": {
+        "latitude": 44,
+        "longitude": 18,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BB": {
+      "name": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "numeric": "052",
+      "locale": "en-BB",
+      "language": "en-BB",
+      "languages": [
+        "en-BB"
+      ],
+      "timeZone": "America/Barbados",
+      "timeZones": [
+        "America/Barbados"
+      ],
+      "currency": "BBD",
+      "currencies": [
+        "BBD"
+      ],
+      "countryCode": "BB",
+      "geo": {
+        "latitude": 13.16666666,
+        "longitude": -59.53333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "iso2": "BD",
+      "iso3": "BGD",
+      "numeric": "050",
+      "locale": "bn-BD",
+      "language": "bn-BD",
+      "languages": [
+        "bn-BD",
+        "en-BD",
+        "rkt-BD",
+        "syl-BD"
+      ],
+      "timeZone": "Asia/Dhaka",
+      "timeZones": [
+        "Asia/Dhaka"
+      ],
+      "currency": "BDT",
+      "currencies": [
+        "BDT"
+      ],
+      "countryCode": "BD",
+      "geo": {
+        "latitude": 24,
+        "longitude": 90,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BE": {
+      "name": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "numeric": "056",
+      "locale": "nl-BE",
+      "language": "nl-BE",
+      "languages": [
+        "nl-BE",
+        "en-BE",
+        "fr-BE",
+        "de-BE",
+        "vls-BE",
+        "wa-BE"
+      ],
+      "timeZone": "Europe/Brussels",
+      "timeZones": [
+        "Europe/Brussels"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "BE",
+      "geo": {
+        "latitude": 50.83333333,
+        "longitude": 4,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BF": {
+      "name": "Burkina Faso",
+      "iso2": "BF",
+      "iso3": "BFA",
+      "numeric": "854",
+      "locale": "fr-BF",
+      "language": "fr-BF",
+      "languages": [
+        "fr-BF",
+        "mos-BF",
+        "dyu-BF"
+      ],
+      "timeZone": "Africa/Ouagadougou",
+      "timeZones": [
+        "Africa/Ouagadougou"
+      ],
+      "currency": "XOF",
+      "currencies": [
+        "XOF"
+      ],
+      "countryCode": "BF",
+      "geo": {
+        "latitude": 13,
+        "longitude": -2,
+        "accuracyMeters": 162122,
+        "precision": "country-centroid"
+      }
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "numeric": "100",
+      "locale": "bg-BG",
+      "language": "bg-BG",
+      "languages": [
+        "bg-BG",
+        "en-BG",
+        "ru-BG",
+        "tr-BG",
+        "de-BG"
+      ],
+      "timeZone": "Europe/Sofia",
+      "timeZones": [
+        "Europe/Sofia"
+      ],
+      "currency": "BGN",
+      "currencies": [
+        "BGN"
+      ],
+      "countryCode": "BG",
+      "geo": {
+        "latitude": 43,
+        "longitude": 25,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BH": {
+      "name": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "numeric": "048",
+      "locale": "ar-BH",
+      "language": "ar-BH",
+      "languages": [
+        "ar-BH",
+        "ml-BH"
+      ],
+      "timeZone": "Asia/Bahrain",
+      "timeZones": [
+        "Asia/Bahrain"
+      ],
+      "currency": "BHD",
+      "currencies": [
+        "BHD"
+      ],
+      "countryCode": "BH",
+      "geo": {
+        "latitude": 26,
+        "longitude": 50.55,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BI": {
+      "name": "Burundi",
+      "iso2": "BI",
+      "iso3": "BDI",
+      "numeric": "108",
+      "locale": "rn-BI",
+      "language": "rn-BI",
+      "languages": [
+        "rn-BI",
+        "fr-BI",
+        "en-BI"
+      ],
+      "timeZone": "Africa/Bujumbura",
+      "timeZones": [
+        "Africa/Bujumbura"
+      ],
+      "currency": "BIF",
+      "currencies": [
+        "BIF"
+      ],
+      "countryCode": "BI",
+      "geo": {
+        "latitude": -3.5,
+        "longitude": 30,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BJ": {
+      "name": "Benin",
+      "iso2": "BJ",
+      "iso3": "BEN",
+      "numeric": "204",
+      "locale": "fr-BJ",
+      "language": "fr-BJ",
+      "languages": [
+        "fr-BJ",
+        "fon-BJ",
+        "yo-BJ"
+      ],
+      "timeZone": "Africa/Porto-Novo",
+      "timeZones": [
+        "Africa/Porto-Novo"
+      ],
+      "currency": "XOF",
+      "currencies": [
+        "XOF"
+      ],
+      "countryCode": "BJ",
+      "geo": {
+        "latitude": 9.5,
+        "longitude": 2.25,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BL": {
+      "name": "St. Barthélemy",
+      "iso2": "BL",
+      "iso3": "BLM",
+      "numeric": "652",
+      "locale": "fr-BL",
+      "language": "fr-BL",
+      "languages": [
+        "fr-BL"
+      ],
+      "timeZone": "America/St_Barthelemy",
+      "timeZones": [
+        "America/St_Barthelemy"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "BL",
+      "geo": null
+    },
+    "BM": {
+      "name": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "numeric": "060",
+      "locale": "en-BM",
+      "language": "en-BM",
+      "languages": [
+        "en-BM"
+      ],
+      "timeZone": "Atlantic/Bermuda",
+      "timeZones": [
+        "Atlantic/Bermuda"
+      ],
+      "currency": "BMD",
+      "currencies": [
+        "BMD"
+      ],
+      "countryCode": "BM",
+      "geo": {
+        "latitude": 32.33333333,
+        "longitude": -64.75,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BN": {
+      "name": "Brunei",
+      "iso2": "BN",
+      "iso3": "BRN",
+      "numeric": "096",
+      "locale": "ms-BN",
+      "language": "ms-BN",
+      "languages": [
+        "ms-BN",
+        "zh-Hant-BN",
+        "ms-Arab-BN",
+        "en-BN"
+      ],
+      "timeZone": "Asia/Brunei",
+      "timeZones": [
+        "Asia/Brunei"
+      ],
+      "currency": "BND",
+      "currencies": [
+        "BND"
+      ],
+      "countryCode": "BN",
+      "geo": {
+        "latitude": 4.5,
+        "longitude": 114.66666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BO": {
+      "name": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "numeric": "068",
+      "locale": "es-BO",
+      "language": "es-BO",
+      "languages": [
+        "es-BO",
+        "qu-BO",
+        "ay-BO"
+      ],
+      "timeZone": "America/La_Paz",
+      "timeZones": [
+        "America/La_Paz"
+      ],
+      "currency": "BOB",
+      "currencies": [
+        "BOB"
+      ],
+      "countryCode": "BO",
+      "geo": {
+        "latitude": -17,
+        "longitude": -65,
+        "accuracyMeters": 325239,
+        "precision": "country-centroid"
+      }
+    },
+    "BQ": {
+      "name": "Caribbean Netherlands",
+      "iso2": "BQ",
+      "iso3": "BES",
+      "numeric": "535",
+      "locale": "nl-BQ",
+      "language": "nl-BQ",
+      "languages": [
+        "nl-BQ",
+        "pap-BQ"
+      ],
+      "timeZone": "America/Kralendijk",
+      "timeZones": [
+        "America/Kralendijk"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "BQ",
+      "geo": null
+    },
+    "BR": {
+      "name": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "numeric": "076",
+      "locale": "pt-BR",
+      "language": "pt-BR",
+      "languages": [
+        "pt-BR",
+        "en-BR",
+        "vec-BR"
+      ],
+      "timeZone": "America/Sao_Paulo",
+      "timeZones": [
+        "America/Sao_Paulo",
+        "America/Araguaina",
+        "America/Belem",
+        "America/Boa_Vista",
+        "America/Cuiaba",
+        "America/Campo_Grande",
+        "America/Eirunepe",
+        "America/Noronha",
+        "America/Fortaleza",
+        "America/Manaus",
+        "America/Maceio",
+        "America/Porto_Velho",
+        "America/Rio_Branco",
+        "America/Recife",
+        "America/Bahia",
+        "America/Santarem"
+      ],
+      "currency": "BRL",
+      "currencies": [
+        "BRL"
+      ],
+      "countryCode": "BR",
+      "geo": {
+        "latitude": -10,
+        "longitude": -55,
+        "accuracyMeters": 905523,
+        "precision": "country-centroid"
+      }
+    },
+    "BS": {
+      "name": "Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "numeric": "044",
+      "locale": "en-BS",
+      "language": "en-BS",
+      "languages": [
+        "en-BS"
+      ],
+      "timeZone": "America/Nassau",
+      "timeZones": [
+        "America/Nassau"
+      ],
+      "currency": "BSD",
+      "currencies": [
+        "BSD"
+      ],
+      "countryCode": "BS",
+      "geo": {
+        "latitude": 24.25,
+        "longitude": -76,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BT": {
+      "name": "Bhutan",
+      "iso2": "BT",
+      "iso3": "BTN",
+      "numeric": "064",
+      "locale": "dz-BT",
+      "language": "dz-BT",
+      "languages": [
+        "dz-BT",
+        "ne-BT",
+        "tsj-BT",
+        "en-BT",
+        "lep-BT"
+      ],
+      "timeZone": "Asia/Thimphu",
+      "timeZones": [
+        "Asia/Thimphu"
+      ],
+      "currency": "INR",
+      "currencies": [
+        "INR",
+        "BTN"
+      ],
+      "countryCode": "BT",
+      "geo": {
+        "latitude": 27.5,
+        "longitude": 90.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BV": {
+      "name": "Bouvet Island",
+      "iso2": "BV",
+      "iso3": "BVT",
+      "numeric": "074",
+      "locale": "no-BV",
+      "language": "no-BV",
+      "languages": [
+        "no-BV"
+      ],
+      "timeZone": "UTC",
+      "timeZones": [],
+      "currency": "NOK",
+      "currencies": [
+        "NOK"
+      ],
+      "countryCode": "BV",
+      "geo": null
+    },
+    "BW": {
+      "name": "Botswana",
+      "iso2": "BW",
+      "iso3": "BWA",
+      "numeric": "072",
+      "locale": "en-BW",
+      "language": "en-BW",
+      "languages": [
+        "en-BW",
+        "tn-BW"
+      ],
+      "timeZone": "Africa/Gaborone",
+      "timeZones": [
+        "Africa/Gaborone"
+      ],
+      "currency": "BWP",
+      "currencies": [
+        "BWP"
+      ],
+      "countryCode": "BW",
+      "geo": {
+        "latitude": -22,
+        "longitude": 24,
+        "accuracyMeters": 236727,
+        "precision": "country-centroid"
+      }
+    },
+    "BY": {
+      "name": "Belarus",
+      "iso2": "BY",
+      "iso3": "BLR",
+      "numeric": "112",
+      "locale": "be-BY",
+      "language": "be-BY",
+      "languages": [
+        "be-BY",
+        "ru-BY"
+      ],
+      "timeZone": "Europe/Minsk",
+      "timeZones": [
+        "Europe/Minsk"
+      ],
+      "currency": "BYN",
+      "currencies": [
+        "BYN"
+      ],
+      "countryCode": "BY",
+      "geo": {
+        "latitude": 53,
+        "longitude": 28,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "BZ": {
+      "name": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "numeric": "084",
+      "locale": "en-BZ",
+      "language": "en-BZ",
+      "languages": [
+        "en-BZ",
+        "es-BZ"
+      ],
+      "timeZone": "America/Belize",
+      "timeZones": [
+        "America/Belize"
+      ],
+      "currency": "BZD",
+      "currencies": [
+        "BZD"
+      ],
+      "countryCode": "BZ",
+      "geo": {
+        "latitude": 17.25,
+        "longitude": -88.75,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "CA": {
+      "name": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "numeric": "124",
+      "locale": "en-CA",
+      "language": "en-CA",
+      "languages": [
+        "en-CA",
+        "fr-CA",
+        "es-CA",
+        "zh-CA",
+        "pa-CA",
+        "ar-CA",
+        "hi-CA",
+        "fil-CA",
+        "yue-CA",
+        "it-CA",
+        "de-CA",
+        "ur-CA",
+        "iu-CA",
+        "iu-Latn-CA",
+        "crk-CA",
+        "chp-CA"
+      ],
+      "timeZone": "America/Toronto",
+      "timeZones": [
+        "America/Toronto",
+        "America/Creston",
+        "America/Edmonton",
+        "America/Fort_Nelson",
+        "America/Glace_Bay",
+        "America/Goose_Bay",
+        "America/Halifax",
+        "America/Iqaluit",
+        "America/Moncton",
+        "America/Resolute",
+        "America/Regina",
+        "America/St_Johns",
+        "America/Vancouver",
+        "America/Winnipeg",
+        "America/Blanc-Sablon",
+        "America/Cambridge_Bay",
+        "America/Dawson",
+        "America/Dawson_Creek",
+        "America/Rankin_Inlet",
+        "America/Inuvik",
+        "America/Whitehorse",
+        "America/Swift_Current",
+        "America/Atikokan"
+      ],
+      "currency": "CAD",
+      "currencies": [
+        "CAD"
+      ],
+      "countryCode": "CA",
+      "geo": {
+        "latitude": 60,
+        "longitude": -95,
+        "accuracyMeters": 980515,
+        "precision": "country-centroid"
+      }
+    },
+    "CC": {
+      "name": "Cocos (Keeling) Islands",
+      "iso2": "CC",
+      "iso3": "CCK",
+      "numeric": "166",
+      "locale": "en-CC",
+      "language": "en-CC",
+      "languages": [
+        "en-CC",
+        "ms-Arab-CC"
+      ],
+      "timeZone": "Indian/Cocos",
+      "timeZones": [
+        "Indian/Cocos"
+      ],
+      "currency": "AUD",
+      "currencies": [
+        "AUD"
+      ],
+      "countryCode": "CC",
+      "geo": {
+        "latitude": -12.5,
+        "longitude": 96.83333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "CD": {
+      "name": "Congo - Kinshasa",
+      "iso2": "CD",
+      "iso3": "COD",
+      "numeric": "180",
+      "locale": "fr-CD",
+      "language": "fr-CD",
+      "languages": [
+        "fr-CD",
+        "sw-CD",
+        "lua-CD",
+        "ln-CD",
+        "lu-CD",
+        "kg-CD"
+      ],
+      "timeZone": "Africa/Kinshasa",
+      "timeZones": [
+        "Africa/Kinshasa",
+        "Africa/Lubumbashi"
+      ],
+      "currency": "CDF",
+      "currencies": [
+        "CDF"
+      ],
+      "countryCode": "CD",
+      "geo": {
+        "latitude": 0,
+        "longitude": 25,
+        "accuracyMeters": 475166,
+        "precision": "country-centroid"
+      }
+    },
+    "CF": {
+      "name": "Central African Republic",
+      "iso2": "CF",
+      "iso3": "CAF",
+      "numeric": "140",
+      "locale": "sg-CF",
+      "language": "sg-CF",
+      "languages": [
+        "sg-CF",
+        "fr-CF"
+      ],
+      "timeZone": "Africa/Bangui",
+      "timeZones": [
+        "Africa/Bangui"
+      ],
+      "currency": "XAF",
+      "currencies": [
+        "XAF"
+      ],
+      "countryCode": "CF",
+      "geo": {
+        "latitude": 7,
+        "longitude": 21,
+        "accuracyMeters": 244921,
+        "precision": "country-centroid"
+      }
+    },
+    "CG": {
+      "name": "Congo - Brazzaville",
+      "iso2": "CG",
+      "iso3": "COG",
+      "numeric": "178",
+      "locale": "fr-CG",
+      "language": "fr-CG",
+      "languages": [
+        "fr-CG",
+        "ln-CG"
+      ],
+      "timeZone": "Africa/Brazzaville",
+      "timeZones": [
+        "Africa/Brazzaville"
+      ],
+      "currency": "XAF",
+      "currencies": [
+        "XAF"
+      ],
+      "countryCode": "CG",
+      "geo": {
+        "latitude": -1,
+        "longitude": 15,
+        "accuracyMeters": 181468,
+        "precision": "country-centroid"
+      }
+    },
+    "CH": {
+      "name": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "numeric": "756",
+      "locale": "de-CH",
+      "language": "de-CH",
+      "languages": [
+        "de-CH",
+        "gsw-CH",
+        "en-CH",
+        "fr-CH",
+        "it-CH",
+        "lmo-CH",
+        "pt-CH",
+        "rm-CH"
+      ],
+      "timeZone": "Europe/Zurich",
+      "timeZones": [
+        "Europe/Zurich"
+      ],
+      "currency": "CHF",
+      "currencies": [
+        "CHF"
+      ],
+      "countryCode": "CH",
+      "geo": {
+        "latitude": 47,
+        "longitude": 8,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "CI": {
+      "name": "Côte d’Ivoire",
+      "iso2": "CI",
+      "iso3": "CIV",
+      "numeric": "384",
+      "locale": "fr-CI",
+      "language": "fr-CI",
+      "languages": [
+        "fr-CI",
+        "bci-CI",
+        "sef-CI",
+        "dnj-CI"
+      ],
+      "timeZone": "Africa/Abidjan",
+      "timeZones": [
+        "Africa/Abidjan"
+      ],
+      "currency": "XOF",
+      "currencies": [
+        "XOF"
+      ],
+      "countryCode": "CI",
+      "geo": {
+        "latitude": 8,
+        "longitude": -5,
+        "accuracyMeters": 176208,
+        "precision": "country-centroid"
+      }
+    },
+    "CK": {
+      "name": "Cook Islands",
+      "iso2": "CK",
+      "iso3": "COK",
+      "numeric": "184",
+      "locale": "en-CK",
+      "language": "en-CK",
+      "languages": [
+        "en-CK"
+      ],
+      "timeZone": "Pacific/Rarotonga",
+      "timeZones": [
+        "Pacific/Rarotonga"
+      ],
+      "currency": "NZD",
+      "currencies": [
+        "NZD"
+      ],
+      "countryCode": "CK",
+      "geo": {
+        "latitude": -21.23333333,
+        "longitude": -159.76666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "CL": {
+      "name": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "numeric": "152",
+      "locale": "es-CL",
+      "language": "es-CL",
+      "languages": [
+        "es-CL",
+        "en-CL",
+        "arn-CL"
+      ],
+      "timeZone": "America/Santiago",
+      "timeZones": [
+        "America/Santiago",
+        "Pacific/Easter",
+        "America/Punta_Arenas"
+      ],
+      "currency": "CLP",
+      "currencies": [
+        "CLP"
+      ],
+      "countryCode": "CL",
+      "geo": {
+        "latitude": -30,
+        "longitude": -71,
+        "accuracyMeters": 269822,
+        "precision": "country-centroid"
+      }
+    },
+    "CM": {
+      "name": "Cameroon",
+      "iso2": "CM",
+      "iso3": "CMR",
+      "numeric": "120",
+      "locale": "fr-CM",
+      "language": "fr-CM",
+      "languages": [
+        "fr-CM",
+        "en-CM",
+        "bum-CM",
+        "ff-CM",
+        "ewo-CM",
+        "ybb-CM",
+        "bbj-CM",
+        "nnh-CM",
+        "bkm-CM",
+        "bas-CM",
+        "bax-CM",
+        "byv-CM",
+        "mua-CM"
+      ],
+      "timeZone": "Africa/Douala",
+      "timeZones": [
+        "Africa/Douala"
+      ],
+      "currency": "XAF",
+      "currencies": [
+        "XAF"
+      ],
+      "countryCode": "CM",
+      "geo": {
+        "latitude": 6,
+        "longitude": 12,
+        "accuracyMeters": 213961,
+        "precision": "country-centroid"
+      }
+    },
+    "CN": {
+      "name": "China",
+      "iso2": "CN",
+      "iso3": "CHN",
+      "numeric": "156",
+      "locale": "zh-CN",
+      "language": "zh-CN",
+      "languages": [
+        "zh-CN",
+        "wuu-CN",
+        "yue-CN",
+        "yue-Hans-CN",
+        "hsn-CN",
+        "hak-CN",
+        "nan-CN",
+        "gan-CN",
+        "ug-CN",
+        "za-CN",
+        "mn-Mong-CN",
+        "bo-CN",
+        "ko-CN"
+      ],
+      "timeZone": "Asia/Shanghai",
+      "timeZones": [
+        "Asia/Shanghai",
+        "Asia/Urumqi"
+      ],
+      "currency": "CNY",
+      "currencies": [
+        "CNY"
+      ],
+      "countryCode": "CN",
+      "geo": {
+        "latitude": 35,
+        "longitude": 105,
+        "accuracyMeters": 963444,
+        "precision": "country-centroid"
+      }
+    },
+    "CO": {
+      "name": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "numeric": "170",
+      "locale": "es-CO",
+      "language": "es-CO",
+      "languages": [
+        "es-CO"
+      ],
+      "timeZone": "America/Bogota",
+      "timeZones": [
+        "America/Bogota"
+      ],
+      "currency": "COP",
+      "currencies": [
+        "COP"
+      ],
+      "countryCode": "CO",
+      "geo": {
+        "latitude": 4,
+        "longitude": -72,
+        "accuracyMeters": 331568,
+        "precision": "country-centroid"
+      }
+    },
+    "CR": {
+      "name": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "numeric": "188",
+      "locale": "es-CR",
+      "language": "es-CR",
+      "languages": [
+        "es-CR"
+      ],
+      "timeZone": "America/Costa_Rica",
+      "timeZones": [
+        "America/Costa_Rica"
+      ],
+      "currency": "CRC",
+      "currencies": [
+        "CRC"
+      ],
+      "countryCode": "CR",
+      "geo": {
+        "latitude": 10,
+        "longitude": -84,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "CU": {
+      "name": "Cuba",
+      "iso2": "CU",
+      "iso3": "CUB",
+      "numeric": "192",
+      "locale": "es-CU",
+      "language": "es-CU",
+      "languages": [
+        "es-CU"
+      ],
+      "timeZone": "America/Havana",
+      "timeZones": [
+        "America/Havana"
+      ],
+      "currency": "CUP",
+      "currencies": [
+        "CUP"
+      ],
+      "countryCode": "CU",
+      "geo": {
+        "latitude": 21.5,
+        "longitude": -80,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "CV": {
+      "name": "Cape Verde",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "numeric": "132",
+      "locale": "pt-CV",
+      "language": "pt-CV",
+      "languages": [
+        "pt-CV",
+        "kea-CV"
+      ],
+      "timeZone": "Atlantic/Cape_Verde",
+      "timeZones": [
+        "Atlantic/Cape_Verde"
+      ],
+      "currency": "CVE",
+      "currencies": [
+        "CVE"
+      ],
+      "countryCode": "CV",
+      "geo": {
+        "latitude": 16,
+        "longitude": -24,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "CW": {
+      "name": "Curaçao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "numeric": "531",
+      "locale": "pap-CW",
+      "language": "pap-CW",
+      "languages": [
+        "pap-CW",
+        "nl-CW",
+        "es-CW"
+      ],
+      "timeZone": "America/Curacao",
+      "timeZones": [
+        "America/Curacao"
+      ],
+      "currency": "XCG",
+      "currencies": [
+        "XCG"
+      ],
+      "countryCode": "CW",
+      "geo": null
+    },
+    "CX": {
+      "name": "Christmas Island",
+      "iso2": "CX",
+      "iso3": "CXR",
+      "numeric": "162",
+      "locale": "en-CX",
+      "language": "en-CX",
+      "languages": [
+        "en-CX"
+      ],
+      "timeZone": "Indian/Christmas",
+      "timeZones": [
+        "Indian/Christmas"
+      ],
+      "currency": "AUD",
+      "currencies": [
+        "AUD"
+      ],
+      "countryCode": "CX",
+      "geo": {
+        "latitude": -10.5,
+        "longitude": 105.66666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "CY": {
+      "name": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "numeric": "196",
+      "locale": "el-CY",
+      "language": "el-CY",
+      "languages": [
+        "el-CY",
+        "en-CY",
+        "tr-CY",
+        "fr-CY"
+      ],
+      "timeZone": "Asia/Nicosia",
+      "timeZones": [
+        "Asia/Nicosia",
+        "Asia/Famagusta"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "CY",
+      "geo": {
+        "latitude": 35,
+        "longitude": 33,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "CZ": {
+      "name": "Czechia",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "numeric": "203",
+      "locale": "cs-CZ",
+      "language": "cs-CZ",
+      "languages": [
+        "cs-CZ",
+        "en-CZ",
+        "sk-CZ",
+        "de-CZ"
+      ],
+      "timeZone": "Europe/Prague",
+      "timeZones": [
+        "Europe/Prague"
+      ],
+      "currency": "CZK",
+      "currencies": [
+        "CZK"
+      ],
+      "countryCode": "CZ",
+      "geo": {
+        "latitude": 49.75,
+        "longitude": 15.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "DE": {
+      "name": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "numeric": "276",
+      "locale": "de-DE",
+      "language": "de-DE",
+      "languages": [
+        "de-DE",
+        "en-DE",
+        "fr-DE",
+        "bar-DE",
+        "nds-DE",
+        "nl-DE",
+        "it-DE",
+        "es-DE",
+        "ru-DE",
+        "vmf-DE",
+        "tr-DE",
+        "gsw-DE",
+        "da-DE",
+        "swg-DE",
+        "frr-DE"
+      ],
+      "timeZone": "Europe/Berlin",
+      "timeZones": [
+        "Europe/Berlin",
+        "Europe/Busingen"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "DE",
+      "geo": {
+        "latitude": 51,
+        "longitude": 9,
+        "accuracyMeters": 185434,
+        "precision": "country-centroid"
+      }
+    },
+    "DJ": {
+      "name": "Djibouti",
+      "iso2": "DJ",
+      "iso3": "DJI",
+      "numeric": "262",
+      "locale": "fr-DJ",
+      "language": "fr-DJ",
+      "languages": [
+        "fr-DJ",
+        "aa-DJ",
+        "so-DJ",
+        "ar-DJ"
+      ],
+      "timeZone": "Africa/Djibouti",
+      "timeZones": [
+        "Africa/Djibouti"
+      ],
+      "currency": "DJF",
+      "currencies": [
+        "DJF"
+      ],
+      "countryCode": "DJ",
+      "geo": {
+        "latitude": 11.5,
+        "longitude": 43,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "DK": {
+      "name": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "numeric": "208",
+      "locale": "da-DK",
+      "language": "da-DK",
+      "languages": [
+        "da-DK",
+        "en-DK",
+        "de-DK",
+        "sv-DK",
+        "kl-DK"
+      ],
+      "timeZone": "Europe/Copenhagen",
+      "timeZones": [
+        "Europe/Copenhagen"
+      ],
+      "currency": "DKK",
+      "currencies": [
+        "DKK"
+      ],
+      "countryCode": "DK",
+      "geo": {
+        "latitude": 56,
+        "longitude": 10,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "DM": {
+      "name": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "numeric": "212",
+      "locale": "en-DM",
+      "language": "en-DM",
+      "languages": [
+        "en-DM"
+      ],
+      "timeZone": "America/Dominica",
+      "timeZones": [
+        "America/Dominica"
+      ],
+      "currency": "XCD",
+      "currencies": [
+        "XCD"
+      ],
+      "countryCode": "DM",
+      "geo": {
+        "latitude": 15.41666666,
+        "longitude": -61.33333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "DO": {
+      "name": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "numeric": "214",
+      "locale": "es-DO",
+      "language": "es-DO",
+      "languages": [
+        "es-DO"
+      ],
+      "timeZone": "America/Santo_Domingo",
+      "timeZones": [
+        "America/Santo_Domingo"
+      ],
+      "currency": "DOP",
+      "currencies": [
+        "DOP"
+      ],
+      "countryCode": "DO",
+      "geo": {
+        "latitude": 19,
+        "longitude": -70.66666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "DZ": {
+      "name": "Algeria",
+      "iso2": "DZ",
+      "iso3": "DZA",
+      "numeric": "012",
+      "locale": "ar-DZ",
+      "language": "ar-DZ",
+      "languages": [
+        "ar-DZ",
+        "arq-DZ",
+        "fr-DZ",
+        "kab-DZ",
+        "en-DZ"
+      ],
+      "timeZone": "Africa/Algiers",
+      "timeZones": [
+        "Africa/Algiers"
+      ],
+      "currency": "DZD",
+      "currencies": [
+        "DZD"
+      ],
+      "countryCode": "DZ",
+      "geo": {
+        "latitude": 28,
+        "longitude": 3,
+        "accuracyMeters": 478889,
+        "precision": "country-centroid"
+      }
+    },
+    "EC": {
+      "name": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "numeric": "218",
+      "locale": "es-EC",
+      "language": "es-EC",
+      "languages": [
+        "es-EC",
+        "qu-EC",
+        "qug-EC"
+      ],
+      "timeZone": "America/Guayaquil",
+      "timeZones": [
+        "America/Guayaquil",
+        "Pacific/Galapagos"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "EC",
+      "geo": {
+        "latitude": -2,
+        "longitude": -77.5,
+        "accuracyMeters": 163268,
+        "precision": "country-centroid"
+      }
+    },
+    "EE": {
+      "name": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "numeric": "233",
+      "locale": "et-EE",
+      "language": "et-EE",
+      "languages": [
+        "et-EE",
+        "ru-EE",
+        "en-EE",
+        "fi-EE",
+        "vro-EE"
+      ],
+      "timeZone": "Europe/Tallinn",
+      "timeZones": [
+        "Europe/Tallinn"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "EE",
+      "geo": {
+        "latitude": 59,
+        "longitude": 26,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "EG": {
+      "name": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "numeric": "818",
+      "locale": "ar-EG",
+      "language": "ar-EG",
+      "languages": [
+        "ar-EG",
+        "arz-EG",
+        "en-EG",
+        "cop-EG"
+      ],
+      "timeZone": "Africa/Cairo",
+      "timeZones": [
+        "Africa/Cairo"
+      ],
+      "currency": "EGP",
+      "currencies": [
+        "EGP"
+      ],
+      "countryCode": "EG",
+      "geo": {
+        "latitude": 27,
+        "longitude": 30,
+        "accuracyMeters": 310684,
+        "precision": "country-centroid"
+      }
+    },
+    "EH": {
+      "name": "Western Sahara",
+      "iso2": "EH",
+      "iso3": "ESH",
+      "numeric": "732",
+      "locale": "ar-EH",
+      "language": "ar-EH",
+      "languages": [
+        "ar-EH"
+      ],
+      "timeZone": "Africa/El_Aaiun",
+      "timeZones": [
+        "Africa/El_Aaiun"
+      ],
+      "currency": "MAD",
+      "currencies": [
+        "MAD"
+      ],
+      "countryCode": "EH",
+      "geo": {
+        "latitude": 24.5,
+        "longitude": -13,
+        "accuracyMeters": 160040,
+        "precision": "country-centroid"
+      }
+    },
+    "ER": {
+      "name": "Eritrea",
+      "iso2": "ER",
+      "iso3": "ERI",
+      "numeric": "232",
+      "locale": "ti-ER",
+      "language": "ti-ER",
+      "languages": [
+        "ti-ER",
+        "en-ER",
+        "tig-ER",
+        "ar-ER",
+        "aa-ER",
+        "ssy-ER",
+        "byn-ER"
+      ],
+      "timeZone": "Africa/Asmara",
+      "timeZones": [
+        "Africa/Asmara"
+      ],
+      "currency": "ERN",
+      "currencies": [
+        "ERN"
+      ],
+      "countryCode": "ER",
+      "geo": {
+        "latitude": 15,
+        "longitude": 39,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "ES": {
+      "name": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "numeric": "724",
+      "locale": "es-ES",
+      "language": "es-ES",
+      "languages": [
+        "es-ES",
+        "en-ES",
+        "ca-ES",
+        "gl-ES",
+        "eu-ES",
+        "ast-ES",
+        "oc-ES"
+      ],
+      "timeZone": "Europe/Madrid",
+      "timeZones": [
+        "Europe/Madrid",
+        "Africa/Ceuta",
+        "Atlantic/Canary"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "ES",
+      "geo": {
+        "latitude": 40,
+        "longitude": -4,
+        "accuracyMeters": 220729,
+        "precision": "country-centroid"
+      }
+    },
+    "ET": {
+      "name": "Ethiopia",
+      "iso2": "ET",
+      "iso3": "ETH",
+      "numeric": "231",
+      "locale": "am-ET",
+      "language": "am-ET",
+      "languages": [
+        "am-ET",
+        "en-ET",
+        "om-ET",
+        "so-ET",
+        "ti-ET",
+        "sid-ET",
+        "wal-ET",
+        "aa-ET"
+      ],
+      "timeZone": "Africa/Addis_Ababa",
+      "timeZones": [
+        "Africa/Addis_Ababa"
+      ],
+      "currency": "ETB",
+      "currencies": [
+        "ETB"
+      ],
+      "countryCode": "ET",
+      "geo": {
+        "latitude": 8,
+        "longitude": 38,
+        "accuracyMeters": 326085,
+        "precision": "country-centroid"
+      }
+    },
+    "FI": {
+      "name": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "numeric": "246",
+      "locale": "fi-FI",
+      "language": "fi-FI",
+      "languages": [
+        "fi-FI",
+        "en-FI",
+        "sv-FI",
+        "de-FI",
+        "sms-FI"
+      ],
+      "timeZone": "Europe/Helsinki",
+      "timeZones": [
+        "Europe/Helsinki"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "FI",
+      "geo": {
+        "latitude": 64,
+        "longitude": 26,
+        "accuracyMeters": 180517,
+        "precision": "country-centroid"
+      }
+    },
+    "FJ": {
+      "name": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "numeric": "242",
+      "locale": "en-FJ",
+      "language": "en-FJ",
+      "languages": [
+        "en-FJ",
+        "hi-FJ",
+        "hif-FJ",
+        "fj-FJ"
+      ],
+      "timeZone": "Pacific/Fiji",
+      "timeZones": [
+        "Pacific/Fiji"
+      ],
+      "currency": "FJD",
+      "currencies": [
+        "FJD"
+      ],
+      "countryCode": "FJ",
+      "geo": {
+        "latitude": -18,
+        "longitude": 175,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "FK": {
+      "name": "Falkland Islands",
+      "iso2": "FK",
+      "iso3": "FLK",
+      "numeric": "238",
+      "locale": "en-FK",
+      "language": "en-FK",
+      "languages": [
+        "en-FK"
+      ],
+      "timeZone": "Atlantic/Stanley",
+      "timeZones": [
+        "Atlantic/Stanley"
+      ],
+      "currency": "FKP",
+      "currencies": [
+        "FKP"
+      ],
+      "countryCode": "FK",
+      "geo": {
+        "latitude": -51.75,
+        "longitude": -59,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "FM": {
+      "name": "Micronesia",
+      "iso2": "FM",
+      "iso3": "FSM",
+      "numeric": "583",
+      "locale": "en-FM",
+      "language": "en-FM",
+      "languages": [
+        "en-FM",
+        "chk-FM",
+        "pon-FM",
+        "kos-FM",
+        "yap-FM",
+        "uli-FM"
+      ],
+      "timeZone": "Pacific/Kosrae",
+      "timeZones": [
+        "Pacific/Kosrae",
+        "Pacific/Pohnpei",
+        "Pacific/Chuuk"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "FM",
+      "geo": {
+        "latitude": 6.91666666,
+        "longitude": 158.25,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "FO": {
+      "name": "Faroe Islands",
+      "iso2": "FO",
+      "iso3": "FRO",
+      "numeric": "234",
+      "locale": "fo-FO",
+      "language": "fo-FO",
+      "languages": [
+        "fo-FO"
+      ],
+      "timeZone": "Atlantic/Faroe",
+      "timeZones": [
+        "Atlantic/Faroe"
+      ],
+      "currency": "DKK",
+      "currencies": [
+        "DKK"
+      ],
+      "countryCode": "FO",
+      "geo": {
+        "latitude": 62,
+        "longitude": -7,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "FR": {
+      "name": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "numeric": "250",
+      "locale": "fr-FR",
+      "language": "fr-FR",
+      "languages": [
+        "fr-FR",
+        "en-FR",
+        "es-FR",
+        "de-FR",
+        "oc-FR",
+        "it-FR",
+        "pt-FR",
+        "pcd-FR"
+      ],
+      "timeZone": "Europe/Paris",
+      "timeZones": [
+        "Europe/Paris"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "FR",
+      "geo": {
+        "latitude": 46,
+        "longitude": 2,
+        "accuracyMeters": 248375,
+        "precision": "country-centroid"
+      }
+    },
+    "GA": {
+      "name": "Gabon",
+      "iso2": "GA",
+      "iso3": "GAB",
+      "numeric": "266",
+      "locale": "fr-GA",
+      "language": "fr-GA",
+      "languages": [
+        "fr-GA",
+        "puu-GA"
+      ],
+      "timeZone": "Africa/Libreville",
+      "timeZones": [
+        "Africa/Libreville"
+      ],
+      "currency": "XAF",
+      "currencies": [
+        "XAF"
+      ],
+      "countryCode": "GA",
+      "geo": {
+        "latitude": -1,
+        "longitude": 11.75,
+        "accuracyMeters": 160541,
+        "precision": "country-centroid"
+      }
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "numeric": "826",
+      "locale": "en-GB",
+      "language": "en-GB",
+      "languages": [
+        "en-GB",
+        "fr-GB",
+        "de-GB",
+        "es-GB",
+        "pl-GB",
+        "pa-GB",
+        "ur-GB",
+        "ta-GB",
+        "gu-GB",
+        "sco-GB",
+        "cy-GB",
+        "ga-GB",
+        "gd-GB"
+      ],
+      "timeZone": "Europe/London",
+      "timeZones": [
+        "Europe/London"
+      ],
+      "currency": "GBP",
+      "currencies": [
+        "GBP"
+      ],
+      "countryCode": "GB",
+      "geo": {
+        "latitude": 54,
+        "longitude": -2,
+        "accuracyMeters": 152933,
+        "precision": "country-centroid"
+      }
+    },
+    "GD": {
+      "name": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "numeric": "308",
+      "locale": "en-GD",
+      "language": "en-GD",
+      "languages": [
+        "en-GD"
+      ],
+      "timeZone": "America/Grenada",
+      "timeZones": [
+        "America/Grenada"
+      ],
+      "currency": "XCD",
+      "currencies": [
+        "XCD"
+      ],
+      "countryCode": "GD",
+      "geo": {
+        "latitude": 12.11666666,
+        "longitude": -61.66666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "GE": {
+      "name": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "numeric": "268",
+      "locale": "ka-GE",
+      "language": "ka-GE",
+      "languages": [
+        "ka-GE",
+        "xmf-GE",
+        "ru-GE",
+        "hy-GE",
+        "ab-GE",
+        "os-GE"
+      ],
+      "timeZone": "Asia/Tbilisi",
+      "timeZones": [
+        "Asia/Tbilisi"
+      ],
+      "currency": "GEL",
+      "currencies": [
+        "GEL"
+      ],
+      "countryCode": "GE",
+      "geo": {
+        "latitude": 42,
+        "longitude": 43.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "GF": {
+      "name": "French Guiana",
+      "iso2": "GF",
+      "iso3": "GUF",
+      "numeric": "254",
+      "locale": "fr-GF",
+      "language": "fr-GF",
+      "languages": [
+        "fr-GF",
+        "gcr-GF",
+        "zh-Hant-GF",
+        "hnj-GF"
+      ],
+      "timeZone": "America/Cayenne",
+      "timeZones": [
+        "America/Cayenne"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "GF",
+      "geo": {
+        "latitude": 4,
+        "longitude": -53,
+        "accuracyMeters": 500000,
+        "precision": "country-centroid"
+      }
+    },
+    "GG": {
+      "name": "Guernsey",
+      "iso2": "GG",
+      "iso3": "GGY",
+      "numeric": "831",
+      "locale": "en-GG",
+      "language": "en-GG",
+      "languages": [
+        "en-GG"
+      ],
+      "timeZone": "Europe/Guernsey",
+      "timeZones": [
+        "Europe/Guernsey"
+      ],
+      "currency": "GBP",
+      "currencies": [
+        "GBP"
+      ],
+      "countryCode": "GG",
+      "geo": {
+        "latitude": 49.46666666,
+        "longitude": -2.58333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "GH": {
+      "name": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "numeric": "288",
+      "locale": "en-GH",
+      "language": "en-GH",
+      "languages": [
+        "en-GH",
+        "ak-GH",
+        "ee-GH",
+        "abr-GH",
+        "gur-GH",
+        "ada-GH",
+        "gaa-GH",
+        "nzi-GH"
+      ],
+      "timeZone": "Africa/Accra",
+      "timeZones": [
+        "Africa/Accra"
+      ],
+      "currency": "GHS",
+      "currencies": [
+        "GHS"
+      ],
+      "countryCode": "GH",
+      "geo": {
+        "latitude": 8,
+        "longitude": -2,
+        "accuracyMeters": 151552,
+        "precision": "country-centroid"
+      }
+    },
+    "GI": {
+      "name": "Gibraltar",
+      "iso2": "GI",
+      "iso3": "GIB",
+      "numeric": "292",
+      "locale": "en-GI",
+      "language": "en-GI",
+      "languages": [
+        "en-GI",
+        "es-GI"
+      ],
+      "timeZone": "Europe/Gibraltar",
+      "timeZones": [
+        "Europe/Gibraltar"
+      ],
+      "currency": "GIP",
+      "currencies": [
+        "GIP"
+      ],
+      "countryCode": "GI",
+      "geo": {
+        "latitude": 36.13333333,
+        "longitude": -5.35,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "GL": {
+      "name": "Greenland",
+      "iso2": "GL",
+      "iso3": "GRL",
+      "numeric": "304",
+      "locale": "kl-GL",
+      "language": "kl-GL",
+      "languages": [
+        "kl-GL",
+        "da-GL"
+      ],
+      "timeZone": "America/Nuuk",
+      "timeZones": [
+        "America/Nuuk",
+        "America/Danmarkshavn",
+        "America/Scoresbysund",
+        "America/Thule"
+      ],
+      "currency": "DKK",
+      "currencies": [
+        "DKK"
+      ],
+      "countryCode": "GL",
+      "geo": {
+        "latitude": 72,
+        "longitude": -40,
+        "accuracyMeters": 456694,
+        "precision": "country-centroid"
+      }
+    },
+    "GM": {
+      "name": "Gambia",
+      "iso2": "GM",
+      "iso3": "GMB",
+      "numeric": "270",
+      "locale": "en-GM",
+      "language": "en-GM",
+      "languages": [
+        "en-GM",
+        "man-GM",
+        "man-Nkoo-GM"
+      ],
+      "timeZone": "Africa/Banjul",
+      "timeZones": [
+        "Africa/Banjul"
+      ],
+      "currency": "GMD",
+      "currencies": [
+        "GMD"
+      ],
+      "countryCode": "GM",
+      "geo": {
+        "latitude": 13.46666666,
+        "longitude": -16.56666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "GN": {
+      "name": "Guinea",
+      "iso2": "GN",
+      "iso3": "GIN",
+      "numeric": "324",
+      "locale": "fr-GN",
+      "language": "fr-GN",
+      "languages": [
+        "fr-GN",
+        "ff-GN",
+        "man-GN",
+        "man-Nkoo-GN",
+        "sus-GN",
+        "nqo-GN",
+        "kpe-GN"
+      ],
+      "timeZone": "Africa/Conakry",
+      "timeZones": [
+        "Africa/Conakry"
+      ],
+      "currency": "GNF",
+      "currencies": [
+        "GNF"
+      ],
+      "countryCode": "GN",
+      "geo": {
+        "latitude": 11,
+        "longitude": -10,
+        "accuracyMeters": 153861,
+        "precision": "country-centroid"
+      }
+    },
+    "GP": {
+      "name": "Guadeloupe",
+      "iso2": "GP",
+      "iso3": "GLP",
+      "numeric": "312",
+      "locale": "fr-GP",
+      "language": "fr-GP",
+      "languages": [
+        "fr-GP"
+      ],
+      "timeZone": "America/Guadeloupe",
+      "timeZones": [
+        "America/Guadeloupe"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "GP",
+      "geo": {
+        "latitude": 16.25,
+        "longitude": -61.583333,
+        "accuracyMeters": 500000,
+        "precision": "country-centroid"
+      }
+    },
+    "GQ": {
+      "name": "Equatorial Guinea",
+      "iso2": "GQ",
+      "iso3": "GNQ",
+      "numeric": "226",
+      "locale": "es-GQ",
+      "language": "es-GQ",
+      "languages": [
+        "es-GQ",
+        "fan-GQ",
+        "fr-GQ",
+        "bvb-GQ",
+        "pt-GQ"
+      ],
+      "timeZone": "Africa/Malabo",
+      "timeZones": [
+        "Africa/Malabo"
+      ],
+      "currency": "XAF",
+      "currencies": [
+        "XAF"
+      ],
+      "countryCode": "GQ",
+      "geo": {
+        "latitude": 2,
+        "longitude": 10,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "GR": {
+      "name": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "numeric": "300",
+      "locale": "el-GR",
+      "language": "el-GR",
+      "languages": [
+        "el-GR",
+        "en-GR",
+        "fr-GR",
+        "de-GR",
+        "pnt-GR",
+        "mk-GR",
+        "tr-GR"
+      ],
+      "timeZone": "Europe/Athens",
+      "timeZones": [
+        "Europe/Athens"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "GR",
+      "geo": {
+        "latitude": 39,
+        "longitude": 22,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "GS": {
+      "name": "South Georgia & South Sandwich Islands",
+      "iso2": "GS",
+      "iso3": "SGS",
+      "numeric": "239",
+      "locale": "en-GS",
+      "language": "en-GS",
+      "languages": [
+        "en-GS"
+      ],
+      "timeZone": "Atlantic/South_Georgia",
+      "timeZones": [
+        "Atlantic/South_Georgia"
+      ],
+      "currency": "GBP",
+      "currencies": [
+        "GBP"
+      ],
+      "countryCode": "GS",
+      "geo": {
+        "latitude": -54.5,
+        "longitude": -37,
+        "accuracyMeters": 500000,
+        "precision": "country-centroid"
+      }
+    },
+    "GT": {
+      "name": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "numeric": "320",
+      "locale": "es-GT",
+      "language": "es-GT",
+      "languages": [
+        "es-GT",
+        "quc-GT"
+      ],
+      "timeZone": "America/Guatemala",
+      "timeZones": [
+        "America/Guatemala"
+      ],
+      "currency": "GTQ",
+      "currencies": [
+        "GTQ"
+      ],
+      "countryCode": "GT",
+      "geo": {
+        "latitude": 15.5,
+        "longitude": -90.25,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "GU": {
+      "name": "Guam",
+      "iso2": "GU",
+      "iso3": "GUM",
+      "numeric": "316",
+      "locale": "en-GU",
+      "language": "en-GU",
+      "languages": [
+        "en-GU",
+        "ch-GU"
+      ],
+      "timeZone": "Pacific/Guam",
+      "timeZones": [
+        "Pacific/Guam"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "GU",
+      "geo": {
+        "latitude": 13.46666666,
+        "longitude": 144.78333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "GW": {
+      "name": "Guinea-Bissau",
+      "iso2": "GW",
+      "iso3": "GNB",
+      "numeric": "624",
+      "locale": "pt-GW",
+      "language": "pt-GW",
+      "languages": [
+        "pt-GW",
+        "fr-GW",
+        "knf-GW"
+      ],
+      "timeZone": "Africa/Bissau",
+      "timeZones": [
+        "Africa/Bissau"
+      ],
+      "currency": "XOF",
+      "currencies": [
+        "XOF"
+      ],
+      "countryCode": "GW",
+      "geo": {
+        "latitude": 12,
+        "longitude": -15,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "GY": {
+      "name": "Guyana",
+      "iso2": "GY",
+      "iso3": "GUY",
+      "numeric": "328",
+      "locale": "en-GY",
+      "language": "en-GY",
+      "languages": [
+        "en-GY"
+      ],
+      "timeZone": "America/Guyana",
+      "timeZones": [
+        "America/Guyana"
+      ],
+      "currency": "GYD",
+      "currencies": [
+        "GYD"
+      ],
+      "countryCode": "GY",
+      "geo": {
+        "latitude": 5,
+        "longitude": -59,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "HK": {
+      "name": "Hong Kong SAR China",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "numeric": "344",
+      "locale": "zh-Hant-HK",
+      "language": "zh-Hant-HK",
+      "languages": [
+        "zh-Hant-HK",
+        "yue-HK",
+        "en-HK",
+        "zh-HK"
+      ],
+      "timeZone": "Asia/Hong_Kong",
+      "timeZones": [
+        "Asia/Hong_Kong"
+      ],
+      "currency": "HKD",
+      "currencies": [
+        "HKD"
+      ],
+      "countryCode": "HK",
+      "geo": {
+        "latitude": 22.25,
+        "longitude": 114.16666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "HM": {
+      "name": "Heard & McDonald Islands",
+      "iso2": "HM",
+      "iso3": "HMD",
+      "numeric": "334",
+      "locale": "und-HM",
+      "language": "und-HM",
+      "languages": [
+        "und-HM"
+      ],
+      "timeZone": "UTC",
+      "timeZones": [],
+      "currency": "AUD",
+      "currencies": [
+        "AUD"
+      ],
+      "countryCode": "HM",
+      "geo": {
+        "latitude": -53.1,
+        "longitude": 72.51666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "HN": {
+      "name": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "numeric": "340",
+      "locale": "es-HN",
+      "language": "es-HN",
+      "languages": [
+        "es-HN"
+      ],
+      "timeZone": "America/Tegucigalpa",
+      "timeZones": [
+        "America/Tegucigalpa"
+      ],
+      "currency": "HNL",
+      "currencies": [
+        "HNL"
+      ],
+      "countryCode": "HN",
+      "geo": {
+        "latitude": 15,
+        "longitude": -86.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "HR": {
+      "name": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "numeric": "191",
+      "locale": "hr-HR",
+      "language": "hr-HR",
+      "languages": [
+        "hr-HR",
+        "en-HR",
+        "it-HR",
+        "vec-HR"
+      ],
+      "timeZone": "Europe/Zagreb",
+      "timeZones": [
+        "Europe/Zagreb"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "HR",
+      "geo": {
+        "latitude": 45.16666666,
+        "longitude": 15.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "HT": {
+      "name": "Haiti",
+      "iso2": "HT",
+      "iso3": "HTI",
+      "numeric": "332",
+      "locale": "ht-HT",
+      "language": "ht-HT",
+      "languages": [
+        "ht-HT",
+        "fr-HT"
+      ],
+      "timeZone": "America/Port-au-Prince",
+      "timeZones": [
+        "America/Port-au-Prince"
+      ],
+      "currency": "HTG",
+      "currencies": [
+        "HTG",
+        "USD"
+      ],
+      "countryCode": "HT",
+      "geo": {
+        "latitude": 19,
+        "longitude": -72.41666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "HU": {
+      "name": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "numeric": "348",
+      "locale": "hu-HU",
+      "language": "hu-HU",
+      "languages": [
+        "hu-HU",
+        "en-HU",
+        "de-HU",
+        "fr-HU"
+      ],
+      "timeZone": "Europe/Budapest",
+      "timeZones": [
+        "Europe/Budapest"
+      ],
+      "currency": "HUF",
+      "currencies": [
+        "HUF"
+      ],
+      "countryCode": "HU",
+      "geo": {
+        "latitude": 47,
+        "longitude": 20,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "ID": {
+      "name": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "numeric": "360",
+      "locale": "id-ID",
+      "language": "id-ID",
+      "languages": [
+        "id-ID",
+        "jv-ID",
+        "su-ID",
+        "mad-ID",
+        "ms-ID",
+        "min-ID",
+        "bew-ID",
+        "ban-ID",
+        "bug-ID",
+        "bjn-ID",
+        "ace-ID",
+        "ms-Arab-ID"
+      ],
+      "timeZone": "Asia/Jakarta",
+      "timeZones": [
+        "Asia/Jakarta",
+        "Asia/Jayapura",
+        "Asia/Makassar",
+        "Asia/Pontianak"
+      ],
+      "currency": "IDR",
+      "currencies": [
+        "IDR"
+      ],
+      "countryCode": "ID",
+      "geo": {
+        "latitude": -5,
+        "longitude": 120,
+        "accuracyMeters": 428238,
+        "precision": "country-centroid"
+      }
+    },
+    "IE": {
+      "name": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "numeric": "372",
+      "locale": "en-IE",
+      "language": "en-IE",
+      "languages": [
+        "en-IE",
+        "ga-IE",
+        "fr-IE"
+      ],
+      "timeZone": "Europe/Dublin",
+      "timeZones": [
+        "Europe/Dublin"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "IE",
+      "geo": {
+        "latitude": 53,
+        "longitude": -8,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "IL": {
+      "name": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "numeric": "376",
+      "locale": "he-IL",
+      "language": "he-IL",
+      "languages": [
+        "he-IL",
+        "en-IL",
+        "ar-IL",
+        "apc-IL",
+        "ru-IL",
+        "ro-IL",
+        "yi-IL",
+        "pl-IL",
+        "lad-IL",
+        "hu-IL"
+      ],
+      "timeZone": "Asia/Jerusalem",
+      "timeZones": [
+        "Asia/Jerusalem"
+      ],
+      "currency": "ILS",
+      "currencies": [
+        "ILS"
+      ],
+      "countryCode": "IL",
+      "geo": {
+        "latitude": 31.5,
+        "longitude": 34.75,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "IM": {
+      "name": "Isle of Man",
+      "iso2": "IM",
+      "iso3": "IMN",
+      "numeric": "833",
+      "locale": "en-IM",
+      "language": "en-IM",
+      "languages": [
+        "en-IM",
+        "gv-IM"
+      ],
+      "timeZone": "Europe/Isle_of_Man",
+      "timeZones": [
+        "Europe/Isle_of_Man"
+      ],
+      "currency": "GBP",
+      "currencies": [
+        "GBP"
+      ],
+      "countryCode": "IM",
+      "geo": {
+        "latitude": 54.25,
+        "longitude": -4.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "IN": {
+      "name": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "numeric": "356",
+      "locale": "hi-IN",
+      "language": "hi-IN",
+      "languages": [
+        "hi-IN",
+        "en-IN",
+        "bn-IN",
+        "te-IN",
+        "mr-IN",
+        "ta-IN",
+        "ur-IN",
+        "gu-IN",
+        "kn-IN",
+        "ml-IN",
+        "or-IN",
+        "pa-IN",
+        "bho-IN",
+        "awa-IN",
+        "as-IN",
+        "bgc-IN"
+      ],
+      "timeZone": "Asia/Kolkata",
+      "timeZones": [
+        "Asia/Kolkata"
+      ],
+      "currency": "INR",
+      "currencies": [
+        "INR"
+      ],
+      "countryCode": "IN",
+      "geo": {
+        "latitude": 20,
+        "longitude": 77,
+        "accuracyMeters": 562634,
+        "precision": "country-centroid"
+      }
+    },
+    "IO": {
+      "name": "British Indian Ocean Territory",
+      "iso2": "IO",
+      "iso3": "IOT",
+      "numeric": "086",
+      "locale": "en-IO",
+      "language": "en-IO",
+      "languages": [
+        "en-IO"
+      ],
+      "timeZone": "Indian/Chagos",
+      "timeZones": [
+        "Indian/Chagos"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "IO",
+      "geo": {
+        "latitude": -6,
+        "longitude": 71.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "IQ": {
+      "name": "Iraq",
+      "iso2": "IQ",
+      "iso3": "IRQ",
+      "numeric": "368",
+      "locale": "ar-IQ",
+      "language": "ar-IQ",
+      "languages": [
+        "ar-IQ",
+        "en-IQ",
+        "ckb-IQ",
+        "az-Arab-IQ"
+      ],
+      "timeZone": "Asia/Baghdad",
+      "timeZones": [
+        "Asia/Baghdad"
+      ],
+      "currency": "IQD",
+      "currencies": [
+        "IQD"
+      ],
+      "countryCode": "IQ",
+      "geo": {
+        "latitude": 33,
+        "longitude": 44,
+        "accuracyMeters": 205438,
+        "precision": "country-centroid"
+      }
+    },
+    "IR": {
+      "name": "Iran",
+      "iso2": "IR",
+      "iso3": "IRN",
+      "numeric": "364",
+      "locale": "fa-IR",
+      "language": "fa-IR",
+      "languages": [
+        "fa-IR",
+        "az-Arab-IR",
+        "mzn-IR",
+        "glk-IR",
+        "ckb-IR",
+        "sdh-IR",
+        "tk-IR",
+        "lrc-IR",
+        "ar-IR",
+        "bal-IR",
+        "rmt-IR",
+        "bqi-IR",
+        "luz-IR"
+      ],
+      "timeZone": "Asia/Tehran",
+      "timeZones": [
+        "Asia/Tehran"
+      ],
+      "currency": "IRR",
+      "currencies": [
+        "IRR"
+      ],
+      "countryCode": "IR",
+      "geo": {
+        "latitude": 32,
+        "longitude": 53,
+        "accuracyMeters": 398374,
+        "precision": "country-centroid"
+      }
+    },
+    "IS": {
+      "name": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "numeric": "352",
+      "locale": "is-IS",
+      "language": "is-IS",
+      "languages": [
+        "is-IS"
+      ],
+      "timeZone": "Atlantic/Reykjavik",
+      "timeZones": [
+        "Atlantic/Reykjavik"
+      ],
+      "currency": "ISK",
+      "currencies": [
+        "ISK"
+      ],
+      "countryCode": "IS",
+      "geo": {
+        "latitude": 65,
+        "longitude": -18,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "IT": {
+      "name": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "numeric": "380",
+      "locale": "it-IT",
+      "language": "it-IT",
+      "languages": [
+        "it-IT",
+        "en-IT",
+        "fr-IT",
+        "lmo-IT",
+        "sc-IT",
+        "de-IT",
+        "vec-IT"
+      ],
+      "timeZone": "Europe/Rome",
+      "timeZones": [
+        "Europe/Rome"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "IT",
+      "geo": {
+        "latitude": 42.83333333,
+        "longitude": 12.83333333,
+        "accuracyMeters": 170338,
+        "precision": "country-centroid"
+      }
+    },
+    "JE": {
+      "name": "Jersey",
+      "iso2": "JE",
+      "iso3": "JEY",
+      "numeric": "832",
+      "locale": "en-JE",
+      "language": "en-JE",
+      "languages": [
+        "en-JE"
+      ],
+      "timeZone": "Europe/Jersey",
+      "timeZones": [
+        "Europe/Jersey"
+      ],
+      "currency": "GBP",
+      "currencies": [
+        "GBP"
+      ],
+      "countryCode": "JE",
+      "geo": {
+        "latitude": 49.25,
+        "longitude": -2.16666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "JM": {
+      "name": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "numeric": "388",
+      "locale": "en-JM",
+      "language": "en-JM",
+      "languages": [
+        "en-JM",
+        "jam-JM"
+      ],
+      "timeZone": "America/Jamaica",
+      "timeZones": [
+        "America/Jamaica"
+      ],
+      "currency": "JMD",
+      "currencies": [
+        "JMD"
+      ],
+      "countryCode": "JM",
+      "geo": {
+        "latitude": 18.25,
+        "longitude": -77.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "JO": {
+      "name": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "numeric": "400",
+      "locale": "ar-JO",
+      "language": "ar-JO",
+      "languages": [
+        "ar-JO",
+        "apc-JO",
+        "en-JO"
+      ],
+      "timeZone": "Asia/Amman",
+      "timeZones": [
+        "Asia/Amman"
+      ],
+      "currency": "JOD",
+      "currencies": [
+        "JOD"
+      ],
+      "countryCode": "JO",
+      "geo": {
+        "latitude": 31,
+        "longitude": 36,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "JP": {
+      "name": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "numeric": "392",
+      "locale": "ja-JP",
+      "language": "ja-JP",
+      "languages": [
+        "ja-JP"
+      ],
+      "timeZone": "Asia/Tokyo",
+      "timeZones": [
+        "Asia/Tokyo"
+      ],
+      "currency": "JPY",
+      "currencies": [
+        "JPY"
+      ],
+      "countryCode": "JP",
+      "geo": {
+        "latitude": 36,
+        "longitude": 138,
+        "accuracyMeters": 190762,
+        "precision": "country-centroid"
+      }
+    },
+    "KE": {
+      "name": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "numeric": "404",
+      "locale": "sw-KE",
+      "language": "sw-KE",
+      "languages": [
+        "sw-KE",
+        "en-KE",
+        "ki-KE",
+        "luy-KE",
+        "luo-KE",
+        "kam-KE",
+        "kln-KE",
+        "guz-KE",
+        "mer-KE",
+        "mas-KE",
+        "ebu-KE",
+        "so-KE"
+      ],
+      "timeZone": "Africa/Nairobi",
+      "timeZones": [
+        "Africa/Nairobi"
+      ],
+      "currency": "KES",
+      "currencies": [
+        "KES"
+      ],
+      "countryCode": "KE",
+      "geo": {
+        "latitude": 1,
+        "longitude": 38,
+        "accuracyMeters": 236395,
+        "precision": "country-centroid"
+      }
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "iso2": "KG",
+      "iso3": "KGZ",
+      "numeric": "417",
+      "locale": "ky-KG",
+      "language": "ky-KG",
+      "languages": [
+        "ky-KG",
+        "ru-KG"
+      ],
+      "timeZone": "Asia/Bishkek",
+      "timeZones": [
+        "Asia/Bishkek"
+      ],
+      "currency": "KGS",
+      "currencies": [
+        "KGS"
+      ],
+      "countryCode": "KG",
+      "geo": {
+        "latitude": 41,
+        "longitude": 75,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "KH": {
+      "name": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "numeric": "116",
+      "locale": "km-KH",
+      "language": "km-KH",
+      "languages": [
+        "km-KH",
+        "cja-KH"
+      ],
+      "timeZone": "Asia/Phnom_Penh",
+      "timeZones": [
+        "Asia/Phnom_Penh"
+      ],
+      "currency": "KHR",
+      "currencies": [
+        "KHR"
+      ],
+      "countryCode": "KH",
+      "geo": {
+        "latitude": 13,
+        "longitude": 105,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "KI": {
+      "name": "Kiribati",
+      "iso2": "KI",
+      "iso3": "KIR",
+      "numeric": "296",
+      "locale": "en-KI",
+      "language": "en-KI",
+      "languages": [
+        "en-KI",
+        "gil-KI"
+      ],
+      "timeZone": "Pacific/Kiritimati",
+      "timeZones": [
+        "Pacific/Kiritimati",
+        "Pacific/Kanton",
+        "Pacific/Tarawa"
+      ],
+      "currency": "AUD",
+      "currencies": [
+        "AUD"
+      ],
+      "countryCode": "KI",
+      "geo": {
+        "latitude": 1.41666666,
+        "longitude": 173,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "KM": {
+      "name": "Comoros",
+      "iso2": "KM",
+      "iso3": "COM",
+      "numeric": "174",
+      "locale": "ar-KM",
+      "language": "ar-KM",
+      "languages": [
+        "ar-KM",
+        "zdj-KM",
+        "wni-KM",
+        "fr-KM"
+      ],
+      "timeZone": "Indian/Comoro",
+      "timeZones": [
+        "Indian/Comoro"
+      ],
+      "currency": "KMF",
+      "currencies": [
+        "KMF"
+      ],
+      "countryCode": "KM",
+      "geo": {
+        "latitude": -12.16666666,
+        "longitude": 44.25,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "KN": {
+      "name": "St. Kitts & Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "numeric": "659",
+      "locale": "en-KN",
+      "language": "en-KN",
+      "languages": [
+        "en-KN"
+      ],
+      "timeZone": "America/St_Kitts",
+      "timeZones": [
+        "America/St_Kitts"
+      ],
+      "currency": "XCD",
+      "currencies": [
+        "XCD"
+      ],
+      "countryCode": "KN",
+      "geo": {
+        "latitude": 17.33333333,
+        "longitude": -62.75,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "KP": {
+      "name": "North Korea",
+      "iso2": "KP",
+      "iso3": "PRK",
+      "numeric": "408",
+      "locale": "ko-KP",
+      "language": "ko-KP",
+      "languages": [
+        "ko-KP"
+      ],
+      "timeZone": "Asia/Pyongyang",
+      "timeZones": [
+        "Asia/Pyongyang"
+      ],
+      "currency": "KPW",
+      "currencies": [
+        "KPW"
+      ],
+      "countryCode": "KP",
+      "geo": {
+        "latitude": 40,
+        "longitude": 127,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "KR": {
+      "name": "South Korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "numeric": "410",
+      "locale": "ko-KR",
+      "language": "ko-KR",
+      "languages": [
+        "ko-KR"
+      ],
+      "timeZone": "Asia/Seoul",
+      "timeZones": [
+        "Asia/Seoul"
+      ],
+      "currency": "KRW",
+      "currencies": [
+        "KRW"
+      ],
+      "countryCode": "KR",
+      "geo": {
+        "latitude": 37,
+        "longitude": 127.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "KW": {
+      "name": "Kuwait",
+      "iso2": "KW",
+      "iso3": "KWT",
+      "numeric": "414",
+      "locale": "ar-KW",
+      "language": "ar-KW",
+      "languages": [
+        "ar-KW"
+      ],
+      "timeZone": "Asia/Kuwait",
+      "timeZones": [
+        "Asia/Kuwait"
+      ],
+      "currency": "KWD",
+      "currencies": [
+        "KWD"
+      ],
+      "countryCode": "KW",
+      "geo": {
+        "latitude": 29.5,
+        "longitude": 45.75,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "KY": {
+      "name": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "numeric": "136",
+      "locale": "en-KY",
+      "language": "en-KY",
+      "languages": [
+        "en-KY"
+      ],
+      "timeZone": "America/Cayman",
+      "timeZones": [
+        "America/Cayman"
+      ],
+      "currency": "KYD",
+      "currencies": [
+        "KYD"
+      ],
+      "countryCode": "KY",
+      "geo": {
+        "latitude": 19.5,
+        "longitude": -80.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "iso2": "KZ",
+      "iso3": "KAZ",
+      "numeric": "398",
+      "locale": "ru-KZ",
+      "language": "ru-KZ",
+      "languages": [
+        "ru-KZ",
+        "kk-KZ",
+        "en-KZ",
+        "de-KZ",
+        "ug-Cyrl-KZ"
+      ],
+      "timeZone": "Asia/Almaty",
+      "timeZones": [
+        "Asia/Almaty",
+        "Asia/Aqtau",
+        "Asia/Aqtobe",
+        "Asia/Atyrau",
+        "Asia/Qostanay",
+        "Asia/Qyzylorda",
+        "Asia/Oral"
+      ],
+      "currency": "KZT",
+      "currencies": [
+        "KZT"
+      ],
+      "countryCode": "KZ",
+      "geo": {
+        "latitude": 48,
+        "longitude": 68,
+        "accuracyMeters": 512227,
+        "precision": "country-centroid"
+      }
+    },
+    "LA": {
+      "name": "Laos",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "numeric": "418",
+      "locale": "lo-LA",
+      "language": "lo-LA",
+      "languages": [
+        "lo-LA",
+        "kjg-LA",
+        "hnj-LA"
+      ],
+      "timeZone": "Asia/Vientiane",
+      "timeZones": [
+        "Asia/Vientiane"
+      ],
+      "currency": "LAK",
+      "currencies": [
+        "LAK"
+      ],
+      "countryCode": "LA",
+      "geo": {
+        "latitude": 18,
+        "longitude": 105,
+        "accuracyMeters": 151000,
+        "precision": "country-centroid"
+      }
+    },
+    "LB": {
+      "name": "Lebanon",
+      "iso2": "LB",
+      "iso3": "LBN",
+      "numeric": "422",
+      "locale": "ar-LB",
+      "language": "ar-LB",
+      "languages": [
+        "ar-LB",
+        "apc-LB",
+        "en-LB",
+        "fr-LB",
+        "hy-LB",
+        "ku-Arab-LB"
+      ],
+      "timeZone": "Asia/Beirut",
+      "timeZones": [
+        "Asia/Beirut"
+      ],
+      "currency": "LBP",
+      "currencies": [
+        "LBP"
+      ],
+      "countryCode": "LB",
+      "geo": {
+        "latitude": 33.83333333,
+        "longitude": 35.83333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "LC": {
+      "name": "St. Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "numeric": "662",
+      "locale": "en-LC",
+      "language": "en-LC",
+      "languages": [
+        "en-LC"
+      ],
+      "timeZone": "America/St_Lucia",
+      "timeZones": [
+        "America/St_Lucia"
+      ],
+      "currency": "XCD",
+      "currencies": [
+        "XCD"
+      ],
+      "countryCode": "LC",
+      "geo": {
+        "latitude": 13.88333333,
+        "longitude": -60.96666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "LI": {
+      "name": "Liechtenstein",
+      "iso2": "LI",
+      "iso3": "LIE",
+      "numeric": "438",
+      "locale": "de-LI",
+      "language": "de-LI",
+      "languages": [
+        "de-LI",
+        "gsw-LI",
+        "wae-LI"
+      ],
+      "timeZone": "Europe/Vaduz",
+      "timeZones": [
+        "Europe/Vaduz"
+      ],
+      "currency": "CHF",
+      "currencies": [
+        "CHF"
+      ],
+      "countryCode": "LI",
+      "geo": {
+        "latitude": 47.26666666,
+        "longitude": 9.53333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "numeric": "144",
+      "locale": "si-LK",
+      "language": "si-LK",
+      "languages": [
+        "si-LK",
+        "ta-LK",
+        "en-LK"
+      ],
+      "timeZone": "Asia/Colombo",
+      "timeZones": [
+        "Asia/Colombo"
+      ],
+      "currency": "LKR",
+      "currencies": [
+        "LKR"
+      ],
+      "countryCode": "LK",
+      "geo": {
+        "latitude": 7,
+        "longitude": 81,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "LR": {
+      "name": "Liberia",
+      "iso2": "LR",
+      "iso3": "LBR",
+      "numeric": "430",
+      "locale": "en-LR",
+      "language": "en-LR",
+      "languages": [
+        "en-LR",
+        "kpe-LR",
+        "vai-LR"
+      ],
+      "timeZone": "Africa/Monrovia",
+      "timeZones": [
+        "Africa/Monrovia"
+      ],
+      "currency": "LRD",
+      "currencies": [
+        "LRD"
+      ],
+      "countryCode": "LR",
+      "geo": {
+        "latitude": 6.5,
+        "longitude": -9.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "LS": {
+      "name": "Lesotho",
+      "iso2": "LS",
+      "iso3": "LSO",
+      "numeric": "426",
+      "locale": "st-LS",
+      "language": "st-LS",
+      "languages": [
+        "st-LS",
+        "en-LS",
+        "zu-LS",
+        "ss-LS"
+      ],
+      "timeZone": "Africa/Maseru",
+      "timeZones": [
+        "Africa/Maseru"
+      ],
+      "currency": "ZAR",
+      "currencies": [
+        "ZAR",
+        "LSL"
+      ],
+      "countryCode": "LS",
+      "geo": {
+        "latitude": -29.5,
+        "longitude": 28.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "LT": {
+      "name": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "numeric": "440",
+      "locale": "lt-LT",
+      "language": "lt-LT",
+      "languages": [
+        "lt-LT",
+        "ru-LT",
+        "en-LT",
+        "de-LT"
+      ],
+      "timeZone": "Europe/Vilnius",
+      "timeZones": [
+        "Europe/Vilnius"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "LT",
+      "geo": {
+        "latitude": 56,
+        "longitude": 24,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "numeric": "442",
+      "locale": "fr-LU",
+      "language": "fr-LU",
+      "languages": [
+        "fr-LU",
+        "lb-LU",
+        "de-LU",
+        "en-LU",
+        "pt-LU"
+      ],
+      "timeZone": "Europe/Luxembourg",
+      "timeZones": [
+        "Europe/Luxembourg"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "LU",
+      "geo": {
+        "latitude": 49.75,
+        "longitude": 6.16666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "LV": {
+      "name": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "numeric": "428",
+      "locale": "lv-LV",
+      "language": "lv-LV",
+      "languages": [
+        "lv-LV",
+        "en-LV",
+        "ru-LV",
+        "ltg-LV"
+      ],
+      "timeZone": "Europe/Riga",
+      "timeZones": [
+        "Europe/Riga"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "LV",
+      "geo": {
+        "latitude": 57,
+        "longitude": 25,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "LY": {
+      "name": "Libya",
+      "iso2": "LY",
+      "iso3": "LBY",
+      "numeric": "434",
+      "locale": "ar-LY",
+      "language": "ar-LY",
+      "languages": [
+        "ar-LY"
+      ],
+      "timeZone": "Africa/Tripoli",
+      "timeZones": [
+        "Africa/Tripoli"
+      ],
+      "currency": "LYD",
+      "currencies": [
+        "LYD"
+      ],
+      "countryCode": "LY",
+      "geo": {
+        "latitude": 25,
+        "longitude": 17,
+        "accuracyMeters": 411611,
+        "precision": "country-centroid"
+      }
+    },
+    "MA": {
+      "name": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "numeric": "504",
+      "locale": "ar-MA",
+      "language": "ar-MA",
+      "languages": [
+        "ar-MA",
+        "ary-MA",
+        "fr-MA",
+        "zgh-MA",
+        "en-MA",
+        "tzm-MA",
+        "shi-MA",
+        "shi-Latn-MA",
+        "rif-MA",
+        "rif-Tfng-MA"
+      ],
+      "timeZone": "Africa/Casablanca",
+      "timeZones": [
+        "Africa/Casablanca"
+      ],
+      "currency": "MAD",
+      "currencies": [
+        "MAD"
+      ],
+      "countryCode": "MA",
+      "geo": {
+        "latitude": 32,
+        "longitude": -5,
+        "accuracyMeters": 207358,
+        "precision": "country-centroid"
+      }
+    },
+    "MC": {
+      "name": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "numeric": "492",
+      "locale": "fr-MC",
+      "language": "fr-MC",
+      "languages": [
+        "fr-MC"
+      ],
+      "timeZone": "Europe/Monaco",
+      "timeZones": [
+        "Europe/Monaco"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "MC",
+      "geo": {
+        "latitude": 43.73333333,
+        "longitude": 7.4,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "MD": {
+      "name": "Moldova",
+      "iso2": "MD",
+      "iso3": "MDA",
+      "numeric": "498",
+      "locale": "ro-MD",
+      "language": "ro-MD",
+      "languages": [
+        "ro-MD",
+        "uk-MD",
+        "bg-MD",
+        "gag-MD",
+        "ru-MD"
+      ],
+      "timeZone": "Europe/Chisinau",
+      "timeZones": [
+        "Europe/Chisinau"
+      ],
+      "currency": "MDL",
+      "currencies": [
+        "MDL"
+      ],
+      "countryCode": "MD",
+      "geo": {
+        "latitude": 47,
+        "longitude": 29,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "ME": {
+      "name": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "numeric": "499",
+      "locale": "sr-Latn-ME",
+      "language": "sr-Latn-ME",
+      "languages": [
+        "sr-Latn-ME",
+        "sq-ME",
+        "sr-ME"
+      ],
+      "timeZone": "Europe/Podgorica",
+      "timeZones": [
+        "Europe/Podgorica"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "ME",
+      "geo": null
+    },
+    "MF": {
+      "name": "St. Martin",
+      "iso2": "MF",
+      "iso3": "MAF",
+      "numeric": "663",
+      "locale": "fr-MF",
+      "language": "fr-MF",
+      "languages": [
+        "fr-MF"
+      ],
+      "timeZone": "America/Marigot",
+      "timeZones": [
+        "America/Marigot"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "MF",
+      "geo": null
+    },
+    "MG": {
+      "name": "Madagascar",
+      "iso2": "MG",
+      "iso3": "MDG",
+      "numeric": "450",
+      "locale": "mg-MG",
+      "language": "mg-MG",
+      "languages": [
+        "mg-MG",
+        "fr-MG",
+        "en-MG"
+      ],
+      "timeZone": "Indian/Antananarivo",
+      "timeZones": [
+        "Indian/Antananarivo"
+      ],
+      "currency": "MGA",
+      "currencies": [
+        "MGA"
+      ],
+      "countryCode": "MG",
+      "geo": {
+        "latitude": -20,
+        "longitude": 47,
+        "accuracyMeters": 237750,
+        "precision": "country-centroid"
+      }
+    },
+    "MH": {
+      "name": "Marshall Islands",
+      "iso2": "MH",
+      "iso3": "MHL",
+      "numeric": "584",
+      "locale": "en-MH",
+      "language": "en-MH",
+      "languages": [
+        "en-MH",
+        "mh-MH"
+      ],
+      "timeZone": "Pacific/Kwajalein",
+      "timeZones": [
+        "Pacific/Kwajalein",
+        "Pacific/Majuro"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "MH",
+      "geo": {
+        "latitude": 9,
+        "longitude": 168,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "MK": {
+      "name": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "numeric": "807",
+      "locale": "mk-MK",
+      "language": "mk-MK",
+      "languages": [
+        "mk-MK",
+        "sq-MK",
+        "tr-MK"
+      ],
+      "timeZone": "Europe/Skopje",
+      "timeZones": [
+        "Europe/Skopje"
+      ],
+      "currency": "MKD",
+      "currencies": [
+        "MKD"
+      ],
+      "countryCode": "MK",
+      "geo": {
+        "latitude": 41.83333333,
+        "longitude": 22,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "ML": {
+      "name": "Mali",
+      "iso2": "ML",
+      "iso3": "MLI",
+      "numeric": "466",
+      "locale": "fr-ML",
+      "language": "fr-ML",
+      "languages": [
+        "fr-ML",
+        "bm-ML",
+        "ffm-ML",
+        "snk-ML",
+        "mwk-ML",
+        "ses-ML",
+        "tmh-ML",
+        "bm-Nkoo-ML",
+        "khq-ML",
+        "dtm-ML",
+        "kao-ML"
+      ],
+      "timeZone": "Africa/Bamako",
+      "timeZones": [
+        "Africa/Bamako"
+      ],
+      "currency": "XOF",
+      "currencies": [
+        "XOF"
+      ],
+      "countryCode": "ML",
+      "geo": {
+        "latitude": 17,
+        "longitude": -4,
+        "accuracyMeters": 345566,
+        "precision": "country-centroid"
+      }
+    },
+    "MM": {
+      "name": "Myanmar (Burma)",
+      "iso2": "MM",
+      "iso3": "MMR",
+      "numeric": "104",
+      "locale": "my-MM",
+      "language": "my-MM",
+      "languages": [
+        "my-MM",
+        "shn-MM",
+        "kac-MM",
+        "rhg-MM",
+        "mnw-MM"
+      ],
+      "timeZone": "Asia/Yangon",
+      "timeZones": [
+        "Asia/Yangon"
+      ],
+      "currency": "MMK",
+      "currencies": [
+        "MMK"
+      ],
+      "countryCode": "MM",
+      "geo": null
+    },
+    "MN": {
+      "name": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "numeric": "496",
+      "locale": "mn-MN",
+      "language": "mn-MN",
+      "languages": [
+        "mn-MN",
+        "kk-Arab-MN",
+        "zh-MN"
+      ],
+      "timeZone": "Asia/Hovd",
+      "timeZones": [
+        "Asia/Hovd",
+        "Asia/Ulaanbaatar"
+      ],
+      "currency": "MNT",
+      "currencies": [
+        "MNT"
+      ],
+      "countryCode": "MN",
+      "geo": {
+        "latitude": 46,
+        "longitude": 105,
+        "accuracyMeters": 388080,
+        "precision": "country-centroid"
+      }
+    },
+    "MO": {
+      "name": "Macao SAR China",
+      "iso2": "MO",
+      "iso3": "MAC",
+      "numeric": "446",
+      "locale": "zh-Hant-MO",
+      "language": "zh-Hant-MO",
+      "languages": [
+        "zh-Hant-MO",
+        "yue-MO",
+        "en-MO",
+        "zh-MO",
+        "nan-MO",
+        "fil-MO",
+        "pt-MO"
+      ],
+      "timeZone": "Asia/Macau",
+      "timeZones": [
+        "Asia/Macau"
+      ],
+      "currency": "MOP",
+      "currencies": [
+        "MOP"
+      ],
+      "countryCode": "MO",
+      "geo": {
+        "latitude": 22.16666666,
+        "longitude": 113.55,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "MP": {
+      "name": "Northern Mariana Islands",
+      "iso2": "MP",
+      "iso3": "MNP",
+      "numeric": "580",
+      "locale": "en-MP",
+      "language": "en-MP",
+      "languages": [
+        "en-MP",
+        "ch-MP"
+      ],
+      "timeZone": "Pacific/Saipan",
+      "timeZones": [
+        "Pacific/Saipan"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "MP",
+      "geo": {
+        "latitude": 15.2,
+        "longitude": 145.75,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "MQ": {
+      "name": "Martinique",
+      "iso2": "MQ",
+      "iso3": "MTQ",
+      "numeric": "474",
+      "locale": "fr-MQ",
+      "language": "fr-MQ",
+      "languages": [
+        "fr-MQ"
+      ],
+      "timeZone": "America/Martinique",
+      "timeZones": [
+        "America/Martinique"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "MQ",
+      "geo": {
+        "latitude": 14.666667,
+        "longitude": -61,
+        "accuracyMeters": 500000,
+        "precision": "country-centroid"
+      }
+    },
+    "MR": {
+      "name": "Mauritania",
+      "iso2": "MR",
+      "iso3": "MRT",
+      "numeric": "478",
+      "locale": "ar-MR",
+      "language": "ar-MR",
+      "languages": [
+        "ar-MR",
+        "fr-MR",
+        "ff-MR"
+      ],
+      "timeZone": "Africa/Nouakchott",
+      "timeZones": [
+        "Africa/Nouakchott"
+      ],
+      "currency": "MRU",
+      "currencies": [
+        "MRU"
+      ],
+      "countryCode": "MR",
+      "geo": {
+        "latitude": 20,
+        "longitude": -12,
+        "accuracyMeters": 315031,
+        "precision": "country-centroid"
+      }
+    },
+    "MS": {
+      "name": "Montserrat",
+      "iso2": "MS",
+      "iso3": "MSR",
+      "numeric": "500",
+      "locale": "en-MS",
+      "language": "en-MS",
+      "languages": [
+        "en-MS"
+      ],
+      "timeZone": "America/Montserrat",
+      "timeZones": [
+        "America/Montserrat"
+      ],
+      "currency": "XCD",
+      "currencies": [
+        "XCD"
+      ],
+      "countryCode": "MS",
+      "geo": {
+        "latitude": 16.75,
+        "longitude": -62.2,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "MT": {
+      "name": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "numeric": "470",
+      "locale": "mt-MT",
+      "language": "mt-MT",
+      "languages": [
+        "mt-MT",
+        "en-MT",
+        "it-MT",
+        "fr-MT"
+      ],
+      "timeZone": "Europe/Malta",
+      "timeZones": [
+        "Europe/Malta"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "MT",
+      "geo": {
+        "latitude": 35.83333333,
+        "longitude": 14.58333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "MU": {
+      "name": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "numeric": "480",
+      "locale": "fr-MU",
+      "language": "fr-MU",
+      "languages": [
+        "fr-MU",
+        "mfe-MU",
+        "en-MU",
+        "bho-MU",
+        "ur-MU",
+        "ta-MU"
+      ],
+      "timeZone": "Indian/Mauritius",
+      "timeZones": [
+        "Indian/Mauritius"
+      ],
+      "currency": "MUR",
+      "currencies": [
+        "MUR"
+      ],
+      "countryCode": "MU",
+      "geo": {
+        "latitude": -20.28333333,
+        "longitude": 57.55,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "MV": {
+      "name": "Maldives",
+      "iso2": "MV",
+      "iso3": "MDV",
+      "numeric": "462",
+      "locale": "dv-MV",
+      "language": "dv-MV",
+      "languages": [
+        "dv-MV",
+        "en-MV"
+      ],
+      "timeZone": "Indian/Maldives",
+      "timeZones": [
+        "Indian/Maldives"
+      ],
+      "currency": "MVR",
+      "currencies": [
+        "MVR"
+      ],
+      "countryCode": "MV",
+      "geo": {
+        "latitude": 3.25,
+        "longitude": 73,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "MW": {
+      "name": "Malawi",
+      "iso2": "MW",
+      "iso3": "MWI",
+      "numeric": "454",
+      "locale": "en-MW",
+      "language": "en-MW",
+      "languages": [
+        "en-MW",
+        "ny-MW",
+        "tum-MW"
+      ],
+      "timeZone": "Africa/Blantyre",
+      "timeZones": [
+        "Africa/Blantyre"
+      ],
+      "currency": "MWK",
+      "currencies": [
+        "MWK"
+      ],
+      "countryCode": "MW",
+      "geo": {
+        "latitude": -13.5,
+        "longitude": 34,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "MX": {
+      "name": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "numeric": "484",
+      "locale": "es-MX",
+      "language": "es-MX",
+      "languages": [
+        "es-MX",
+        "en-MX"
+      ],
+      "timeZone": "America/Mexico_City",
+      "timeZones": [
+        "America/Mexico_City",
+        "America/Chihuahua",
+        "America/Cancun",
+        "America/Ciudad_Juarez",
+        "America/Hermosillo",
+        "America/Matamoros",
+        "America/Merida",
+        "America/Monterrey",
+        "America/Mazatlan",
+        "America/Ojinaga",
+        "America/Bahia_Banderas",
+        "America/Tijuana"
+      ],
+      "currency": "MXN",
+      "currencies": [
+        "MXN"
+      ],
+      "countryCode": "MX",
+      "geo": {
+        "latitude": 23,
+        "longitude": -102,
+        "accuracyMeters": 434910,
+        "precision": "country-centroid"
+      }
+    },
+    "MY": {
+      "name": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "numeric": "458",
+      "locale": "ms-MY",
+      "language": "ms-MY",
+      "languages": [
+        "ms-MY",
+        "en-MY",
+        "zh-MY",
+        "ta-MY",
+        "iba-MY",
+        "jv-MY",
+        "zmi-MY"
+      ],
+      "timeZone": "Asia/Kuala_Lumpur",
+      "timeZones": [
+        "Asia/Kuala_Lumpur",
+        "Asia/Kuching"
+      ],
+      "currency": "MYR",
+      "currencies": [
+        "MYR"
+      ],
+      "countryCode": "MY",
+      "geo": {
+        "latitude": 2.5,
+        "longitude": 112.5,
+        "accuracyMeters": 178472,
+        "precision": "country-centroid"
+      }
+    },
+    "MZ": {
+      "name": "Mozambique",
+      "iso2": "MZ",
+      "iso3": "MOZ",
+      "numeric": "508",
+      "locale": "pt-MZ",
+      "language": "pt-MZ",
+      "languages": [
+        "pt-MZ",
+        "vmw-MZ",
+        "ndc-MZ",
+        "ts-MZ",
+        "ngl-MZ",
+        "seh-MZ",
+        "mgh-MZ",
+        "rng-MZ",
+        "ny-MZ",
+        "yao-MZ"
+      ],
+      "timeZone": "Africa/Maputo",
+      "timeZones": [
+        "Africa/Maputo"
+      ],
+      "currency": "MZN",
+      "currencies": [
+        "MZN"
+      ],
+      "countryCode": "MZ",
+      "geo": {
+        "latitude": -18.25,
+        "longitude": 35,
+        "accuracyMeters": 277820,
+        "precision": "country-centroid"
+      }
+    },
+    "NA": {
+      "name": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "numeric": "516",
+      "locale": "en-NA",
+      "language": "en-NA",
+      "languages": [
+        "en-NA",
+        "af-NA",
+        "kj-NA",
+        "ng-NA",
+        "naq-NA",
+        "hz-NA"
+      ],
+      "timeZone": "Africa/Windhoek",
+      "timeZones": [
+        "Africa/Windhoek"
+      ],
+      "currency": "ZAR",
+      "currencies": [
+        "ZAR",
+        "NAD"
+      ],
+      "countryCode": "NA",
+      "geo": {
+        "latitude": -22,
+        "longitude": 17,
+        "accuracyMeters": 281952,
+        "precision": "country-centroid"
+      }
+    },
+    "NC": {
+      "name": "New Caledonia",
+      "iso2": "NC",
+      "iso3": "NCL",
+      "numeric": "540",
+      "locale": "fr-NC",
+      "language": "fr-NC",
+      "languages": [
+        "fr-NC"
+      ],
+      "timeZone": "Pacific/Noumea",
+      "timeZones": [
+        "Pacific/Noumea"
+      ],
+      "currency": "XPF",
+      "currencies": [
+        "XPF"
+      ],
+      "countryCode": "NC",
+      "geo": {
+        "latitude": -21.5,
+        "longitude": 165.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "NE": {
+      "name": "Niger",
+      "iso2": "NE",
+      "iso3": "NER",
+      "numeric": "562",
+      "locale": "fr-NE",
+      "language": "fr-NE",
+      "languages": [
+        "fr-NE",
+        "ha-NE",
+        "dje-NE",
+        "fuq-NE",
+        "tmh-NE"
+      ],
+      "timeZone": "Africa/Niamey",
+      "timeZones": [
+        "Africa/Niamey"
+      ],
+      "currency": "XOF",
+      "currencies": [
+        "XOF"
+      ],
+      "countryCode": "NE",
+      "geo": {
+        "latitude": 16,
+        "longitude": 8,
+        "accuracyMeters": 349281,
+        "precision": "country-centroid"
+      }
+    },
+    "NF": {
+      "name": "Norfolk Island",
+      "iso2": "NF",
+      "iso3": "NFK",
+      "numeric": "574",
+      "locale": "en-NF",
+      "language": "en-NF",
+      "languages": [
+        "en-NF"
+      ],
+      "timeZone": "Pacific/Norfolk",
+      "timeZones": [
+        "Pacific/Norfolk"
+      ],
+      "currency": "AUD",
+      "currencies": [
+        "AUD"
+      ],
+      "countryCode": "NF",
+      "geo": {
+        "latitude": -29.03333333,
+        "longitude": 167.95,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "NG": {
+      "name": "Nigeria",
+      "iso2": "NG",
+      "iso3": "NGA",
+      "numeric": "566",
+      "locale": "en-NG",
+      "language": "en-NG",
+      "languages": [
+        "en-NG",
+        "pcm-NG",
+        "ha-NG",
+        "ig-NG",
+        "yo-NG",
+        "fuv-NG",
+        "tiv-NG",
+        "efi-NG",
+        "ibb-NG",
+        "ha-Arab-NG"
+      ],
+      "timeZone": "Africa/Lagos",
+      "timeZones": [
+        "Africa/Lagos"
+      ],
+      "currency": "NGN",
+      "currencies": [
+        "NGN"
+      ],
+      "countryCode": "NG",
+      "geo": {
+        "latitude": 10,
+        "longitude": 8,
+        "accuracyMeters": 298242,
+        "precision": "country-centroid"
+      }
+    },
+    "NI": {
+      "name": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "numeric": "558",
+      "locale": "es-NI",
+      "language": "es-NI",
+      "languages": [
+        "es-NI"
+      ],
+      "timeZone": "America/Managua",
+      "timeZones": [
+        "America/Managua"
+      ],
+      "currency": "NIO",
+      "currencies": [
+        "NIO"
+      ],
+      "countryCode": "NI",
+      "geo": {
+        "latitude": 13,
+        "longitude": -85,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "NL": {
+      "name": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "numeric": "528",
+      "locale": "nl-NL",
+      "language": "nl-NL",
+      "languages": [
+        "nl-NL",
+        "en-NL",
+        "de-NL",
+        "fr-NL",
+        "nds-NL",
+        "li-NL",
+        "fy-NL",
+        "gos-NL",
+        "id-NL",
+        "zea-NL",
+        "rif-NL",
+        "tr-NL"
+      ],
+      "timeZone": "Europe/Amsterdam",
+      "timeZones": [
+        "Europe/Amsterdam"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "NL",
+      "geo": {
+        "latitude": 52.5,
+        "longitude": 5.75,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "NO": {
+      "name": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "numeric": "578",
+      "locale": "nb-NO",
+      "language": "nb-NO",
+      "languages": [
+        "nb-NO",
+        "no-NO",
+        "nn-NO",
+        "se-NO"
+      ],
+      "timeZone": "Europe/Oslo",
+      "timeZones": [
+        "Europe/Oslo"
+      ],
+      "currency": "NOK",
+      "currencies": [
+        "NOK"
+      ],
+      "countryCode": "NO",
+      "geo": {
+        "latitude": 62,
+        "longitude": 10,
+        "accuracyMeters": 176574,
+        "precision": "country-centroid"
+      }
+    },
+    "NP": {
+      "name": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "numeric": "524",
+      "locale": "ne-NP",
+      "language": "ne-NP",
+      "languages": [
+        "ne-NP",
+        "mai-NP",
+        "bho-NP",
+        "new-NP",
+        "jml-NP",
+        "en-NP",
+        "dty-NP",
+        "awa-NP",
+        "thl-NP",
+        "bap-NP",
+        "tdg-NP",
+        "thr-NP",
+        "lif-NP",
+        "mgp-NP",
+        "thq-NP"
+      ],
+      "timeZone": "Asia/Kathmandu",
+      "timeZones": [
+        "Asia/Kathmandu"
+      ],
+      "currency": "NPR",
+      "currencies": [
+        "NPR"
+      ],
+      "countryCode": "NP",
+      "geo": {
+        "latitude": 28,
+        "longitude": 84,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "NR": {
+      "name": "Nauru",
+      "iso2": "NR",
+      "iso3": "NRU",
+      "numeric": "520",
+      "locale": "en-NR",
+      "language": "en-NR",
+      "languages": [
+        "en-NR",
+        "na-NR"
+      ],
+      "timeZone": "Pacific/Nauru",
+      "timeZones": [
+        "Pacific/Nauru"
+      ],
+      "currency": "AUD",
+      "currencies": [
+        "AUD"
+      ],
+      "countryCode": "NR",
+      "geo": {
+        "latitude": -0.53333333,
+        "longitude": 166.91666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "NU": {
+      "name": "Niue",
+      "iso2": "NU",
+      "iso3": "NIU",
+      "numeric": "570",
+      "locale": "en-NU",
+      "language": "en-NU",
+      "languages": [
+        "en-NU",
+        "niu-NU"
+      ],
+      "timeZone": "Pacific/Niue",
+      "timeZones": [
+        "Pacific/Niue"
+      ],
+      "currency": "NZD",
+      "currencies": [
+        "NZD"
+      ],
+      "countryCode": "NU",
+      "geo": {
+        "latitude": -19.03333333,
+        "longitude": -169.86666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "NZ": {
+      "name": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "numeric": "554",
+      "locale": "en-NZ",
+      "language": "en-NZ",
+      "languages": [
+        "en-NZ",
+        "mi-NZ"
+      ],
+      "timeZone": "Pacific/Auckland",
+      "timeZones": [
+        "Pacific/Auckland",
+        "Pacific/Chatham"
+      ],
+      "currency": "NZD",
+      "currencies": [
+        "NZD"
+      ],
+      "countryCode": "NZ",
+      "geo": {
+        "latitude": -41,
+        "longitude": 174,
+        "accuracyMeters": 161378,
+        "precision": "country-centroid"
+      }
+    },
+    "OM": {
+      "name": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "numeric": "512",
+      "locale": "ar-OM",
+      "language": "ar-OM",
+      "languages": [
+        "ar-OM",
+        "bal-OM"
+      ],
+      "timeZone": "Asia/Muscat",
+      "timeZones": [
+        "Asia/Muscat"
+      ],
+      "currency": "OMR",
+      "currencies": [
+        "OMR"
+      ],
+      "countryCode": "OM",
+      "geo": {
+        "latitude": 21,
+        "longitude": 57,
+        "accuracyMeters": 172630,
+        "precision": "country-centroid"
+      }
+    },
+    "PA": {
+      "name": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "numeric": "591",
+      "locale": "es-PA",
+      "language": "es-PA",
+      "languages": [
+        "es-PA",
+        "en-PA"
+      ],
+      "timeZone": "America/Panama",
+      "timeZones": [
+        "America/Panama"
+      ],
+      "currency": "PAB",
+      "currencies": [
+        "PAB",
+        "USD"
+      ],
+      "countryCode": "PA",
+      "geo": {
+        "latitude": 9,
+        "longitude": -80,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "PE": {
+      "name": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "numeric": "604",
+      "locale": "es-PE",
+      "language": "es-PE",
+      "languages": [
+        "es-PE",
+        "qu-PE",
+        "ay-PE"
+      ],
+      "timeZone": "America/Lima",
+      "timeZones": [
+        "America/Lima"
+      ],
+      "currency": "PEN",
+      "currencies": [
+        "PEN"
+      ],
+      "countryCode": "PE",
+      "geo": {
+        "latitude": -10,
+        "longitude": -76,
+        "accuracyMeters": 351783,
+        "precision": "country-centroid"
+      }
+    },
+    "PF": {
+      "name": "French Polynesia",
+      "iso2": "PF",
+      "iso3": "PYF",
+      "numeric": "258",
+      "locale": "fr-PF",
+      "language": "fr-PF",
+      "languages": [
+        "fr-PF",
+        "ty-PF",
+        "zh-Hant-PF"
+      ],
+      "timeZone": "Pacific/Gambier",
+      "timeZones": [
+        "Pacific/Gambier",
+        "Pacific/Marquesas",
+        "Pacific/Tahiti"
+      ],
+      "currency": "XPF",
+      "currencies": [
+        "XPF"
+      ],
+      "countryCode": "PF",
+      "geo": {
+        "latitude": -15,
+        "longitude": -140,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "PG": {
+      "name": "Papua New Guinea",
+      "iso2": "PG",
+      "iso3": "PNG",
+      "numeric": "598",
+      "locale": "tpi-PG",
+      "language": "tpi-PG",
+      "languages": [
+        "tpi-PG",
+        "en-PG",
+        "ho-PG"
+      ],
+      "timeZone": "Pacific/Port_Moresby",
+      "timeZones": [
+        "Pacific/Port_Moresby",
+        "Pacific/Bougainville"
+      ],
+      "currency": "PGK",
+      "currencies": [
+        "PGK"
+      ],
+      "countryCode": "PG",
+      "geo": {
+        "latitude": -6,
+        "longitude": 147,
+        "accuracyMeters": 211107,
+        "precision": "country-centroid"
+      }
+    },
+    "PH": {
+      "name": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "numeric": "608",
+      "locale": "en-PH",
+      "language": "en-PH",
+      "languages": [
+        "en-PH",
+        "fil-PH",
+        "es-PH",
+        "ceb-PH",
+        "ilo-PH",
+        "hil-PH",
+        "bik-PH",
+        "war-PH",
+        "fbl-PH",
+        "pam-PH",
+        "pag-PH",
+        "mdh-PH",
+        "tsg-PH"
+      ],
+      "timeZone": "Asia/Manila",
+      "timeZones": [
+        "Asia/Manila"
+      ],
+      "currency": "PHP",
+      "currencies": [
+        "PHP"
+      ],
+      "countryCode": "PH",
+      "geo": {
+        "latitude": 13,
+        "longitude": 122,
+        "accuracyMeters": 181561,
+        "precision": "country-centroid"
+      }
+    },
+    "PK": {
+      "name": "Pakistan",
+      "iso2": "PK",
+      "iso3": "PAK",
+      "numeric": "586",
+      "locale": "ur-PK",
+      "language": "ur-PK",
+      "languages": [
+        "ur-PK",
+        "pa-Arab-PK",
+        "en-PK",
+        "lah-PK",
+        "ps-PK",
+        "sd-PK",
+        "skr-PK",
+        "bal-PK",
+        "hno-PK",
+        "brh-PK"
+      ],
+      "timeZone": "Asia/Karachi",
+      "timeZones": [
+        "Asia/Karachi"
+      ],
+      "currency": "PKR",
+      "currencies": [
+        "PKR"
+      ],
+      "countryCode": "PK",
+      "geo": {
+        "latitude": 30,
+        "longitude": 70,
+        "accuracyMeters": 291407,
+        "precision": "country-centroid"
+      }
+    },
+    "PL": {
+      "name": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "numeric": "616",
+      "locale": "pl-PL",
+      "language": "pl-PL",
+      "languages": [
+        "pl-PL",
+        "en-PL",
+        "de-PL",
+        "ru-PL",
+        "szl-PL",
+        "csb-PL",
+        "lt-PL"
+      ],
+      "timeZone": "Europe/Warsaw",
+      "timeZones": [
+        "Europe/Warsaw"
+      ],
+      "currency": "PLN",
+      "currencies": [
+        "PLN"
+      ],
+      "countryCode": "PL",
+      "geo": {
+        "latitude": 52,
+        "longitude": 20,
+        "accuracyMeters": 173515,
+        "precision": "country-centroid"
+      }
+    },
+    "PM": {
+      "name": "St. Pierre & Miquelon",
+      "iso2": "PM",
+      "iso3": "SPM",
+      "numeric": "666",
+      "locale": "fr-PM",
+      "language": "fr-PM",
+      "languages": [
+        "fr-PM",
+        "en-PM"
+      ],
+      "timeZone": "America/Miquelon",
+      "timeZones": [
+        "America/Miquelon"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "PM",
+      "geo": {
+        "latitude": 46.83333333,
+        "longitude": -56.33333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "PN": {
+      "name": "Pitcairn Islands",
+      "iso2": "PN",
+      "iso3": "PCN",
+      "numeric": "612",
+      "locale": "en-PN",
+      "language": "en-PN",
+      "languages": [
+        "en-PN"
+      ],
+      "timeZone": "Pacific/Pitcairn",
+      "timeZones": [
+        "Pacific/Pitcairn"
+      ],
+      "currency": "NZD",
+      "currencies": [
+        "NZD"
+      ],
+      "countryCode": "PN",
+      "geo": {
+        "latitude": -25.06666666,
+        "longitude": -130.1,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "PR": {
+      "name": "Puerto Rico",
+      "iso2": "PR",
+      "iso3": "PRI",
+      "numeric": "630",
+      "locale": "es-PR",
+      "language": "es-PR",
+      "languages": [
+        "es-PR",
+        "en-PR"
+      ],
+      "timeZone": "America/Puerto_Rico",
+      "timeZones": [
+        "America/Puerto_Rico"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "PR",
+      "geo": {
+        "latitude": 18.25,
+        "longitude": -66.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "PS": {
+      "name": "Palestinian Territories",
+      "iso2": "PS",
+      "iso3": "PSE",
+      "numeric": "275",
+      "locale": "ar-PS",
+      "language": "ar-PS",
+      "languages": [
+        "ar-PS",
+        "apc-PS"
+      ],
+      "timeZone": "Asia/Hebron",
+      "timeZones": [
+        "Asia/Hebron",
+        "Asia/Gaza"
+      ],
+      "currency": "ILS",
+      "currencies": [
+        "ILS",
+        "JOD"
+      ],
+      "countryCode": "PS",
+      "geo": null
+    },
+    "PT": {
+      "name": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "numeric": "620",
+      "locale": "pt-PT",
+      "language": "pt-PT",
+      "languages": [
+        "pt-PT",
+        "en-PT",
+        "fr-PT",
+        "es-PT"
+      ],
+      "timeZone": "Europe/Lisbon",
+      "timeZones": [
+        "Europe/Lisbon",
+        "Atlantic/Madeira",
+        "Atlantic/Azores"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "PT",
+      "geo": {
+        "latitude": 39.5,
+        "longitude": -8,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "PW": {
+      "name": "Palau",
+      "iso2": "PW",
+      "iso3": "PLW",
+      "numeric": "585",
+      "locale": "pau-PW",
+      "language": "pau-PW",
+      "languages": [
+        "pau-PW",
+        "en-PW"
+      ],
+      "timeZone": "Pacific/Palau",
+      "timeZones": [
+        "Pacific/Palau"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "PW",
+      "geo": {
+        "latitude": 7.5,
+        "longitude": 134.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "PY": {
+      "name": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "numeric": "600",
+      "locale": "gn-PY",
+      "language": "gn-PY",
+      "languages": [
+        "gn-PY",
+        "es-PY",
+        "de-PY"
+      ],
+      "timeZone": "America/Asuncion",
+      "timeZones": [
+        "America/Asuncion"
+      ],
+      "currency": "PYG",
+      "currencies": [
+        "PYG"
+      ],
+      "countryCode": "PY",
+      "geo": {
+        "latitude": -23,
+        "longitude": -58,
+        "accuracyMeters": 197903,
+        "precision": "country-centroid"
+      }
+    },
+    "QA": {
+      "name": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "numeric": "634",
+      "locale": "ar-QA",
+      "language": "ar-QA",
+      "languages": [
+        "ar-QA",
+        "fa-QA"
+      ],
+      "timeZone": "Asia/Qatar",
+      "timeZones": [
+        "Asia/Qatar"
+      ],
+      "currency": "QAR",
+      "currencies": [
+        "QAR"
+      ],
+      "countryCode": "QA",
+      "geo": {
+        "latitude": 25.5,
+        "longitude": 51.25,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "RE": {
+      "name": "Réunion",
+      "iso2": "RE",
+      "iso3": "REU",
+      "numeric": "638",
+      "locale": "fr-RE",
+      "language": "fr-RE",
+      "languages": [
+        "fr-RE",
+        "rcf-RE",
+        "ta-RE"
+      ],
+      "timeZone": "Indian/Reunion",
+      "timeZones": [
+        "Indian/Reunion"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "RE",
+      "geo": {
+        "latitude": -21.15,
+        "longitude": 55.5,
+        "accuracyMeters": 500000,
+        "precision": "country-centroid"
+      }
+    },
+    "RO": {
+      "name": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "numeric": "642",
+      "locale": "ro-RO",
+      "language": "ro-RO",
+      "languages": [
+        "ro-RO",
+        "en-RO",
+        "fr-RO",
+        "es-RO",
+        "hu-RO"
+      ],
+      "timeZone": "Europe/Bucharest",
+      "timeZones": [
+        "Europe/Bucharest"
+      ],
+      "currency": "RON",
+      "currencies": [
+        "RON"
+      ],
+      "countryCode": "RO",
+      "geo": {
+        "latitude": 46,
+        "longitude": 25,
+        "accuracyMeters": 151506,
+        "precision": "country-centroid"
+      }
+    },
+    "RS": {
+      "name": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "numeric": "688",
+      "locale": "sr-RS",
+      "language": "sr-RS",
+      "languages": [
+        "sr-RS",
+        "sr-Latn-RS",
+        "sq-RS",
+        "hu-RS",
+        "ro-RS",
+        "hr-RS",
+        "sk-RS",
+        "uk-RS"
+      ],
+      "timeZone": "Europe/Belgrade",
+      "timeZones": [
+        "Europe/Belgrade"
+      ],
+      "currency": "RSD",
+      "currencies": [
+        "RSD"
+      ],
+      "countryCode": "RS",
+      "geo": null
+    },
+    "RU": {
+      "name": "Russia",
+      "iso2": "RU",
+      "iso3": "RUS",
+      "numeric": "643",
+      "locale": "ru-RU",
+      "language": "ru-RU",
+      "languages": [
+        "ru-RU",
+        "tt-RU",
+        "ba-RU",
+        "cv-RU",
+        "ce-RU",
+        "av-RU",
+        "udm-RU",
+        "sah-RU",
+        "kbd-RU",
+        "myv-RU",
+        "mdf-RU",
+        "kum-RU",
+        "kv-RU",
+        "lez-RU",
+        "krc-RU",
+        "inh-RU"
+      ],
+      "timeZone": "Europe/Moscow",
+      "timeZones": [
+        "Europe/Moscow",
+        "Europe/Astrakhan",
+        "Asia/Barnaul",
+        "Asia/Chita",
+        "Asia/Anadyr",
+        "Asia/Magadan",
+        "Asia/Irkutsk",
+        "Europe/Kaliningrad",
+        "Asia/Khandyga",
+        "Asia/Krasnoyarsk",
+        "Europe/Samara",
+        "Europe/Kirov",
+        "Asia/Novokuznetsk",
+        "Asia/Omsk",
+        "Asia/Novosibirsk",
+        "Asia/Kamchatka",
+        "Europe/Saratov",
+        "Asia/Srednekolymsk",
+        "Asia/Tomsk",
+        "Europe/Ulyanovsk",
+        "Asia/Ust-Nera",
+        "Asia/Sakhalin",
+        "Europe/Volgograd",
+        "Asia/Vladivostok",
+        "Asia/Yekaterinburg",
+        "Asia/Yakutsk"
+      ],
+      "currency": "RUB",
+      "currencies": [
+        "RUB"
+      ],
+      "countryCode": "RU",
+      "geo": {
+        "latitude": 60,
+        "longitude": 100,
+        "accuracyMeters": 1284091,
+        "precision": "country-centroid"
+      }
+    },
+    "RW": {
+      "name": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "numeric": "646",
+      "locale": "rw-RW",
+      "language": "rw-RW",
+      "languages": [
+        "rw-RW",
+        "en-RW",
+        "fr-RW"
+      ],
+      "timeZone": "Africa/Kigali",
+      "timeZones": [
+        "Africa/Kigali"
+      ],
+      "currency": "RWF",
+      "currencies": [
+        "RWF"
+      ],
+      "countryCode": "RW",
+      "geo": {
+        "latitude": -2,
+        "longitude": 30,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "numeric": "682",
+      "locale": "ar-SA",
+      "language": "ar-SA",
+      "languages": [
+        "ar-SA",
+        "ars-SA"
+      ],
+      "timeZone": "Asia/Riyadh",
+      "timeZones": [
+        "Asia/Riyadh"
+      ],
+      "currency": "SAR",
+      "currencies": [
+        "SAR"
+      ],
+      "countryCode": "SA",
+      "geo": {
+        "latitude": 25,
+        "longitude": 45,
+        "accuracyMeters": 454962,
+        "precision": "country-centroid"
+      }
+    },
+    "SB": {
+      "name": "Solomon Islands",
+      "iso2": "SB",
+      "iso3": "SLB",
+      "numeric": "090",
+      "locale": "en-SB",
+      "language": "en-SB",
+      "languages": [
+        "en-SB",
+        "pis-SB",
+        "rug-SB"
+      ],
+      "timeZone": "Pacific/Guadalcanal",
+      "timeZones": [
+        "Pacific/Guadalcanal"
+      ],
+      "currency": "SBD",
+      "currencies": [
+        "SBD"
+      ],
+      "countryCode": "SB",
+      "geo": {
+        "latitude": -8,
+        "longitude": 159,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SC": {
+      "name": "Seychelles",
+      "iso2": "SC",
+      "iso3": "SYC",
+      "numeric": "690",
+      "locale": "fr-SC",
+      "language": "fr-SC",
+      "languages": [
+        "fr-SC",
+        "crs-SC",
+        "en-SC"
+      ],
+      "timeZone": "Indian/Mahe",
+      "timeZones": [
+        "Indian/Mahe"
+      ],
+      "currency": "SCR",
+      "currencies": [
+        "SCR"
+      ],
+      "countryCode": "SC",
+      "geo": {
+        "latitude": -4.58333333,
+        "longitude": 55.66666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SD": {
+      "name": "Sudan",
+      "iso2": "SD",
+      "iso3": "SDN",
+      "numeric": "729",
+      "locale": "ar-SD",
+      "language": "ar-SD",
+      "languages": [
+        "ar-SD",
+        "apd-SD",
+        "en-SD",
+        "bej-SD",
+        "fvr-SD",
+        "ha-Arab-SD"
+      ],
+      "timeZone": "Africa/Khartoum",
+      "timeZones": [
+        "Africa/Khartoum"
+      ],
+      "currency": "SDG",
+      "currencies": [
+        "SDG"
+      ],
+      "countryCode": "SD",
+      "geo": {
+        "latitude": 15,
+        "longitude": 30,
+        "accuracyMeters": 426153,
+        "precision": "country-centroid"
+      }
+    },
+    "SE": {
+      "name": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "numeric": "752",
+      "locale": "sv-SE",
+      "language": "sv-SE",
+      "languages": [
+        "sv-SE",
+        "en-SE",
+        "fi-SE"
+      ],
+      "timeZone": "Europe/Stockholm",
+      "timeZones": [
+        "Europe/Stockholm"
+      ],
+      "currency": "SEK",
+      "currencies": [
+        "SEK"
+      ],
+      "countryCode": "SE",
+      "geo": {
+        "latitude": 62,
+        "longitude": 15,
+        "accuracyMeters": 208226,
+        "precision": "country-centroid"
+      }
+    },
+    "SG": {
+      "name": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "numeric": "702",
+      "locale": "en-SG",
+      "language": "en-SG",
+      "languages": [
+        "en-SG",
+        "zh-SG",
+        "ms-SG",
+        "ta-SG"
+      ],
+      "timeZone": "Asia/Singapore",
+      "timeZones": [
+        "Asia/Singapore"
+      ],
+      "currency": "SGD",
+      "currencies": [
+        "SGD"
+      ],
+      "countryCode": "SG",
+      "geo": {
+        "latitude": 1.36666666,
+        "longitude": 103.8,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SH": {
+      "name": "St. Helena",
+      "iso2": "SH",
+      "iso3": "SHN",
+      "numeric": "654",
+      "locale": "en-SH",
+      "language": "en-SH",
+      "languages": [
+        "en-SH"
+      ],
+      "timeZone": "Atlantic/St_Helena",
+      "timeZones": [
+        "Atlantic/St_Helena"
+      ],
+      "currency": "SHP",
+      "currencies": [
+        "SHP"
+      ],
+      "countryCode": "SH",
+      "geo": {
+        "latitude": -15.95,
+        "longitude": -5.7,
+        "accuracyMeters": 500000,
+        "precision": "country-centroid"
+      }
+    },
+    "SI": {
+      "name": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "numeric": "705",
+      "locale": "sl-SI",
+      "language": "sl-SI",
+      "languages": [
+        "sl-SI",
+        "hr-SI",
+        "en-SI",
+        "de-SI",
+        "vec-SI"
+      ],
+      "timeZone": "Europe/Ljubljana",
+      "timeZones": [
+        "Europe/Ljubljana"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "SI",
+      "geo": {
+        "latitude": 46.11666666,
+        "longitude": 14.81666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SJ": {
+      "name": "Svalbard & Jan Mayen",
+      "iso2": "SJ",
+      "iso3": "SJM",
+      "numeric": "744",
+      "locale": "nb-SJ",
+      "language": "nb-SJ",
+      "languages": [
+        "nb-SJ",
+        "ru-SJ"
+      ],
+      "timeZone": "Arctic/Longyearbyen",
+      "timeZones": [
+        "Arctic/Longyearbyen"
+      ],
+      "currency": "NOK",
+      "currencies": [
+        "NOK"
+      ],
+      "countryCode": "SJ",
+      "geo": {
+        "latitude": 78,
+        "longitude": 20,
+        "accuracyMeters": 500000,
+        "precision": "country-centroid"
+      }
+    },
+    "SK": {
+      "name": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "numeric": "703",
+      "locale": "sk-SK",
+      "language": "sk-SK",
+      "languages": [
+        "sk-SK",
+        "cs-SK",
+        "en-SK",
+        "de-SK",
+        "hu-SK",
+        "uk-SK"
+      ],
+      "timeZone": "Europe/Bratislava",
+      "timeZones": [
+        "Europe/Bratislava"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "SK",
+      "geo": {
+        "latitude": 48.66666666,
+        "longitude": 19.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SL": {
+      "name": "Sierra Leone",
+      "iso2": "SL",
+      "iso3": "SLE",
+      "numeric": "694",
+      "locale": "en-SL",
+      "language": "en-SL",
+      "languages": [
+        "en-SL",
+        "kri-SL",
+        "men-SL",
+        "tem-SL"
+      ],
+      "timeZone": "Africa/Freetown",
+      "timeZones": [
+        "Africa/Freetown"
+      ],
+      "currency": "SLE",
+      "currencies": [
+        "SLE"
+      ],
+      "countryCode": "SL",
+      "geo": {
+        "latitude": 8.5,
+        "longitude": -11.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SM": {
+      "name": "San Marino",
+      "iso2": "SM",
+      "iso3": "SMR",
+      "numeric": "674",
+      "locale": "it-SM",
+      "language": "it-SM",
+      "languages": [
+        "it-SM"
+      ],
+      "timeZone": "Europe/San_Marino",
+      "timeZones": [
+        "Europe/San_Marino"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "SM",
+      "geo": {
+        "latitude": 43.76666666,
+        "longitude": 12.41666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SN": {
+      "name": "Senegal",
+      "iso2": "SN",
+      "iso3": "SEN",
+      "numeric": "686",
+      "locale": "wo-SN",
+      "language": "wo-SN",
+      "languages": [
+        "wo-SN",
+        "fr-SN",
+        "ff-SN",
+        "srr-SN",
+        "dyo-SN",
+        "sav-SN",
+        "mfv-SN",
+        "bjt-SN",
+        "snf-SN",
+        "knf-SN",
+        "bsc-SN",
+        "mey-SN",
+        "tnr-SN"
+      ],
+      "timeZone": "Africa/Dakar",
+      "timeZones": [
+        "Africa/Dakar"
+      ],
+      "currency": "XOF",
+      "currencies": [
+        "XOF"
+      ],
+      "countryCode": "SN",
+      "geo": {
+        "latitude": 14,
+        "longitude": -14,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SO": {
+      "name": "Somalia",
+      "iso2": "SO",
+      "iso3": "SOM",
+      "numeric": "706",
+      "locale": "so-SO",
+      "language": "so-SO",
+      "languages": [
+        "so-SO",
+        "ar-SO",
+        "sw-SO"
+      ],
+      "timeZone": "Africa/Mogadishu",
+      "timeZones": [
+        "Africa/Mogadishu"
+      ],
+      "currency": "SOS",
+      "currencies": [
+        "SOS"
+      ],
+      "countryCode": "SO",
+      "geo": {
+        "latitude": 10,
+        "longitude": 49,
+        "accuracyMeters": 247788,
+        "precision": "country-centroid"
+      }
+    },
+    "SR": {
+      "name": "Suriname",
+      "iso2": "SR",
+      "iso3": "SUR",
+      "numeric": "740",
+      "locale": "nl-SR",
+      "language": "nl-SR",
+      "languages": [
+        "nl-SR",
+        "srn-SR",
+        "zh-Hant-SR"
+      ],
+      "timeZone": "America/Paramaribo",
+      "timeZones": [
+        "America/Paramaribo"
+      ],
+      "currency": "SRD",
+      "currencies": [
+        "SRD"
+      ],
+      "countryCode": "SR",
+      "geo": {
+        "latitude": 4,
+        "longitude": -56,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SS": {
+      "name": "South Sudan",
+      "iso2": "SS",
+      "iso3": "SSD",
+      "numeric": "728",
+      "locale": "en-SS",
+      "language": "en-SS",
+      "languages": [
+        "en-SS",
+        "ar-SS",
+        "nus-SS"
+      ],
+      "timeZone": "Africa/Juba",
+      "timeZones": [
+        "Africa/Juba"
+      ],
+      "currency": "SSP",
+      "currencies": [
+        "SSP"
+      ],
+      "countryCode": "SS",
+      "geo": {
+        "latitude": 7,
+        "longitude": 30,
+        "accuracyMeters": 244283,
+        "precision": "country-centroid"
+      }
+    },
+    "ST": {
+      "name": "São Tomé & Príncipe",
+      "iso2": "ST",
+      "iso3": "STP",
+      "numeric": "678",
+      "locale": "pt-ST",
+      "language": "pt-ST",
+      "languages": [
+        "pt-ST",
+        "fr-ST"
+      ],
+      "timeZone": "Africa/Sao_Tome",
+      "timeZones": [
+        "Africa/Sao_Tome"
+      ],
+      "currency": "STN",
+      "currencies": [
+        "STN"
+      ],
+      "countryCode": "ST",
+      "geo": {
+        "latitude": 1,
+        "longitude": 7,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SV": {
+      "name": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "numeric": "222",
+      "locale": "es-SV",
+      "language": "es-SV",
+      "languages": [
+        "es-SV"
+      ],
+      "timeZone": "America/El_Salvador",
+      "timeZones": [
+        "America/El_Salvador"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "SV",
+      "geo": {
+        "latitude": 13.83333333,
+        "longitude": -88.91666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SX": {
+      "name": "Sint Maarten",
+      "iso2": "SX",
+      "iso3": "SXM",
+      "numeric": "534",
+      "locale": "en-SX",
+      "language": "en-SX",
+      "languages": [
+        "en-SX",
+        "es-SX",
+        "vic-SX",
+        "nl-SX"
+      ],
+      "timeZone": "America/Lower_Princes",
+      "timeZones": [
+        "America/Lower_Princes"
+      ],
+      "currency": "XCG",
+      "currencies": [
+        "XCG"
+      ],
+      "countryCode": "SX",
+      "geo": null
+    },
+    "SY": {
+      "name": "Syria",
+      "iso2": "SY",
+      "iso3": "SYR",
+      "numeric": "760",
+      "locale": "ar-SY",
+      "language": "ar-SY",
+      "languages": [
+        "ar-SY",
+        "apc-SY",
+        "ku-SY",
+        "fr-SY",
+        "hy-SY"
+      ],
+      "timeZone": "Asia/Damascus",
+      "timeZones": [
+        "Asia/Damascus"
+      ],
+      "currency": "SYP",
+      "currencies": [
+        "SYP"
+      ],
+      "countryCode": "SY",
+      "geo": {
+        "latitude": 35,
+        "longitude": 38,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "SZ": {
+      "name": "Eswatini",
+      "iso2": "SZ",
+      "iso3": "SWZ",
+      "numeric": "748",
+      "locale": "en-SZ",
+      "language": "en-SZ",
+      "languages": [
+        "en-SZ",
+        "ss-SZ",
+        "zu-SZ",
+        "ts-SZ"
+      ],
+      "timeZone": "Africa/Mbabane",
+      "timeZones": [
+        "Africa/Mbabane"
+      ],
+      "currency": "SZL",
+      "currencies": [
+        "SZL"
+      ],
+      "countryCode": "SZ",
+      "geo": {
+        "latitude": -26.5,
+        "longitude": 31.5,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TC": {
+      "name": "Turks & Caicos Islands",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "numeric": "796",
+      "locale": "en-TC",
+      "language": "en-TC",
+      "languages": [
+        "en-TC"
+      ],
+      "timeZone": "America/Grand_Turk",
+      "timeZones": [
+        "America/Grand_Turk"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "TC",
+      "geo": null
+    },
+    "TD": {
+      "name": "Chad",
+      "iso2": "TD",
+      "iso3": "TCD",
+      "numeric": "148",
+      "locale": "ar-TD",
+      "language": "ar-TD",
+      "languages": [
+        "ar-TD",
+        "fr-TD"
+      ],
+      "timeZone": "Africa/Ndjamena",
+      "timeZones": [
+        "Africa/Ndjamena"
+      ],
+      "currency": "XAF",
+      "currencies": [
+        "XAF"
+      ],
+      "countryCode": "TD",
+      "geo": {
+        "latitude": 15,
+        "longitude": 19,
+        "accuracyMeters": 351617,
+        "precision": "country-centroid"
+      }
+    },
+    "TF": {
+      "name": "French Southern Territories",
+      "iso2": "TF",
+      "iso3": "ATF",
+      "numeric": "260",
+      "locale": "fr-TF",
+      "language": "fr-TF",
+      "languages": [
+        "fr-TF"
+      ],
+      "timeZone": "Indian/Kerguelen",
+      "timeZones": [
+        "Indian/Kerguelen"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "TF",
+      "geo": {
+        "latitude": -49.25,
+        "longitude": 69.167,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TG": {
+      "name": "Togo",
+      "iso2": "TG",
+      "iso3": "TGO",
+      "numeric": "768",
+      "locale": "fr-TG",
+      "language": "fr-TG",
+      "languages": [
+        "fr-TG",
+        "ee-TG",
+        "ife-TG"
+      ],
+      "timeZone": "Africa/Lome",
+      "timeZones": [
+        "Africa/Lome"
+      ],
+      "currency": "XOF",
+      "currencies": [
+        "XOF"
+      ],
+      "countryCode": "TG",
+      "geo": {
+        "latitude": 8,
+        "longitude": 1.16666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TH": {
+      "name": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "numeric": "764",
+      "locale": "th-TH",
+      "language": "th-TH",
+      "languages": [
+        "th-TH",
+        "en-TH",
+        "tts-TH",
+        "nod-TH",
+        "sou-TH",
+        "mfa-TH",
+        "zh-Hant-TH",
+        "kxm-TH"
+      ],
+      "timeZone": "Asia/Bangkok",
+      "timeZones": [
+        "Asia/Bangkok"
+      ],
+      "currency": "THB",
+      "currencies": [
+        "THB"
+      ],
+      "countryCode": "TH",
+      "geo": {
+        "latitude": 15,
+        "longitude": 100,
+        "accuracyMeters": 222278,
+        "precision": "country-centroid"
+      }
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "iso2": "TJ",
+      "iso3": "TJK",
+      "numeric": "762",
+      "locale": "tg-TJ",
+      "language": "tg-TJ",
+      "languages": [
+        "tg-TJ",
+        "ru-TJ"
+      ],
+      "timeZone": "Asia/Dushanbe",
+      "timeZones": [
+        "Asia/Dushanbe"
+      ],
+      "currency": "TJS",
+      "currencies": [
+        "TJS"
+      ],
+      "countryCode": "TJ",
+      "geo": {
+        "latitude": 39,
+        "longitude": 71,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TK": {
+      "name": "Tokelau",
+      "iso2": "TK",
+      "iso3": "TKL",
+      "numeric": "772",
+      "locale": "tkl-TK",
+      "language": "tkl-TK",
+      "languages": [
+        "tkl-TK",
+        "en-TK",
+        "sm-TK"
+      ],
+      "timeZone": "Pacific/Fakaofo",
+      "timeZones": [
+        "Pacific/Fakaofo"
+      ],
+      "currency": "NZD",
+      "currencies": [
+        "NZD"
+      ],
+      "countryCode": "TK",
+      "geo": {
+        "latitude": -9,
+        "longitude": -172,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "iso2": "TL",
+      "iso3": "TLS",
+      "numeric": "626",
+      "locale": "pt-TL",
+      "language": "pt-TL",
+      "languages": [
+        "pt-TL",
+        "tet-TL"
+      ],
+      "timeZone": "Asia/Dili",
+      "timeZones": [
+        "Asia/Dili"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "TL",
+      "geo": {
+        "latitude": -8.83333333,
+        "longitude": 125.91666666,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "iso2": "TM",
+      "iso3": "TKM",
+      "numeric": "795",
+      "locale": "tk-TM",
+      "language": "tk-TM",
+      "languages": [
+        "tk-TM",
+        "ru-TM",
+        "uz-TM"
+      ],
+      "timeZone": "Asia/Ashgabat",
+      "timeZones": [
+        "Asia/Ashgabat"
+      ],
+      "currency": "TMT",
+      "currencies": [
+        "TMT"
+      ],
+      "countryCode": "TM",
+      "geo": {
+        "latitude": 40,
+        "longitude": 60,
+        "accuracyMeters": 216791,
+        "precision": "country-centroid"
+      }
+    },
+    "TN": {
+      "name": "Tunisia",
+      "iso2": "TN",
+      "iso3": "TUN",
+      "numeric": "788",
+      "locale": "ar-TN",
+      "language": "ar-TN",
+      "languages": [
+        "ar-TN",
+        "aeb-TN",
+        "fr-TN"
+      ],
+      "timeZone": "Africa/Tunis",
+      "timeZones": [
+        "Africa/Tunis"
+      ],
+      "currency": "TND",
+      "currencies": [
+        "TND"
+      ],
+      "countryCode": "TN",
+      "geo": {
+        "latitude": 34,
+        "longitude": 9,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TO": {
+      "name": "Tonga",
+      "iso2": "TO",
+      "iso3": "TON",
+      "numeric": "776",
+      "locale": "to-TO",
+      "language": "to-TO",
+      "languages": [
+        "to-TO",
+        "en-TO"
+      ],
+      "timeZone": "Pacific/Tongatapu",
+      "timeZones": [
+        "Pacific/Tongatapu"
+      ],
+      "currency": "TOP",
+      "currencies": [
+        "TOP"
+      ],
+      "countryCode": "TO",
+      "geo": {
+        "latitude": -20,
+        "longitude": -175,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TR": {
+      "name": "Türkiye",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "numeric": "792",
+      "locale": "tr-TR",
+      "language": "tr-TR",
+      "languages": [
+        "tr-TR",
+        "en-TR",
+        "ku-TR",
+        "apc-TR",
+        "zza-TR"
+      ],
+      "timeZone": "Europe/Istanbul",
+      "timeZones": [
+        "Europe/Istanbul"
+      ],
+      "currency": "TRY",
+      "currencies": [
+        "TRY"
+      ],
+      "countryCode": "TR",
+      "geo": {
+        "latitude": 39,
+        "longitude": 35,
+        "accuracyMeters": 274678,
+        "precision": "country-centroid"
+      }
+    },
+    "TT": {
+      "name": "Trinidad & Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "numeric": "780",
+      "locale": "en-TT",
+      "language": "en-TT",
+      "languages": [
+        "en-TT"
+      ],
+      "timeZone": "America/Port_of_Spain",
+      "timeZones": [
+        "America/Port_of_Spain"
+      ],
+      "currency": "TTD",
+      "currencies": [
+        "TTD"
+      ],
+      "countryCode": "TT",
+      "geo": {
+        "latitude": 11,
+        "longitude": -61,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TV": {
+      "name": "Tuvalu",
+      "iso2": "TV",
+      "iso3": "TUV",
+      "numeric": "798",
+      "locale": "tvl-TV",
+      "language": "tvl-TV",
+      "languages": [
+        "tvl-TV",
+        "en-TV"
+      ],
+      "timeZone": "Pacific/Funafuti",
+      "timeZones": [
+        "Pacific/Funafuti"
+      ],
+      "currency": "AUD",
+      "currencies": [
+        "AUD"
+      ],
+      "countryCode": "TV",
+      "geo": {
+        "latitude": -8,
+        "longitude": 178,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TW": {
+      "name": "Taiwan",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "numeric": "158",
+      "locale": "zh-Hant-TW",
+      "language": "zh-Hant-TW",
+      "languages": [
+        "zh-Hant-TW",
+        "nan-Hant-TW",
+        "hak-Hant-TW"
+      ],
+      "timeZone": "Asia/Taipei",
+      "timeZones": [
+        "Asia/Taipei"
+      ],
+      "currency": "TWD",
+      "currencies": [
+        "TWD"
+      ],
+      "countryCode": "TW",
+      "geo": {
+        "latitude": 23.5,
+        "longitude": 121,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "TZ": {
+      "name": "Tanzania",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "numeric": "834",
+      "locale": "sw-TZ",
+      "language": "sw-TZ",
+      "languages": [
+        "sw-TZ",
+        "en-TZ",
+        "suk-TZ",
+        "nym-TZ",
+        "kde-TZ",
+        "bez-TZ",
+        "ksb-TZ",
+        "mas-TZ",
+        "mgy-TZ",
+        "asa-TZ"
+      ],
+      "timeZone": "Africa/Dar_es_Salaam",
+      "timeZones": [
+        "Africa/Dar_es_Salaam"
+      ],
+      "currency": "TZS",
+      "currencies": [
+        "TZS"
+      ],
+      "countryCode": "TZ",
+      "geo": {
+        "latitude": -6,
+        "longitude": 35,
+        "accuracyMeters": 301664,
+        "precision": "country-centroid"
+      }
+    },
+    "UA": {
+      "name": "Ukraine",
+      "iso2": "UA",
+      "iso3": "UKR",
+      "numeric": "804",
+      "locale": "uk-UA",
+      "language": "uk-UA",
+      "languages": [
+        "uk-UA",
+        "ru-UA",
+        "pl-UA",
+        "yi-UA",
+        "rue-UA"
+      ],
+      "timeZone": "Europe/Kyiv",
+      "timeZones": [
+        "Europe/Kyiv",
+        "Europe/Simferopol"
+      ],
+      "currency": "UAH",
+      "currencies": [
+        "UAH"
+      ],
+      "countryCode": "UA",
+      "geo": {
+        "latitude": 49,
+        "longitude": 32,
+        "accuracyMeters": 241100,
+        "precision": "country-centroid"
+      }
+    },
+    "UG": {
+      "name": "Uganda",
+      "iso2": "UG",
+      "iso3": "UGA",
+      "numeric": "800",
+      "locale": "sw-UG",
+      "language": "sw-UG",
+      "languages": [
+        "sw-UG",
+        "lg-UG",
+        "nyn-UG",
+        "cgg-UG",
+        "xog-UG",
+        "en-UG",
+        "teo-UG",
+        "laj-UG",
+        "ach-UG",
+        "myx-UG",
+        "rw-UG",
+        "ttj-UG"
+      ],
+      "timeZone": "Africa/Kampala",
+      "timeZones": [
+        "Africa/Kampala"
+      ],
+      "currency": "UGX",
+      "currencies": [
+        "UGX"
+      ],
+      "countryCode": "UG",
+      "geo": {
+        "latitude": 1,
+        "longitude": 32,
+        "accuracyMeters": 152507,
+        "precision": "country-centroid"
+      }
+    },
+    "UM": {
+      "name": "U.S. Outlying Islands",
+      "iso2": "UM",
+      "iso3": "UMI",
+      "numeric": "581",
+      "locale": "en-UM",
+      "language": "en-UM",
+      "languages": [
+        "en-UM"
+      ],
+      "timeZone": "Pacific/Wake",
+      "timeZones": [
+        "Pacific/Wake",
+        "Pacific/Midway"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "UM",
+      "geo": null
+    },
+    "US": {
+      "name": "United States",
+      "iso2": "US",
+      "iso3": "USA",
+      "numeric": "840",
+      "locale": "en-US",
+      "language": "en-US",
+      "languages": [
+        "en-US",
+        "es-US",
+        "haw-US"
+      ],
+      "timeZone": "America/New_York",
+      "timeZones": [
+        "America/New_York",
+        "America/Adak",
+        "America/Indiana/Marengo",
+        "America/Anchorage",
+        "America/Boise",
+        "America/Chicago",
+        "America/Denver",
+        "America/Detroit",
+        "Pacific/Honolulu",
+        "America/Indiana/Indianapolis",
+        "America/Indiana/Vevay",
+        "America/Juneau",
+        "America/Indiana/Knox",
+        "America/Los_Angeles",
+        "America/Kentucky/Louisville",
+        "America/Menominee",
+        "America/Metlakatla",
+        "America/Kentucky/Monticello",
+        "America/North_Dakota/Center",
+        "America/North_Dakota/New_Salem",
+        "America/Indiana/Vincennes",
+        "America/Nome",
+        "America/Phoenix",
+        "America/Sitka",
+        "America/Indiana/Tell_City",
+        "America/Indiana/Winamac",
+        "America/Indiana/Petersburg",
+        "America/North_Dakota/Beulah",
+        "America/Yakutat"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "US",
+      "geo": {
+        "latitude": 38,
+        "longitude": -97,
+        "accuracyMeters": 962898,
+        "precision": "country-centroid"
+      }
+    },
+    "UY": {
+      "name": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "numeric": "858",
+      "locale": "es-UY",
+      "language": "es-UY",
+      "languages": [
+        "es-UY"
+      ],
+      "timeZone": "America/Montevideo",
+      "timeZones": [
+        "America/Montevideo"
+      ],
+      "currency": "UYU",
+      "currencies": [
+        "UYU"
+      ],
+      "countryCode": "UY",
+      "geo": {
+        "latitude": -33,
+        "longitude": -56,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "iso2": "UZ",
+      "iso3": "UZB",
+      "numeric": "860",
+      "locale": "uz-UZ",
+      "language": "uz-UZ",
+      "languages": [
+        "uz-UZ",
+        "uz-Cyrl-UZ",
+        "ru-UZ",
+        "kaa-UZ"
+      ],
+      "timeZone": "Asia/Samarkand",
+      "timeZones": [
+        "Asia/Samarkand",
+        "Asia/Tashkent"
+      ],
+      "currency": "UZS",
+      "currencies": [
+        "UZS"
+      ],
+      "countryCode": "UZ",
+      "geo": {
+        "latitude": 41,
+        "longitude": 64,
+        "accuracyMeters": 207556,
+        "precision": "country-centroid"
+      }
+    },
+    "VA": {
+      "name": "Vatican City",
+      "iso2": "VA",
+      "iso3": "VAT",
+      "numeric": "336",
+      "locale": "it-VA",
+      "language": "it-VA",
+      "languages": [
+        "it-VA",
+        "la-VA"
+      ],
+      "timeZone": "Europe/Vatican",
+      "timeZones": [
+        "Europe/Vatican"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "VA",
+      "geo": null
+    },
+    "VC": {
+      "name": "St. Vincent & Grenadines",
+      "iso2": "VC",
+      "iso3": "VCT",
+      "numeric": "670",
+      "locale": "en-VC",
+      "language": "en-VC",
+      "languages": [
+        "en-VC"
+      ],
+      "timeZone": "America/St_Vincent",
+      "timeZones": [
+        "America/St_Vincent"
+      ],
+      "currency": "XCD",
+      "currencies": [
+        "XCD"
+      ],
+      "countryCode": "VC",
+      "geo": {
+        "latitude": 13.25,
+        "longitude": -61.2,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "VE": {
+      "name": "Venezuela",
+      "iso2": "VE",
+      "iso3": "VEN",
+      "numeric": "862",
+      "locale": "es-VE",
+      "language": "es-VE",
+      "languages": [
+        "es-VE"
+      ],
+      "timeZone": "America/Caracas",
+      "timeZones": [
+        "America/Caracas"
+      ],
+      "currency": "VES",
+      "currencies": [
+        "VES"
+      ],
+      "countryCode": "VE",
+      "geo": {
+        "latitude": 8,
+        "longitude": -66,
+        "accuracyMeters": 297057,
+        "precision": "country-centroid"
+      }
+    },
+    "VG": {
+      "name": "British Virgin Islands",
+      "iso2": "VG",
+      "iso3": "VGB",
+      "numeric": "092",
+      "locale": "en-VG",
+      "language": "en-VG",
+      "languages": [
+        "en-VG"
+      ],
+      "timeZone": "America/Tortola",
+      "timeZones": [
+        "America/Tortola"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "VG",
+      "geo": null
+    },
+    "VI": {
+      "name": "U.S. Virgin Islands",
+      "iso2": "VI",
+      "iso3": "VIR",
+      "numeric": "850",
+      "locale": "en-VI",
+      "language": "en-VI",
+      "languages": [
+        "en-VI"
+      ],
+      "timeZone": "America/St_Thomas",
+      "timeZones": [
+        "America/St_Thomas"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD"
+      ],
+      "countryCode": "VI",
+      "geo": null
+    },
+    "VN": {
+      "name": "Vietnam",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "numeric": "704",
+      "locale": "vi-VN",
+      "language": "vi-VN",
+      "languages": [
+        "vi-VN",
+        "zh-Hant-VN"
+      ],
+      "timeZone": "Asia/Ho_Chi_Minh",
+      "timeZones": [
+        "Asia/Ho_Chi_Minh"
+      ],
+      "currency": "VND",
+      "currencies": [
+        "VND"
+      ],
+      "countryCode": "VN",
+      "geo": {
+        "latitude": 16.16666666,
+        "longitude": 107.83333333,
+        "accuracyMeters": 178583,
+        "precision": "country-centroid"
+      }
+    },
+    "VU": {
+      "name": "Vanuatu",
+      "iso2": "VU",
+      "iso3": "VUT",
+      "numeric": "548",
+      "locale": "bi-VU",
+      "language": "bi-VU",
+      "languages": [
+        "bi-VU",
+        "en-VU",
+        "fr-VU"
+      ],
+      "timeZone": "Pacific/Efate",
+      "timeZones": [
+        "Pacific/Efate"
+      ],
+      "currency": "VUV",
+      "currencies": [
+        "VUV"
+      ],
+      "countryCode": "VU",
+      "geo": {
+        "latitude": -16,
+        "longitude": 167,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "WF": {
+      "name": "Wallis & Futuna",
+      "iso2": "WF",
+      "iso3": "WLF",
+      "numeric": "876",
+      "locale": "fr-WF",
+      "language": "fr-WF",
+      "languages": [
+        "fr-WF",
+        "wls-WF",
+        "fud-WF"
+      ],
+      "timeZone": "Pacific/Wallis",
+      "timeZones": [
+        "Pacific/Wallis"
+      ],
+      "currency": "XPF",
+      "currencies": [
+        "XPF"
+      ],
+      "countryCode": "WF",
+      "geo": {
+        "latitude": -13.3,
+        "longitude": -176.2,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "WS": {
+      "name": "Samoa",
+      "iso2": "WS",
+      "iso3": "WSM",
+      "numeric": "882",
+      "locale": "sm-WS",
+      "language": "sm-WS",
+      "languages": [
+        "sm-WS",
+        "en-WS"
+      ],
+      "timeZone": "Pacific/Apia",
+      "timeZones": [
+        "Pacific/Apia"
+      ],
+      "currency": "WST",
+      "currencies": [
+        "WST"
+      ],
+      "countryCode": "WS",
+      "geo": {
+        "latitude": -13.58333333,
+        "longitude": -172.33333333,
+        "accuracyMeters": 150000,
+        "precision": "country-centroid"
+      }
+    },
+    "YE": {
+      "name": "Yemen",
+      "iso2": "YE",
+      "iso3": "YEM",
+      "numeric": "887",
+      "locale": "ar-YE",
+      "language": "ar-YE",
+      "languages": [
+        "ar-YE",
+        "en-YE"
+      ],
+      "timeZone": "Asia/Aden",
+      "timeZones": [
+        "Asia/Aden"
+      ],
+      "currency": "YER",
+      "currencies": [
+        "YER"
+      ],
+      "countryCode": "YE",
+      "geo": {
+        "latitude": 15,
+        "longitude": 48,
+        "accuracyMeters": 225471,
+        "precision": "country-centroid"
+      }
+    },
+    "YT": {
+      "name": "Mayotte",
+      "iso2": "YT",
+      "iso3": "MYT",
+      "numeric": "175",
+      "locale": "fr-YT",
+      "language": "fr-YT",
+      "languages": [
+        "fr-YT",
+        "swb-YT",
+        "buc-YT",
+        "sw-YT"
+      ],
+      "timeZone": "Indian/Mayotte",
+      "timeZones": [
+        "Indian/Mayotte"
+      ],
+      "currency": "EUR",
+      "currencies": [
+        "EUR"
+      ],
+      "countryCode": "YT",
+      "geo": {
+        "latitude": -12.83333333,
+        "longitude": 45.16666666,
+        "accuracyMeters": 500000,
+        "precision": "country-centroid"
+      }
+    },
+    "ZA": {
+      "name": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "numeric": "710",
+      "locale": "en-ZA",
+      "language": "en-ZA",
+      "languages": [
+        "en-ZA",
+        "zu-ZA",
+        "xh-ZA",
+        "af-ZA",
+        "nso-ZA",
+        "tn-ZA",
+        "st-ZA",
+        "ts-ZA",
+        "ss-ZA",
+        "ve-ZA",
+        "hi-ZA",
+        "nr-ZA"
+      ],
+      "timeZone": "Africa/Johannesburg",
+      "timeZones": [
+        "Africa/Johannesburg"
+      ],
+      "currency": "ZAR",
+      "currencies": [
+        "ZAR"
+      ],
+      "countryCode": "ZA",
+      "geo": {
+        "latitude": -29,
+        "longitude": 24,
+        "accuracyMeters": 342887,
+        "precision": "country-centroid"
+      }
+    },
+    "ZM": {
+      "name": "Zambia",
+      "iso2": "ZM",
+      "iso3": "ZMB",
+      "numeric": "894",
+      "locale": "en-ZM",
+      "language": "en-ZM",
+      "languages": [
+        "en-ZM",
+        "bem-ZM",
+        "ny-ZM",
+        "toi-ZM",
+        "loz-ZM",
+        "nse-ZM",
+        "leb-ZM",
+        "tum-ZM",
+        "kqn-ZM",
+        "lun-ZM",
+        "lue-ZM"
+      ],
+      "timeZone": "Africa/Lusaka",
+      "timeZones": [
+        "Africa/Lusaka"
+      ],
+      "currency": "ZMW",
+      "currencies": [
+        "ZMW"
+      ],
+      "countryCode": "ZM",
+      "geo": {
+        "latitude": -15,
+        "longitude": 30,
+        "accuracyMeters": 269198,
+        "precision": "country-centroid"
+      }
+    },
+    "ZW": {
+      "name": "Zimbabwe",
+      "iso2": "ZW",
+      "iso3": "ZWE",
+      "numeric": "716",
+      "locale": "sn-ZW",
+      "language": "sn-ZW",
+      "languages": [
+        "sn-ZW",
+        "en-ZW",
+        "nd-ZW",
+        "mxc-ZW",
+        "ndc-ZW",
+        "kck-ZW",
+        "ny-ZW"
+      ],
+      "timeZone": "Africa/Harare",
+      "timeZones": [
+        "Africa/Harare"
+      ],
+      "currency": "USD",
+      "currencies": [
+        "USD",
+        "ZWG"
+      ],
+      "countryCode": "ZW",
+      "geo": {
+        "latitude": -20,
+        "longitude": 30,
+        "accuracyMeters": 193972,
+        "precision": "country-centroid"
+      }
+    }
+  }
+}

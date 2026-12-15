@@ -1,0 +1,943 @@
+{
+  "schema": 1,
+  "format": "MUNITOS.BIOS.Profiles",
+  "version": "2.9.1",
+  "profiles": {
+    "munitos": {
+      "name": "MUNITOS WebOS",
+      "badge": "MUNITOS",
+      "description": "MUNITOS WebOS profile · Linux x86_64 · 8 CPU cores · 8 GB memory",
+      "icon": "munitos",
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "platform": "Linux x86_64",
+        "cores": 8,
+        "memory": 8,
+        "touch": 0,
+        "screen": {
+          "w": 1920,
+          "h": 1080,
+          "aw": 1920,
+          "ah": 1040,
+          "cd": 24,
+          "pd": 24
+        },
+        "window": {
+          "ow": 1920,
+          "oh": 1080,
+          "iw": 1920,
+          "ih": 1040,
+          "sx": 0,
+          "sy": 0,
+          "dpr": 1
+        },
+        "orientation": {
+          "type": "landscape-primary",
+          "angle": 0
+        },
+        "webgl": {
+          "vendor": "Google Inc. (Intel)",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620 Direct3D11 vs_5_0 ps_5_0)"
+        },
+        "conn": {
+          "type": "4g",
+          "rtt": 50,
+          "down": 10,
+          "save": false
+        },
+        "battery": {
+          "level": 0.26,
+          "charging": true,
+          "chargingTime": 1800,
+          "dischargingTime": "Infinity"
+        },
+        "fonts": [
+          "Arial",
+          "Helvetica",
+          "Times New Roman",
+          "Courier New",
+          "Ubuntu",
+          "Noto Sans",
+          "DejaVu Sans",
+          "Liberation Sans"
+        ],
+        "theme": "dark",
+        "hdr": false,
+        "gamut": "srgb",
+        "pwa": false,
+        "perms": {
+          "geolocation": "denied",
+          "notifications": "denied",
+          "camera": "denied",
+          "microphone": "denied",
+          "persistent-storage": "denied",
+          "background-fetch": "denied"
+        },
+        "media": {
+          "ai": 0,
+          "ao": 0,
+          "vi": 0
+        },
+        "webgpu": false,
+        "referrer": "",
+        "plugins": [],
+        "mimeTypes": [],
+        "speech": {
+          "voices": []
+        },
+        "bluetooth": false,
+        "usb": false,
+        "storage": {
+          "quota": 1073741824,
+          "usage": 104857600,
+          "persisted": false
+        }
+      }
+    },
+    "windows11": {
+      "name": "Windows 11",
+      "badge": "WIN11",
+      "description": "Windows 11 profile · 16 CPU cores · 16 GB memory",
+      "icon": "windows",
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Edg/128.0.0.0",
+        "platform": "Win32",
+        "cores": 16,
+        "memory": 16,
+        "touch": 0,
+        "screen": {
+          "w": 2560,
+          "h": 1440,
+          "aw": 2560,
+          "ah": 1400,
+          "cd": 24,
+          "pd": 24
+        },
+        "window": {
+          "ow": 2560,
+          "oh": 1440,
+          "iw": 2560,
+          "ih": 1400,
+          "sx": 0,
+          "sy": 0,
+          "dpr": 1
+        },
+        "orientation": {
+          "type": "landscape-primary",
+          "angle": 0
+        },
+        "webgl": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Direct3D11 vs_5_0 ps_5_0)"
+        },
+        "conn": {
+          "type": "4g",
+          "rtt": 30,
+          "down": 20,
+          "save": false
+        },
+        "battery": {
+          "level": 0.85,
+          "charging": true,
+          "chargingTime": 1200,
+          "dischargingTime": "Infinity"
+        },
+        "fonts": [
+          "Segoe UI",
+          "Arial",
+          "Calibri",
+          "Cambria",
+          "Times New Roman",
+          "Verdana",
+          "Tahoma",
+          "Georgia",
+          "Consolas",
+          "Courier New"
+        ],
+        "theme": "light",
+        "hdr": true,
+        "gamut": "p3",
+        "pwa": false,
+        "perms": {
+          "geolocation": "denied",
+          "notifications": "denied",
+          "camera": "denied",
+          "microphone": "denied",
+          "persistent-storage": "denied",
+          "background-fetch": "denied"
+        },
+        "media": {
+          "ai": 2,
+          "ao": 2,
+          "vi": 1
+        },
+        "webgpu": true,
+        "referrer": "",
+        "plugins": [],
+        "mimeTypes": [],
+        "speech": {
+          "voices": [
+            "Microsoft David",
+            "Microsoft Zira"
+          ]
+        },
+        "bluetooth": true,
+        "usb": true,
+        "storage": {
+          "quota": 107374182400,
+          "usage": 2147483648,
+          "persisted": true
+        }
+      }
+    },
+    "windows10": {
+      "name": "Windows 10",
+      "badge": "WIN10",
+      "description": "Windows 10 profile · 8 CPU cores · 8 GB memory",
+      "icon": "windows",
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "platform": "Win32",
+        "cores": 8,
+        "memory": 8,
+        "touch": 0,
+        "screen": {
+          "w": 1920,
+          "h": 1080,
+          "aw": 1920,
+          "ah": 1040,
+          "cd": 24,
+          "pd": 24
+        },
+        "window": {
+          "ow": 1920,
+          "oh": 1080,
+          "iw": 1920,
+          "ih": 1040,
+          "sx": 0,
+          "sy": 0,
+          "dpr": 1
+        },
+        "orientation": {
+          "type": "landscape-primary",
+          "angle": 0
+        },
+        "webgl": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Direct3D11 vs_5_0 ps_5_0)"
+        },
+        "conn": {
+          "type": "4g",
+          "rtt": 30,
+          "down": 20,
+          "save": false
+        },
+        "battery": {
+          "level": 0.85,
+          "charging": true,
+          "chargingTime": 1200,
+          "dischargingTime": "Infinity"
+        },
+        "fonts": [
+          "Segoe UI",
+          "Arial",
+          "Calibri",
+          "Cambria",
+          "Times New Roman",
+          "Verdana",
+          "Tahoma",
+          "Georgia",
+          "Consolas",
+          "Courier New"
+        ],
+        "theme": "light",
+        "hdr": true,
+        "gamut": "p3",
+        "pwa": false,
+        "perms": {
+          "geolocation": "denied",
+          "notifications": "denied",
+          "camera": "denied",
+          "microphone": "denied",
+          "persistent-storage": "denied",
+          "background-fetch": "denied"
+        },
+        "media": {
+          "ai": 2,
+          "ao": 2,
+          "vi": 1
+        },
+        "webgpu": true,
+        "referrer": "",
+        "plugins": [],
+        "mimeTypes": [],
+        "speech": {
+          "voices": [
+            "Microsoft David",
+            "Microsoft Zira"
+          ]
+        },
+        "bluetooth": true,
+        "usb": true,
+        "storage": {
+          "quota": 107374182400,
+          "usage": 2147483648,
+          "persisted": true
+        }
+      }
+    },
+    "windows81": {
+      "name": "Windows 8.1",
+      "badge": "WIN81",
+      "description": "Windows 8.1 profile · 4 CPU cores · 4 GB memory",
+      "icon": "windows",
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "platform": "Win32",
+        "cores": 4,
+        "memory": 4,
+        "touch": 0,
+        "screen": {
+          "w": 1600,
+          "h": 900,
+          "aw": 1600,
+          "ah": 860,
+          "cd": 24,
+          "pd": 24
+        },
+        "window": {
+          "ow": 1600,
+          "oh": 900,
+          "iw": 1600,
+          "ih": 860,
+          "sx": 0,
+          "sy": 0,
+          "dpr": 1
+        },
+        "orientation": {
+          "type": "landscape-primary",
+          "angle": 0
+        },
+        "webgl": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Direct3D11 vs_5_0 ps_5_0)"
+        },
+        "conn": {
+          "type": "4g",
+          "rtt": 30,
+          "down": 20,
+          "save": false
+        },
+        "battery": {
+          "level": 0.85,
+          "charging": true,
+          "chargingTime": 1200,
+          "dischargingTime": "Infinity"
+        },
+        "fonts": [
+          "Segoe UI",
+          "Arial",
+          "Calibri",
+          "Cambria",
+          "Times New Roman",
+          "Verdana",
+          "Tahoma",
+          "Georgia",
+          "Consolas",
+          "Courier New"
+        ],
+        "theme": "light",
+        "hdr": true,
+        "gamut": "p3",
+        "pwa": false,
+        "perms": {
+          "geolocation": "denied",
+          "notifications": "denied",
+          "camera": "denied",
+          "microphone": "denied",
+          "persistent-storage": "denied",
+          "background-fetch": "denied"
+        },
+        "media": {
+          "ai": 2,
+          "ao": 2,
+          "vi": 1
+        },
+        "webgpu": true,
+        "referrer": "",
+        "plugins": [],
+        "mimeTypes": [],
+        "speech": {
+          "voices": [
+            "Microsoft David",
+            "Microsoft Zira"
+          ]
+        },
+        "bluetooth": true,
+        "usb": true,
+        "storage": {
+          "quota": 107374182400,
+          "usage": 2147483648,
+          "persisted": true
+        }
+      }
+    },
+    "windows8": {
+      "name": "Windows 8",
+      "badge": "WIN8",
+      "description": "Windows 8 profile · 4 CPU cores · 4 GB memory",
+      "icon": "windows",
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "platform": "Win32",
+        "cores": 4,
+        "memory": 4,
+        "touch": 0,
+        "screen": {
+          "w": 1600,
+          "h": 900,
+          "aw": 1600,
+          "ah": 860,
+          "cd": 24,
+          "pd": 24
+        },
+        "window": {
+          "ow": 1600,
+          "oh": 900,
+          "iw": 1600,
+          "ih": 860,
+          "sx": 0,
+          "sy": 0,
+          "dpr": 1
+        },
+        "orientation": {
+          "type": "landscape-primary",
+          "angle": 0
+        },
+        "webgl": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Direct3D11 vs_5_0 ps_5_0)"
+        },
+        "conn": {
+          "type": "4g",
+          "rtt": 30,
+          "down": 20,
+          "save": false
+        },
+        "battery": {
+          "level": 0.85,
+          "charging": true,
+          "chargingTime": 1200,
+          "dischargingTime": "Infinity"
+        },
+        "fonts": [
+          "Segoe UI",
+          "Arial",
+          "Calibri",
+          "Cambria",
+          "Times New Roman",
+          "Verdana",
+          "Tahoma",
+          "Georgia",
+          "Consolas",
+          "Courier New"
+        ],
+        "theme": "light",
+        "hdr": true,
+        "gamut": "p3",
+        "pwa": false,
+        "perms": {
+          "geolocation": "denied",
+          "notifications": "denied",
+          "camera": "denied",
+          "microphone": "denied",
+          "persistent-storage": "denied",
+          "background-fetch": "denied"
+        },
+        "media": {
+          "ai": 2,
+          "ao": 2,
+          "vi": 1
+        },
+        "webgpu": true,
+        "referrer": "",
+        "plugins": [],
+        "mimeTypes": [],
+        "speech": {
+          "voices": [
+            "Microsoft David",
+            "Microsoft Zira"
+          ]
+        },
+        "bluetooth": true,
+        "usb": true,
+        "storage": {
+          "quota": 107374182400,
+          "usage": 2147483648,
+          "persisted": true
+        }
+      }
+    },
+    "windows7": {
+      "name": "Windows 7",
+      "badge": "WIN7",
+      "description": "Windows 7 profile · 4 CPU cores · 4 GB memory",
+      "icon": "windows",
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
+        "platform": "Win32",
+        "cores": 4,
+        "memory": 4,
+        "touch": 0,
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "aw": 1366,
+          "ah": 728,
+          "cd": 24,
+          "pd": 24
+        },
+        "window": {
+          "ow": 1366,
+          "oh": 768,
+          "iw": 1366,
+          "ih": 728,
+          "sx": 0,
+          "sy": 0,
+          "dpr": 1
+        },
+        "orientation": {
+          "type": "landscape-primary",
+          "angle": 0
+        },
+        "webgl": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Direct3D11 vs_5_0 ps_5_0)"
+        },
+        "conn": {
+          "type": "4g",
+          "rtt": 30,
+          "down": 20,
+          "save": false
+        },
+        "battery": {
+          "level": 0.85,
+          "charging": true,
+          "chargingTime": 1200,
+          "dischargingTime": "Infinity"
+        },
+        "fonts": [
+          "Segoe UI",
+          "Arial",
+          "Calibri",
+          "Cambria",
+          "Times New Roman",
+          "Verdana",
+          "Tahoma",
+          "Georgia",
+          "Consolas",
+          "Courier New"
+        ],
+        "theme": "light",
+        "hdr": true,
+        "gamut": "p3",
+        "pwa": false,
+        "perms": {
+          "geolocation": "denied",
+          "notifications": "denied",
+          "camera": "denied",
+          "microphone": "denied",
+          "persistent-storage": "denied",
+          "background-fetch": "denied"
+        },
+        "media": {
+          "ai": 2,
+          "ao": 2,
+          "vi": 1
+        },
+        "webgpu": true,
+        "referrer": "",
+        "plugins": [],
+        "mimeTypes": [],
+        "speech": {
+          "voices": [
+            "Microsoft David",
+            "Microsoft Zira"
+          ]
+        },
+        "bluetooth": true,
+        "usb": true,
+        "storage": {
+          "quota": 107374182400,
+          "usage": 2147483648,
+          "persisted": true
+        }
+      }
+    },
+    "linux": {
+      "name": "Linux",
+      "badge": "LINUX",
+      "description": "Linux desktop profile · 8 CPU cores · 8 GB memory",
+      "icon": "linux",
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "platform": "Linux x86_64",
+        "cores": 8,
+        "memory": 8,
+        "touch": 0,
+        "screen": {
+          "w": 1920,
+          "h": 1080,
+          "aw": 1920,
+          "ah": 1040,
+          "cd": 24,
+          "pd": 24
+        },
+        "window": {
+          "ow": 1920,
+          "oh": 1080,
+          "iw": 1920,
+          "ih": 1040,
+          "sx": 0,
+          "sy": 0,
+          "dpr": 1
+        },
+        "orientation": {
+          "type": "landscape-primary",
+          "angle": 0
+        },
+        "webgl": {
+          "vendor": "Google Inc. (Intel)",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620 Direct3D11 vs_5_0 ps_5_0)"
+        },
+        "conn": {
+          "type": "4g",
+          "rtt": 50,
+          "down": 10,
+          "save": false
+        },
+        "battery": {
+          "level": 0.26,
+          "charging": true,
+          "chargingTime": 1800,
+          "dischargingTime": "Infinity"
+        },
+        "fonts": [
+          "Arial",
+          "Helvetica",
+          "Times New Roman",
+          "Courier New",
+          "Ubuntu",
+          "Noto Sans",
+          "DejaVu Sans",
+          "Liberation Sans"
+        ],
+        "theme": "dark",
+        "hdr": false,
+        "gamut": "srgb",
+        "pwa": false,
+        "perms": {
+          "geolocation": "denied",
+          "notifications": "denied",
+          "camera": "denied",
+          "microphone": "denied",
+          "persistent-storage": "denied",
+          "background-fetch": "denied"
+        },
+        "media": {
+          "ai": 0,
+          "ao": 0,
+          "vi": 0
+        },
+        "webgpu": false,
+        "referrer": "",
+        "plugins": [],
+        "mimeTypes": [],
+        "speech": {
+          "voices": []
+        },
+        "bluetooth": false,
+        "usb": false,
+        "storage": {
+          "quota": 1073741824,
+          "usage": 104857600,
+          "persisted": false
+        }
+      }
+    },
+    "kalilinux": {
+      "name": "Kali Linux",
+      "badge": "KALI",
+      "description": "Kali Linux desktop profile · 8 CPU cores · 8 GB memory",
+      "icon": "linux",
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (X11; Kali; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "platform": "Linux x86_64",
+        "cores": 8,
+        "memory": 8,
+        "touch": 0,
+        "screen": {
+          "w": 1920,
+          "h": 1080,
+          "aw": 1920,
+          "ah": 1040,
+          "cd": 24,
+          "pd": 24
+        },
+        "window": {
+          "ow": 1920,
+          "oh": 1080,
+          "iw": 1920,
+          "ih": 1040,
+          "sx": 0,
+          "sy": 0,
+          "dpr": 1
+        },
+        "orientation": {
+          "type": "landscape-primary",
+          "angle": 0
+        },
+        "webgl": {
+          "vendor": "Google Inc. (Intel)",
+          "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620 Direct3D11 vs_5_0 ps_5_0)"
+        },
+        "conn": {
+          "type": "4g",
+          "rtt": 50,
+          "down": 10,
+          "save": false
+        },
+        "battery": {
+          "level": 0.26,
+          "charging": true,
+          "chargingTime": 1800,
+          "dischargingTime": "Infinity"
+        },
+        "fonts": [
+          "Arial",
+          "Helvetica",
+          "Times New Roman",
+          "Courier New",
+          "Ubuntu",
+          "Noto Sans",
+          "DejaVu Sans",
+          "Liberation Sans"
+        ],
+        "theme": "dark",
+        "hdr": false,
+        "gamut": "srgb",
+        "pwa": false,
+        "perms": {
+          "geolocation": "denied",
+          "notifications": "denied",
+          "camera": "denied",
+          "microphone": "denied",
+          "persistent-storage": "denied",
+          "background-fetch": "denied"
+        },
+        "media": {
+          "ai": 0,
+          "ao": 0,
+          "vi": 0
+        },
+        "webgpu": false,
+        "referrer": "",
+        "plugins": [],
+        "mimeTypes": [],
+        "speech": {
+          "voices": []
+        },
+        "bluetooth": false,
+        "usb": false,
+        "storage": {
+          "quota": 1073741824,
+          "usage": 104857600,
+          "persisted": false
+        }
+      }
+    },
+    "iphone": {
+      "name": "iPhone",
+      "badge": "IPHONE",
+      "description": "iPhone mobile profile · 6 CPU cores · 6 GB memory",
+      "icon": "phone",
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "platform": "iPhone",
+        "cores": 6,
+        "memory": 6,
+        "touch": 5,
+        "screen": {
+          "w": 393,
+          "h": 852,
+          "aw": 393,
+          "ah": 818,
+          "cd": 24,
+          "pd": 24,
+          "dpr": 3
+        },
+        "window": {
+          "ow": 393,
+          "oh": 852,
+          "iw": 393,
+          "ih": 818,
+          "sx": 0,
+          "sy": 0,
+          "dpr": 3
+        },
+        "orientation": {
+          "type": "portrait-primary",
+          "angle": 0
+        },
+        "webgl": {
+          "vendor": "Qualcomm",
+          "renderer": "Adreno (TM) 740"
+        },
+        "conn": {
+          "type": "4g",
+          "rtt": 40,
+          "down": 15,
+          "save": false
+        },
+        "battery": {
+          "level": 0.72,
+          "charging": false,
+          "chargingTime": "Infinity",
+          "dischargingTime": 14400
+        },
+        "fonts": [
+          "Roboto",
+          "Noto Sans",
+          "Noto Color Emoji",
+          "Droid Sans",
+          "sans-serif"
+        ],
+        "theme": "dark",
+        "hdr": true,
+        "gamut": "p3",
+        "pwa": false,
+        "perms": {
+          "geolocation": "denied",
+          "notifications": "denied",
+          "camera": "denied",
+          "microphone": "denied",
+          "persistent-storage": "denied",
+          "background-fetch": "denied"
+        },
+        "media": {
+          "ai": 2,
+          "ao": 1,
+          "vi": 2
+        },
+        "webgpu": false,
+        "referrer": "",
+        "plugins": [],
+        "mimeTypes": [],
+        "speech": {
+          "voices": [
+            "Google 日本語",
+            "Google UK English Male"
+          ]
+        },
+        "bluetooth": true,
+        "usb": true,
+        "storage": {
+          "quota": 53687091200,
+          "usage": 1073741824,
+          "persisted": true
+        }
+      }
+    },
+    "android": {
+      "name": "Android",
+      "badge": "ANDROID",
+      "description": "Android mobile profile · 8 CPU cores · 8 GB memory",
+      "icon": "phone",
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Linux; Android 14; SM-S921B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Mobile Safari/537.36",
+        "platform": "Linux armv8l",
+        "cores": 8,
+        "memory": 8,
+        "touch": 5,
+        "screen": {
+          "w": 1080,
+          "h": 2340,
+          "aw": 1080,
+          "ah": 2250,
+          "cd": 24,
+          "pd": 24
+        },
+        "window": {
+          "ow": 1080,
+          "oh": 2340,
+          "iw": 1080,
+          "ih": 2250,
+          "sx": 0,
+          "sy": 0,
+          "dpr": 2.5
+        },
+        "orientation": {
+          "type": "portrait-primary",
+          "angle": 0
+        },
+        "webgl": {
+          "vendor": "Qualcomm",
+          "renderer": "Adreno (TM) 740"
+        },
+        "conn": {
+          "type": "4g",
+          "rtt": 40,
+          "down": 15,
+          "save": false
+        },
+        "battery": {
+          "level": 0.72,
+          "charging": false,
+          "chargingTime": "Infinity",
+          "dischargingTime": 14400
+        },
+        "fonts": [
+          "Roboto",
+          "Noto Sans",
+          "Noto Color Emoji",
+          "Droid Sans",
+          "sans-serif"
+        ],
+        "theme": "dark",
+        "hdr": true,
+        "gamut": "p3",
+        "pwa": false,
+        "perms": {
+          "geolocation": "denied",
+          "notifications": "denied",
+          "camera": "denied",
+          "microphone": "denied",
+          "persistent-storage": "denied",
+          "background-fetch": "denied"
+        },
+        "media": {
+          "ai": 2,
+          "ao": 1,
+          "vi": 2
+        },
+        "webgpu": false,
+        "referrer": "",
+        "plugins": [],
+        "mimeTypes": [],
+        "speech": {
+          "voices": [
+            "Google 日本語",
+            "Google UK English Male"
+          ]
+        },
+        "bluetooth": true,
+        "usb": true,
+        "storage": {
+          "quota": 53687091200,
+          "usage": 1073741824,
+          "persisted": true
+        }
+      }
+    }
+  }
+}

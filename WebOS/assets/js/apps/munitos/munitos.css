@@ -1,0 +1,63 @@
+
+.munitos-store { color-scheme: light dark; }
+.munitos-store { position:relative; isolation:isolate; min-height:100%; padding:24px; color:var(--store-text); background:var(--store-bg); box-sizing:border-box; font-family:inherit; }
+.munitos-store[data-theme="dark"] { --store-bg:#000; --store-panel:#111; --store-text:#f6f7fb; --store-muted:#a3a8b3; --store-line:#262a32; --store-accent:#7ba7ff; }
+.munitos-store[data-theme="light"] { --store-bg:#fff; --store-panel:#f4f5f7; --store-text:#15171b; --store-muted:#646b76; --store-line:#e3e5e9; --store-accent:#245edb; }
+.store-header { display:flex; align-items:flex-start; justify-content:space-between; gap:18px; margin-bottom:22px; }
+.store-eyebrow { font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--store-muted); }
+.store-header h1 { margin:5px 0 6px; font-size:clamp(24px,4vw,34px); letter-spacing:-.04em; }
+.store-header p { margin:0; color:var(--store-muted); font-size:13px; }
+.store-search { width:min(340px,42%); border:1px solid var(--store-line); border-radius:12px; background:var(--store-panel); color:var(--store-text); padding:12px 14px; outline:none; }
+.store-feature-art { display:flex; align-items:center; justify-content:center; min-height:130px; margin:4px 0 24px; border-radius:0; background:radial-gradient(ellipse at 50% 50%,rgba(90,130,220,.22),transparent 68%); }
+.store-feature-art strong { font-size:clamp(30px,5vw,56px); letter-spacing:-.08em; }
+.store-section-title { display:flex; align-items:center; justify-content:space-between; margin:22px 0 12px; }
+.store-section-title h2 { margin:0; font-size:17px; }
+.store-section-title span { font-size:11px; color:var(--store-muted); }
+.store-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:12px; }
+.store-card { border:1px solid var(--store-line); border-radius:15px; padding:14px; background:var(--store-panel); min-width:0; }
+.store-card-top { display:flex; gap:12px; align-items:center; }
+.store-icon { width:52px; height:52px; object-fit:contain; border-radius:13px; flex:none; }
+.store-card h3 { margin:0 0 4px; font-size:15px; }
+.store-card small { color:var(--store-muted); }
+.store-card p { color:var(--store-muted); font-size:12px; line-height:1.5; min-height:36px; margin:12px 0; }
+.store-actions { display:flex; gap:8px; align-items:center; }
+.store-button { border:0; border-radius:9px; background:var(--store-accent); color:white; padding:9px 14px; font-weight:700; font-size:12px; cursor:pointer; }
+.store-button.secondary { color:var(--store-text); background:transparent; border:1px solid var(--store-line); }
+.store-button:disabled { opacity:.5; cursor:default; }
+.store-details { margin-top:22px; padding:18px; border:1px solid var(--store-line); border-radius:16px; background:var(--store-panel); }
+.store-detail-head { display:flex; align-items:center; gap:12px; }
+.store-detail-head .store-icon { width:64px;height:64px; }
+.store-detail-head h2 { margin:0 0 5px; }
+.store-detail-head p { margin:0; color:var(--store-muted); font-size:13px; }
+.store-gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:16px; }
+.store-gallery img { width:100%; aspect-ratio:9/16; object-fit:cover; background:var(--store-bg); border:1px solid var(--store-line); border-radius:11px; }
+.store-empty { color:var(--store-muted); padding:18px; border:1px dashed var(--store-line); border-radius:12px; }
+.store-dialog-backdrop { position:absolute; inset:0; z-index:9999; display:grid; place-items:center; padding:18px; background:rgba(0,0,0,.62); backdrop-filter:blur(12px); }
+.store-dialog { width:min(420px,100%); background:var(--store-panel); color:var(--store-text); border:1px solid var(--store-line); border-radius:16px; padding:20px; box-shadow:0 24px 80px rgba(0,0,0,.35); }
+.store-dialog h3 { margin:0 0 8px; }
+.store-dialog p { margin:0; color:var(--store-muted); font-size:13px; line-height:1.6; }
+.store-dialog-actions { display:flex; justify-content:flex-end; gap:9px; margin-top:20px; }
+@media (max-width:680px) { .munitos-store{padding:16px}.store-header{display:block}.store-search{width:100%;box-sizing:border-box;margin-top:16px}.store-feature-art{min-height:90px}.store-grid{grid-template-columns:1fr}.store-gallery{gap:7px}.store-detail-head .store-icon{width:52px;height:52px} }
+
+
+.store-card { cursor:pointer; transition:var(--munitos-interaction-transition); }
+.store-card:hover,.store-card:focus-visible { outline:none; border-color:var(--store-accent); box-shadow:0 8px 20px rgba(0,0,0,.16); }
+.store-card:active { background:color-mix(in srgb,var(--store-panel) 88%,var(--store-accent)); border-color:var(--store-accent); box-shadow:0 3px 10px rgba(0,0,0,.18); }
+.store-card-status,.store-installed-label { color:var(--store-muted); font-size:11px; font-weight:700; }
+.store-detail-toolbar { display:flex; align-items:center; justify-content:flex-start; margin-bottom:18px; }
+.store-app-metadata { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:20px 0; }
+.store-app-metadata>div { min-width:0; padding:12px; border:1px solid var(--store-line); border-radius:10px; }
+.store-app-metadata dt { color:var(--store-muted); font-size:11px; margin-bottom:6px; }
+.store-app-metadata dd { margin:0; font-size:13px; font-weight:700; overflow-wrap:anywhere; }
+.store-description h3 { margin:0 0 7px; font-size:14px; }
+.store-description p { margin:0; color:var(--store-muted); font-size:13px; line-height:1.65; }
+.store-detail-actions { display:flex; align-items:center; gap:10px; margin-top:20px; }
+@media (max-width:680px) { .store-app-metadata { grid-template-columns:1fr; } }
+
+.store-popup { min-height:100%; overflow:auto; padding:24px; }
+.store-popup .store-detail-head { margin-bottom:18px; }
+.store-popup .store-section-title { margin-top:22px; }
+.store-popup .store-detail-actions { flex-wrap:wrap; }
+.store-action-message { margin:16px 0 0; padding:10px 12px; border:1px solid var(--store-line); color:var(--store-muted); font-size:12px; line-height:1.55; }
+.store-action-message.is-error { border-color:#c42b32; color:#d94848; }
+@media (max-width:680px) { .store-popup { padding:16px; } }
