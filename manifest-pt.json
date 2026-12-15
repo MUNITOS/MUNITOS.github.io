@@ -1,12 +1,12 @@
 {
-  "id": "https://munitos.github.io/WebOS/index-pt.html",
+  "id": "https://munitos.github.io/index-pt.html",
   "name": "MUNITOS WebOS",
   "short_name": "MUNITOS",
   "description": "Conheça o MUNITOS WebOS: um ambiente desktop no navegador com aplicativos integrados, terminal gerenciado, ferramentas de recuperação e espaço de trabalho conectado.",
   "lang": "pt",
   "dir": "ltr",
-  "start_url": "https://munitos.github.io/WebOS/index-pt.html",
-  "scope": "https://munitos.github.io/WebOS/",
+  "start_url": "https://munitos.github.io/index-pt.html",
+  "scope": "https://munitos.github.io/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#070707",
@@ -17,13 +17,13 @@
   ],
   "icons": [
     {
-      "src": "https://munitos.github.io/WebOS/munitos-icon-192.png",
+      "src": "https://munitos.github.io/munitos-icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://munitos.github.io/WebOS/munitos-icon-512.png",
+      "src": "https://munitos.github.io/munitos-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -32,11 +32,11 @@
   "shortcuts": [
     {
       "name": "Visão geral",
-      "url": "https://munitos.github.io/WebOS/index-pt.html#experience"
+      "url": "https://munitos.github.io/index-pt.html#experience"
     },
     {
       "name": "Sobre",
-      "url": "https://munitos.github.io/WebOS/index-pt.html#about"
+      "url": "https://munitos.github.io/index-pt.html#about"
     }
   ]
 }
