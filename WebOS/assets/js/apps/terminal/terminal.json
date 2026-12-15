@@ -12,5 +12,5 @@
   "icon": "logo.png",
   "js": "terminal.js",
   "defaultInstalled": true,
-  "loading": "on-open"
+  "loading": "eager"
 }

@@ -1,0 +1,91 @@
+.avesta-python-runner-surface {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: #111827;
+  color: #f8fafc;
+  font-family: var(--munitos-font-ui, "Inter", sans-serif);
+}
+
+:root[data-theme="light"] .avesta-python-runner-surface {
+  background: #f4f6fa;
+  color: #172033;
+  --avesta-button-bg: #ffffff;
+  --avesta-button-border: #d6dce7;
+  --avesta-button-text: #172033;
+  --avesta-button-hover: #e9eef7;
+  --avesta-shadow: 0 12px 36px rgba(25, 39, 62, .10);
+}
+
+:root:not([data-theme="light"]) .avesta-python-runner-surface {
+  --avesta-button-bg: #1f2937;
+  --avesta-button-border: #3c4b61;
+  --avesta-button-text: #f8fafc;
+  --avesta-button-hover: #2a3a50;
+  --avesta-shadow: 0 14px 40px rgba(0, 0, 0, .28);
+}
+
+.avesta-python-runner-welcome {
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+  padding: 28px;
+  text-align: center;
+}
+
+.avesta-python-runner-title {
+  margin: 0;
+  font-family: var(--munitos-font-ui, "Inter", sans-serif);
+  font-size: clamp(26px, 4vw, 40px);
+  line-height: 1.2;
+  font-weight: 650;
+  letter-spacing: -.035em;
+}
+
+.avesta-python-runner-button {
+  min-width: 172px;
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 1px solid var(--avesta-button-border);
+  border-radius: 10px;
+  background: var(--avesta-button-bg);
+  color: var(--avesta-button-text);
+  box-shadow: var(--avesta-shadow);
+  font-family: var(--munitos-font-ui, "Inter", sans-serif);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .16s ease, transform .16s ease, border-color .16s ease;
+}
+
+.avesta-python-runner-button:hover {
+  background: var(--avesta-button-hover);
+}
+
+.avesta-python-runner-button:active {
+  transform: translateY(1px);
+}
+
+.avesta-python-runner-button:focus-visible {
+  outline: 2px solid #5b9cff;
+  outline-offset: 3px;
+}
+
+.avesta-python-runner-surface.is-running {
+  display: block;
+  background: #000;
+}
+
+.avesta-python-runner-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
