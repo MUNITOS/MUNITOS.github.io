@@ -5,7 +5,7 @@
   "description": "Open the Avesta Cyber Team tools website in a full-window web view.",
   "screenshots": [],
   "css": "avesta-python-runner.css",
-  "icon": "icon.webp",
+  "icon": "icon.png",
   "js": "avesta-python-runner.js",
   "defaultInstalled": false,
   "loading": "on-open"
