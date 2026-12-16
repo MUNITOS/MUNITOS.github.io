@@ -32,6 +32,7 @@
       frame.title = 'Avesta Cyber Team tools';
       frame.src = WEBSITE_URL;
       frame.loading = 'eager';
+      frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-forms allow-downloads allow-modals');
       frame.referrerPolicy = 'strict-origin-when-cross-origin';
       frame.allow = 'fullscreen';
       surface.classList.add('is-running');

@@ -45,6 +45,8 @@ ${GAME_BODY_HTML}
     frame.className = 'stronghold-crusader-ir-frame';
     frame.title = 'Stronghold Crusader IR';
     frame.setAttribute('allowfullscreen', '');
+    frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-modals allow-popups allow-downloads');
+    frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
     frame.loading = 'eager';
     frame.srcdoc = createGameDocument();
     root.replaceChildren(frame);

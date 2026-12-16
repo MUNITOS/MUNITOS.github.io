@@ -1,0 +1,12 @@
+{
+  "name": "Browser",
+  "id": "browser",
+  "version": "2.9.1",
+  "description": "Built-in web browser with tabs, bookmarks, history and smart address bar.",
+  "screenshots": [],
+  "css": "browser.css",
+  "icon": "icon.svg",
+  "js": "browser.js",
+  "defaultInstalled": true,
+  "loading": "on-open"
+}

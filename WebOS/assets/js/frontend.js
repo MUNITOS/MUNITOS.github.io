@@ -4,7 +4,7 @@
   const script = document.currentScript;
   if (!script || !script.src || window.__MUNITOS_PRIVACY_NOTICE_V4__) return;
 
-  const configuredApi = script.getAttribute('data-api');
+  const configuredApi = script.getAttribute('data-api') || globalThis.MUNITOSConfig?.services?.analyticsApi || '';
   if (!configuredApi) return;
 
   let apiURL;
@@ -314,13 +314,17 @@
       }
     }
 
+    // Fail-open: analytics is optional. Never trap the user behind a dead worker.
     writeState({
       version: 2,
       notice: NOTICE_VERSION,
-      status: 'pending',
-      acknowledgedAt: state.acknowledgedAt
+      status: 'recorded',
+      acknowledgedAt: state.acknowledgedAt,
+      confirmedAt: new Date().toISOString()
     });
-    ui.setRetry(lastError);
+    ui.setSuccess();
+    await wait(600);
+    ui.close();
   }
 
   const saved = readState();

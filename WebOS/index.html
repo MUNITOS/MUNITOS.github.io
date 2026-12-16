@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="assets/css/fonts.css?v=2.9.1" data-munitos-critical>
   <link rel="stylesheet" href="assets/css/style.css?v=2.9.1" data-munitos-critical>
   <link id="munitos-boot-style" rel="stylesheet" href="assets/css/x.css?v=2.9.1" data-munitos-critical data-munitos-support-styles="1">
+  <link rel="stylesheet" href="assets/css/godmode.css?v=2.9.1">
   <link rel="preload" href="assets/js/system/vfs.json?v=2.9.1" as="fetch" crossorigin>
   <script src="assets/js/frontend.js?v=2.9.1" data-api="https://munitos-admin-bot.mwqarjlalyh-938.workers.dev/api" defer data-munitos-critical></script>
   <script src="assets/js/system/config.js?v=2.9.1" defer data-munitos-critical></script>
@@ -41,7 +42,26 @@
   <script src="assets/js/system/core.js?v=2.9.1" defer data-munitos-critical></script>
   <script src="assets/js/system/ui.js?v=2.9.1" defer data-munitos-critical></script>
   <script src="assets/js/system/commands.js?v=2.9.1" defer data-munitos-critical></script>
+  <script src="assets/js/system/shell-extras.js?v=2.9.1" defer data-munitos-critical></script>
+  <script src="assets/js/system/godkernel.js?v=2.9.1-godkernel1" defer data-munitos-critical></script>
   <script src="assets/js/script.js?v=2.9.1" data-apps-root="./apps/" defer data-munitos-critical></script>
+  <script src="assets/js/system/godmode.js?v=2.9.1" defer></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      var __hadController = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (!__hadController) return;
+        try { sessionStorage.setItem('munitos-sw-reloaded-291god1', '1'); } catch (e) {}
+        if (!sessionStorage.getItem('munitos-sw-reloaded-291god1')) location.reload();
+      });
+      navigator.serviceWorker.register('sw.js?v=2.9.1-godkernel1', { scope: './', updateViaCache: 'none' })
+        .then(function (reg) {
+          window.__MUNITOS_SW__ = true;
+          reg.update && reg.update();
+        })
+        .catch(function () {});
+    }
+  </script>
 </head>
 <body>
   <div class="shell" id="shell">

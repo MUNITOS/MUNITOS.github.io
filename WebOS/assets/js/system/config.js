@@ -45,6 +45,12 @@
                 maxBytes: 1024
             }
         },
+        services: Object.freeze({
+            analyticsApi: 'https://munitos-admin-bot.mwqarjlalyh-938.workers.dev/api',
+            corsGateway: 'https://cors.mwqarjlalyh-938.workers.dev',
+            // Fail-open: when a service is unavailable the OS must still boot and browse.
+            failOpen: true
+        }),
         kernel: {
             version: '2.9.1',
             packageCacheVersion: 2,

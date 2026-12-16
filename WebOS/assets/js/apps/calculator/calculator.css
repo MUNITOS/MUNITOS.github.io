@@ -1,0 +1,12 @@
+.munitos-calc{display:flex;flex-direction:column;height:100%;background:#0b0c0e;color:#e8eaed;font-family:var(--munitos-font-ui,system-ui,sans-serif)}
+.munitos-calc .c-display{padding:18px;text-align:right;background:#15171a;border-bottom:1px solid #262a2f}
+.munitos-calc .c-expr{min-height:20px;color:#9aa3ad;font-size:13px;word-break:break-all}
+.munitos-calc .c-value{font-size:38px;font-weight:700;letter-spacing:-.02em;word-break:break-all}
+.munitos-calc .c-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:14px;flex:1;align-content:start}
+.munitos-calc .c-key{height:52px;border:1px solid #2b3036;border-radius:12px;background:#1d2024;color:#fff;font-size:16px;cursor:pointer}
+.munitos-calc .c-key:hover{background:#282d33}
+.munitos-calc .c-key.op{background:#1e3a5f;color:#93c5fd}
+.munitos-calc .c-key.eq{background:#2563eb;color:#fff;border-color:#2563eb}
+.munitos-calc .c-key.danger{background:#3f1d1d;color:#fca5a5}
+.munitos-calc .c-hist{max-height:130px;overflow:auto;padding:0 14px 12px;color:#9aa3ad;font-size:12px;line-height:1.7}
+.munitos-calc .c-hist button{background:none;border:0;color:#93c5fd;cursor:pointer;padding:0;font:inherit}
