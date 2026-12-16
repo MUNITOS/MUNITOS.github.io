@@ -1,0 +1,21 @@
+.munitos-task{display:flex;flex-direction:column;height:100%;min-height:0;background:#0b0c0e;color:#e8eaed;font-family:var(--munitos-font-ui,system-ui,sans-serif)}
+.munitos-task .t-head{display:flex;gap:8px;padding:10px;background:#15171a;border-bottom:1px solid #262a2f;align-items:center}
+.munitos-task .t-head button{height:30px;padding:0 12px;border:1px solid #2b3036;border-radius:8px;background:#1d2024;color:#fff;cursor:pointer;font-size:12px}
+.munitos-task .t-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;padding:12px;background:#101214}
+.munitos-task .t-stat{border:1px solid #262a2f;border-radius:12px;padding:10px;background:#15171a}
+.munitos-task .t-stat .k{font-size:11px;color:#9aa3ad}
+.munitos-task .t-stat .v{font-size:18px;font-weight:700;margin-top:2px}
+.munitos-task .t-bar{height:6px;border-radius:3px;background:#262a2f;margin-top:8px;overflow:hidden}
+.munitos-task .t-fill{height:100%;background:#22c55e;transition:width .3s}
+.munitos-task .t-table{flex:1;overflow:auto;padding:0 12px 12px}
+.munitos-task table{width:100%;border-collapse:collapse;font-size:12px}
+.munitos-task th{text-align:left;color:#9aa3ad;font-weight:600;padding:8px 6px;border-bottom:1px solid #262a2f;position:sticky;top:0;background:#15171a}
+.munitos-task td{padding:7px 6px;border-bottom:1px solid #1f2226}
+.munitos-task .t-app{display:inline-flex;align-items:center;gap:8px}
+.munitos-task .t-app img{width:18px;height:18px;border-radius:4px}
+.munitos-task .t-kill{height:26px;padding:0 10px;border:1px solid #7f1d1d;border-radius:7px;background:#3f1d1d;color:#fca5a5;cursor:pointer;font-size:11px}
+.munitos-task .t-kill:hover{background:#7f1d1d;color:#fff}
+.munitos-task .t-focus{height:26px;margin-right:6px;padding:0 10px;border:1px solid #1e40af;border-radius:7px;background:#172554;color:#93c5fd;cursor:pointer;font-size:11px}
+.munitos-task .t-focus:hover{background:#1e3a8a;color:#fff}
+.munitos-task tr.is-focused-row td{background:rgba(59,130,246,.12)}
+.munitos-task .t-empty{padding:24px;text-align:center;color:#9aa3ad}

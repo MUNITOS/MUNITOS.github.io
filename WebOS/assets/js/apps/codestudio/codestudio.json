@@ -1,0 +1,12 @@
+{
+  "name": "Code Studio",
+  "id": "codestudio",
+  "version": "2.9.1",
+  "description": "Code editor with live preview and VFS save.",
+  "screenshots": [],
+  "css": "codestudio.css",
+  "icon": "icon.svg",
+  "js": "codestudio.js",
+  "defaultInstalled": true,
+  "loading": "on-open"
+}

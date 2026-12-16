@@ -1,0 +1,12 @@
+{
+  "name": "Task Manager",
+  "id": "taskmanager",
+  "version": "2.9.1",
+  "description": "Live view of windows, processes and browser resource usage.",
+  "screenshots": [],
+  "css": "taskmanager.css",
+  "icon": "icon.svg",
+  "js": "taskmanager.js",
+  "defaultInstalled": true,
+  "loading": "on-open"
+}

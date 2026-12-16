@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
   "applications": [
+    "browser/browser.json",
+    "calculator/calculator.json",
+    "codestudio/codestudio.json",
     "fileexplorer/fileexplorer.json",
+    "kernelmonitor/kernelmonitor.json",
     "munitos/munitos.json",
     "notepad/notepad.json",
     "settings/settings.json",
+    "taskmanager/taskmanager.json",
     "terminal/terminal.json",
     "avesta-python-runner/avesta-python-runner.json",
     "stronghold-crusader-ir/stronghold-crusader-ir.json"

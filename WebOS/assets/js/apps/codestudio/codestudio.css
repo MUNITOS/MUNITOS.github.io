@@ -1,0 +1,24 @@
+.munitos-code{display:flex;flex-direction:column;height:100%;min-height:0;background:#0b0c0e;color:#e8eaed;font-family:var(--munitos-font-mono,ui-monospace,monospace)}
+.munitos-code .cs-bar{display:flex;align-items:center;gap:6px;padding:8px;background:#15171a;border-bottom:1px solid #262a2f;flex-wrap:wrap}
+.munitos-code .cs-bar button{height:30px;padding:0 12px;border:1px solid #2b3036;border-radius:8px;background:#1d2024;color:#e8eaed;cursor:pointer;font-size:12px}
+.munitos-code .cs-bar button:hover{background:#282d33}
+.munitos-code .cs-bar button.primary{background:#2563eb;border-color:#2563eb;color:#fff}
+.munitos-code .cs-path{flex:1;min-width:140px;height:30px;padding:0 10px;border:1px solid #2b3036;border-radius:8px;background:#0b0c0e;color:#fff;font-size:12px}
+.munitos-code .cs-main{flex:1;display:flex;min-height:0}
+.munitos-code .cs-editor-wrap{flex:1;display:flex;min-width:0;position:relative}
+.munitos-code .cs-lines{flex:0 0 44px;padding:12px 6px;text-align:right;color:#4b5563;font-size:12px;line-height:1.6;overflow:hidden;user-select:none;background:#101214;border-right:1px solid #262a2f;white-space:pre}
+.munitos-code .cs-edit{flex:1;min-width:0;padding:12px;border:0;outline:0;resize:none;background:#0b0c0e;color:#e8eaed;font:inherit;font-size:13px;line-height:1.6;tab-size:2}
+.munitos-code .cs-preview{flex:1;border-left:1px solid #262a2f;display:flex;flex-direction:column;min-width:0}
+.munitos-code .cs-preview-head{padding:6px 10px;background:#15171a;border-bottom:1px solid #262a2f;font-size:11px;color:#9aa3ad;display:flex;justify-content:space-between}
+.munitos-code .cs-frame{flex:1;width:100%;border:0;background:#fff}
+.munitos-code .cs-status{padding:6px 10px;background:#15171a;border-top:1px solid #262a2f;font-size:11px;color:#9aa3ad;display:flex;justify-content:space-between;gap:10px}
+.munitos-code .cs-editor-wrap{position:relative}
+.munitos-code .cs-highlight{position:absolute;inset:0;margin:0;padding:12px;overflow:hidden;pointer-events:none;font:inherit;font-size:13px;line-height:1.6;color:#e8eaed;tab-size:2;white-space:pre}
+.munitos-code .cs-highlight code{font:inherit}
+.munitos-code .cs-edit{position:relative;background:transparent;color:transparent;caret-color:#fff}
+.munitos-code .cs-edit::selection{background:rgba(59,130,246,.35)}
+.tk-kw{color:#c792ea}.tk-str{color:#9ccc65}.tk-com{color:#546e7a;font-style:italic}.tk-num{color:#ffcb6b}.tk-lit{color:#ff5370}.tk-tag{color:#82aaff}
+.munitos-code .cs-findbar{display:flex;gap:6px;align-items:center;padding:6px 8px;background:#15171a;border-bottom:1px solid #262a2f;flex-wrap:wrap}
+.munitos-code .cs-findbar input{height:28px;padding:0 10px;border:1px solid #2b3036;border-radius:8px;background:#0b0c0e;color:#fff;font-size:12px;min-width:130px}
+.munitos-code .cs-findbar button{height:28px;padding:0 10px;border:1px solid #2b3036;border-radius:8px;background:#1d2024;color:#e8eaed;cursor:pointer;font-size:12px}
+.munitos-code .cs-findbar button:hover{background:#282d33}

@@ -1,0 +1,12 @@
+{
+  "name": "Kernel Monitor",
+  "id": "kernelmonitor",
+  "version": "2.9.1",
+  "description": "Live GodKernel control center: processes, services, IPC, capabilities, events and health doctor.",
+  "screenshots": [],
+  "css": "kernelmonitor.css",
+  "icon": "icon.svg",
+  "js": "kernelmonitor.js",
+  "defaultInstalled": true,
+  "loading": "on-open"
+}

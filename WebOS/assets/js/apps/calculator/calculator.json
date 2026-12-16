@@ -1,0 +1,12 @@
+{
+  "name": "Calculator",
+  "id": "calculator",
+  "version": "2.9.1",
+  "description": "Scientific calculator with history.",
+  "screenshots": [],
+  "css": "calculator.css",
+  "icon": "icon.svg",
+  "js": "calculator.js",
+  "defaultInstalled": true,
+  "loading": "on-open"
+}
