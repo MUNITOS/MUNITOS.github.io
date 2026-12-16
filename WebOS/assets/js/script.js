@@ -1120,6 +1120,31 @@
       this.observeDesktop();
       window.addEventListener('pagehide', () => this.destroy(), { once: true });
 
+      // GodKernel Window Bridge: expose the real WindowManager to the kernel,
+      // Task Manager and terminal without leaking DOM internals to apps.
+      try {
+        const wm = this.windows;
+        const bridge = Object.freeze({
+          list: () => wm.list().map(state => ({
+            id: state.id, name: state.name, icon: state.icon,
+            status: state.status,
+            maximized: state.status === 'maximized' || state.element?.classList?.contains?.('is-maximized') === true,
+            minimized: state.status === 'minimized',
+            focused: this.windows.focusedId === state.id
+          })),
+          focus: id => { const s = wm.get(id); if (!s) return false; if (s.status === 'minimized') wm.restore(id); else wm.focus(id); return true; },
+          close: id => { if (!wm.get(id)) return false; wm.close(id); return true; },
+          minimize: id => { if (!wm.get(id)) return false; wm.minimize(id); return true; },
+          restore: id => { if (!wm.get(id)) return false; wm.restore(id); return true; },
+          toggleMaximize: id => { if (!wm.get(id)) return false; wm.toggleMaximize(id); return true; },
+          showDesktop: () => { wm.showDesktop(); return true; }
+        });
+        globalThis.MUNITOSGodKernel?.windows?.setBridge?.(bridge);
+        globalThis.MUNITOSGodKernel?.events?.emit?.('desktop:window-bridge-ready', { windows: bridge.list().length }, 'desktop');
+      } catch (error) {
+        console.warn('[MUNITOS] GodKernel window bridge failed:', error);
+      }
+
 
     }
 

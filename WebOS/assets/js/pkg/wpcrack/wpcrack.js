@@ -23,7 +23,7 @@
             help: 'Show command usage and scope.'
         }
     });
-    const DEFAULT_PROXY = 'https://cors.mwqarjlalyh-938.workers.dev';
+    const DEFAULT_PROXY = String(globalThis.MUNITOSConfig?.services?.corsGateway || 'https://cors.mwqarjlalyh-938.workers.dev').replace(/\/+$/, '');
     const line = (text, cls = 'output') => Object.freeze({ type: 'line', text: String(text), cls });
     const normalizeTarget = input => {
         let url;
