@@ -1,0 +1,34 @@
+.munitos-skip-link {
+  position: fixed;
+  z-index: 2147483647;
+  top: 8px;
+  left: 8px;
+  transform: translateY(calc(-100% - 16px));
+  padding: 10px 14px;
+  color: #fff;
+  background: #145fc5;
+  border: 2px solid currentColor;
+}
+.munitos-skip-link:focus { transform: translateY(0); }
+
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid #63aaff !important;
+  outline-offset: 3px !important;
+}
+
+.munitos-noscript-notice {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 12px;
+  padding: 24px;
+  color: #fff;
+  background: #000;
+  text-align: center;
+  font-family: var(--munitos-font-ui, system-ui, sans-serif);
+}
+.munitos-noscript-notice h1 { margin: 0; font-size: clamp(22px, 5vw, 32px); }
+.munitos-noscript-notice p { max-width: 42rem; margin: 0; line-height: 1.6; }

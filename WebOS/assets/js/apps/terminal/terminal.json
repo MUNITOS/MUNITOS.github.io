@@ -1,0 +1,12 @@
+{
+  "name": "Terminal",
+  "id": "terminal",
+  "version": "3.0.0",
+  "description": "The MUNITOS command-line environment and package management console.",
+  "screenshots": [],
+  "css": "terminal.css",
+  "icon": "logo.png",
+  "defaultInstalled": true,
+  "loading": "eager",
+  "mjs": "terminal.mjs"
+}

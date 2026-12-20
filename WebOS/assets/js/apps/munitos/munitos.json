@@ -1,0 +1,12 @@
+{
+  "name": "MUNITOS Store",
+  "id": "munitos",
+  "version": "3.0.0",
+  "description": "Discover, review and install applications for your MUNITOS desktop.",
+  "screenshots": [],
+  "css": "munitos.css",
+  "icon": "logo.png",
+  "defaultInstalled": true,
+  "loading": "on-open",
+  "mjs": "munitos.mjs"
+}

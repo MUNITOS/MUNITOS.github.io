@@ -1,0 +1,12 @@
+{
+  "name": "Settings",
+  "id": "settings",
+  "version": "3.0.0",
+  "description": "Configure the MUNITOS desktop, appearance, wallpaper and system preferences.",
+  "screenshots": [],
+  "css": "settings.css",
+  "icon": "logo.png",
+  "defaultInstalled": true,
+  "loading": "eager",
+  "mjs": "settings.mjs"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Avesta Python Runner",
+  "id": "avesta-python-runner",
+  "version": "1.0.0",
+  "description": "Open the Avesta Cyber Team tools website in a full-window web view.",
+  "screenshots": [
+    "screenshot-1.png"
+  ],
+  "css": "avesta-python-runner.css",
+  "icon": "icon.png",
+  "defaultInstalled": false,
+  "loading": "on-open",
+  "mjs": "avesta-python-runner.mjs"
+}

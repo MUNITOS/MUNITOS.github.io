@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "id": "test",
+      "entry": "test.mjs"
+    },
+    {
+      "id": "testdependent",
+      "entry": "testdependent.mjs"
+    },
+    {
+      "id": "wpcrack",
+      "entry": "wpcrack.mjs"
+    }
+  ]
+}
